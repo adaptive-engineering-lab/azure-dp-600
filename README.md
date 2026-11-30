@@ -2,7 +2,7 @@
 
 A mobile-first study app for the **Microsoft Certified: Fabric Analytics Engineer Associate** exam (Exam DP-600: Implementing Analytics Solutions Using Microsoft Fabric). Multiple-choice quizzes and code-review drills across all three exam domains, with spaced repetition, a daily review queue, progress dashboards, and a cosmetic Pro tier — built as a Progressive Web App that works offline once installed.
 
-Live: https://azure-dp-600-azure-over-lunch.vercel.app/
+Live: https://azure-dp-600.vercel.app/ (the team alias `https://azure-dp-600-azure-over-lunch.vercel.app` sits behind Vercel Authentication, like every non-production-domain URL)
 
 ---
 
@@ -831,10 +831,10 @@ Vite bakes `VITE_*` vars into the bundle at **build time**. After changing them,
 
 Auth provider config (Project Settings → Authentication):
 
-- **Site URL**: `https://azure-dp-600-azure-over-lunch.vercel.app/` (the home link)
+- **Site URL**: `https://azure-dp-600.vercel.app/` (the home link)
 - **Redirect URLs**:
-  - `https://azure-dp-600-azure-over-lunch.vercel.app/**`
-  - `https://azure-dp-600.vercel.app/**` (only if that alias is assigned; Vercel assigns it when the name is free)
+  - `https://azure-dp-600.vercel.app/**`
+  - `https://azure-dp-600-azure-over-lunch.vercel.app/**` (team alias)
   - `https://azure-dp-600-*-azure-over-lunch.vercel.app/**` (preview deployments)
   - `http://127.0.0.1:5173/**` (local dev; Vite serves on 127.0.0.1, which Supabase treats as different from localhost)
 - **Email provider**: Default (Supabase-hosted). Customize the magic-link email template under Authentication → Email Templates if you want branding.
