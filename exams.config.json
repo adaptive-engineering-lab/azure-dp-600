@@ -1,0 +1,121 @@
+{
+  "exams": [
+    {
+      "code": "DP-600",
+      "title": "Implementing Analytics Solutions Using Microsoft Fabric",
+      "certificationTitle": "Microsoft Certified: Fabric Analytics Engineer Associate",
+      "level": "Intermediate",
+      "passMark": 700,
+      "productionUrl": "azure-dp-600-azure-over-lunch.vercel.app",
+      "skillsMeasuredAsOf": "2026-10-19",
+
+      "domains": [
+        {
+          "slug": "maintain-solution",
+          "label": "Maintain a data analytics solution",
+          "weight": "25-30",
+          "topics": [
+            "Workspace-Level Access Controls", "Item-Level Access Controls",
+            "Row-, Column-, Object-, and File-Level Access Control",
+            "Sensitivity Labels", "Endorse Items",
+            "Workspace Version Control", "Power BI Desktop Projects (.pbip)",
+            "Deployment Pipelines", "Impact Analysis",
+            "XMLA Endpoint", "Reusable Assets (.pbit, .pbids, Shared Semantic Models)"
+          ]
+        },
+        {
+          "slug": "prepare-data",
+          "label": "Prepare data",
+          "weight": "45-50",
+          "topics": [
+            "Data Connections", "OneLake Catalog", "Real-Time Hub",
+            "Ingest or Access Data", "Choose a Data Store",
+            "OneLake Integration for Eventhouse and Semantic Models",
+            "Views, Functions, and Stored Procedures", "Enrich Data",
+            "Star Schema for a Lakehouse or Warehouse", "Denormalize Data",
+            "Aggregate Data", "Merge or Join Data",
+            "Duplicates, Missing Data, and Nulls", "Convert Column Data Types",
+            "Filter Data", "Visual Query Editor", "Query with SQL",
+            "Query with KQL", "Query with DAX"
+          ]
+        },
+        {
+          "slug": "semantic-models",
+          "label": "Implement and manage semantic models",
+          "weight": "25-30",
+          "topics": [
+            "Storage Modes", "Star Schema for a Semantic Model",
+            "Bridge Tables and Many-to-Many Relationships",
+            "DAX Variables and Functions", "Calculation Groups",
+            "Dynamic Format Strings", "Field Parameters",
+            "Large Semantic Model Storage Format", "Composite Models",
+            "Query and Visual Performance", "DAX Performance",
+            "Direct Lake Fallback and Refresh",
+            "Direct Lake on OneLake vs SQL Analytics Endpoint",
+            "Incremental Refresh"
+          ]
+        }
+      ],
+
+      "learningPaths": [
+        {
+          "id": "lp1",
+          "title": "Explore analytics data stores in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/training/paths/explore-analytics-data-stores/",
+          "moduleCount": 5,
+          "domains": ["prepare-data"]
+        },
+        {
+          "id": "lp2",
+          "title": "Design and transform analytics data in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/training/paths/design-transform-analytics-data/",
+          "moduleCount": 5,
+          "domains": ["prepare-data"]
+        },
+        {
+          "id": "lp3",
+          "title": "Design and manage semantic models in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/training/paths/design-manage-semantic-models-fabric/",
+          "moduleCount": 5,
+          "domains": ["semantic-models", "maintain-solution"]
+        },
+        {
+          "id": "lp4",
+          "title": "Prepare AI-ready analytics data in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/training/paths/prepare-ai-ready-analytics-data/",
+          "moduleCount": 3,
+          "domains": ["semantic-models", "prepare-data"]
+        },
+        {
+          "id": "lp5",
+          "title": "Secure and govern analytics data in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/training/paths/secure-govern-analytics-data/",
+          "moduleCount": 3,
+          "domains": ["maintain-solution"]
+        }
+      ],
+
+      "questionTargets": {
+        "total": 200,
+        "perDomain": {
+          "maintain-solution": 55,
+          "prepare-data": 90,
+          "semantic-models": 55
+        },
+        "byType": {
+          "mcq": 200,
+          "code-review": 0
+        }
+      },
+
+      "gameModes": {
+        "mcq": true,
+        "codeReview": false
+      },
+
+      "difficultyConfig": {
+        "defaultMax": 3
+      }
+    }
+  ]
+}
