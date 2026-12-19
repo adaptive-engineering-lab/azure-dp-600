@@ -1,1 +1,1458 @@
-[]
+[
+  {
+    "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Fabric evaluates a user's access in three levels, one after another. Which level is checked last?",
+      "options": {
+        "A": "Microsoft Entra ID authentication",
+        "B": "Fabric access",
+        "C": "Data security: whether the user can perform the action on a table or file",
+        "D": "Capacity assignment"
+      },
+      "correct": "C",
+      "explanation": "The order is Entra authentication, then Fabric access, then data security. A is first and B is second. D is not one of the three levels."
+    }
+  },
+  {
+    "id": "0005d75a-e459-5208-aa4a-b56a5a98667e",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "At a healthcare company, a new data engineer must create Fabric items in an existing workspace and read all data in an existing lakehouse there. They must not manage sharing or permissions. Following least privilege, which workspace role fits?",
+      "options": {
+        "A": "Contributor",
+        "B": "Viewer",
+        "C": "Member",
+        "D": "Admin"
+      },
+      "correct": "A",
+      "explanation": "Contributor can create, view and modify all content and data, without sharing or permission management. B cannot modify items and has no OneLake data by default. C adds sharing. D adds permission management."
+    }
+  },
+  {
+    "id": "c83418e0-ab3c-575a-a321-7db3967f8ab4",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Months later the same engineer only needs to read one lakehouse and no longer creates items. What is the least-privilege change?",
+      "options": {
+        "A": "Keep the Contributor role and add a OneLake security role to restrict them",
+        "B": "Change the role to Viewer",
+        "C": "Change the role to Member",
+        "D": "Remove the workspace role and share that one lakehouse with item permissions"
+      },
+      "correct": "D",
+      "explanation": "A workspace role applies to every item, so drop it and share only the lakehouse. A fails because OneLake security roles do not restrict Admin, Member or Contributor. B leaves the engineer seeing every item in the workspace, with no OneLake data by default. C widens access."
+    }
+  },
+  {
+    "id": "516a0f6b-18a6-5346-aeee-8cc1c74db430",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A user in the Viewer workspace role opens a notebook and tries to read tables from a lakehouse in that workspace. They get no data. Why?",
+      "options": {
+        "A": "Viewers cannot see items listed in the workspace",
+        "B": "Viewers have no access to the underlying OneLake data by default",
+        "C": "Notebooks can only be opened by Contributors",
+        "D": "Spark is blocked for the Viewer role"
+      },
+      "correct": "B",
+      "explanation": "Viewers see items listed but get no OneLake data unless a OneLake security role or an item data permission grants it. A is wrong because Viewers do see the items. C and D are rules the module does not state."
+    }
+  },
+  {
+    "id": "5f4db03d-3b71-5790-9fa4-8879e9c5ca41",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A lakehouse is shared with a user and no extra permission is ticked beyond the default. What can the user do?",
+      "options": {
+        "A": "Query all tables with T-SQL",
+        "B": "See the item's metadata and view associated reports, but read no underlying data",
+        "C": "Read all tables through Apache Spark",
+        "D": "Browse all tables in Lakehouse explorer"
+      },
+      "correct": "B",
+      "explanation": "Read is always granted on sharing and covers metadata and associated reports only. A needs \"Read all SQL endpoint data\". C needs \"Read all Apache Spark and subscribe to events\". D needs a workspace role that reads all data, such as Contributor."
+    }
+  },
+  {
+    "id": "ab033727-930c-5164-8512-0d89480ff0b3",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "When you share a lakehouse, which extra permission also adds the recipient to the DefaultReader OneLake security role?",
+      "options": {
+        "A": "Read",
+        "B": "Read all SQL endpoint data",
+        "C": "Build reports on the default semantic model",
+        "D": "Read all Apache Spark and subscribe to events"
+      },
+      "correct": "D",
+      "explanation": "The Spark and OneLake API permission adds the recipient to DefaultReader, which gives read access to all data. A is the always-on metadata permission. B is for T-SQL on the SQL analytics endpoint. C is for building Power BI reports."
+    }
+  },
+  {
+    "id": "4bc28013-1860-5364-af13-5d9c26805c4a",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Following the module's decision rule, how do you restrict what a user can reach through the SQL analytics endpoint of a lakehouse?",
+      "options": {
+        "A": "T-SQL permissions: GRANT, DENY and REVOKE",
+        "B": "A OneLake security role",
+        "C": "The workspace Viewer role",
+        "D": "A sensitivity label on the lakehouse"
+      },
+      "correct": "A",
+      "explanation": "The module says to use T-SQL permissions to restrict SQL endpoint access. B is the module's tool for Spark and OneLake API access. C does not narrow access. D classifies data and does not grant or restrict it."
+    }
+  },
+  {
+    "id": "a464cadb-524d-5165-98e2-7081a4da32ea",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which control limits Spark and OneLake API access to specific tables or folders inside a lakehouse?",
+      "options": {
+        "A": "GRANT on the SQL analytics endpoint",
+        "B": "The item's Read permission",
+        "C": "OneLake security roles",
+        "D": "The Contributor workspace role"
+      },
+      "correct": "C",
+      "explanation": "OneLake security roles grant specific tables or folders and are enforced across engines. A covers the SQL endpoint. B gives metadata only. D gives full access."
+    }
+  },
+  {
+    "id": "8ab420e3-33df-5017-9398-f1335ad95181",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which workspace roles can create or modify OneLake security roles?",
+      "options": {
+        "A": "Admin only",
+        "B": "Admin, Member and Contributor",
+        "C": "Any role that has the Share permission",
+        "D": "Admin and Member"
+      },
+      "correct": "D",
+      "explanation": "Only Admin and Member can create or modify OneLake security roles. A is too narrow. B wrongly includes Contributor. C confuses sharing with managing roles."
+    }
+  },
+  {
+    "id": "20e95cba-c59e-58c3-83e0-eb7c2a482344",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You create a OneLake security role with a row filter and add a workspace Contributor to it. They still see every row in a notebook. Why?",
+      "options": {
+        "A": "Row filters need a nightly refresh before they apply",
+        "B": "Admin, Member and Contributor already have full read and write access, and OneLake security roles do not restrict them",
+        "C": "Row filters apply only to the SQL analytics endpoint",
+        "D": "The Contributor must first be removed from the Viewer role"
+      },
+      "correct": "B",
+      "explanation": "Admin, Member and Contributor already have full read and write access, and the roles do not restrict them. The roles are for Viewers and users with only Read item permission. A is invented. C is wrong because the roles are enforced across Spark, SQL and OneLake APIs. D is wrong because a Contributor is not also a Viewer."
+    }
+  },
+  {
+    "id": "487c2c7f-9ce7-57c1-b234-b8a9f89e95cd",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A scientist has the Viewer role and was shared the lakehouse with \"Read all Apache Spark and subscribe to events\". You put them in a custom OneLake role that grants one table, but they still read every table. What do you do?",
+      "options": {
+        "A": "Promote them to Contributor",
+        "B": "Add a deny rule to the custom role",
+        "C": "Also remove them from the DefaultReader role",
+        "D": "Delete the custom role"
+      },
+      "correct": "C",
+      "explanation": "DefaultReader gives read access to all data, so remove the user from it when you restrict them to a custom role. A gives more access. B is wrong because OneLake roles define what is granted and have no deny rule. D removes the restriction you want."
+    }
+  },
+  {
+    "id": "9ae75e84-e02d-5c86-9392-f11343e44d32",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which of these is a component of a OneLake security role?",
+      "options": {
+        "A": "Constraints: optional row or column filters",
+        "B": "Capacity SKU",
+        "C": "Sensitivity label",
+        "D": "Refresh schedule"
+      },
+      "correct": "A",
+      "explanation": "A role has four components: Data, Permission (Read or ReadWrite), Members and optional Constraints. B, C and D are not parts of a role."
+    }
+  },
+  {
+    "id": "b08aded2-2c0e-570f-b8e6-15dbe54ec4c2",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A partner user in the Viewer role must edit data in one folder only, without becoming a Contributor. What do you configure?",
+      "options": {
+        "A": "A OneLake security role with ReadWrite on that folder",
+        "B": "The Contributor workspace role",
+        "C": "Sharing the lakehouse with \"Read all Apache Spark and subscribe to events\"",
+        "D": "The Member workspace role"
+      },
+      "correct": "A",
+      "explanation": "ReadWrite lets users edit specific tables or folders without a workspace write role. B and D give write access across the whole workspace. C gives read access to all lakehouse data through Spark, not write access to one folder."
+    }
+  },
+  {
+    "id": "d34f6c04-57de-5008-8d0d-5173c0a5ab1f",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which principals can be assigned a workspace role?",
+      "options": {
+        "A": "Individual users only",
+        "B": "Security groups only",
+        "C": "Individuals, security groups, Microsoft 365 groups and distribution lists",
+        "D": "Individuals and security groups only"
+      },
+      "correct": "C",
+      "explanation": "All four principal types are allowed. A, B and D each leave some out."
+    }
+  },
+  {
+    "id": "d7bed132-10ff-5909-9062-e79637e06427",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A user needs access to a lakehouse but should see only certain tables, and the limit must hold across Spark, SQL and OneLake APIs. Which layer do you use?",
+      "options": {
+        "A": "Workspace roles",
+        "B": "OneLake security",
+        "C": "Item permissions",
+        "D": "Compute permissions"
+      },
+      "correct": "B",
+      "explanation": "OneLake security adds control inside an item and is enforced across all compute engines. A and C show all the data in the item once granted. D applies inside one engine only."
+    }
+  },
+  {
+    "id": "c49af656-3d9e-5d84-a864-0b9124a286cc",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure data access in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-data-access-in-microsoft-fabric",
+      "level-2",
+      "order:19",
+      "module:secure-data-access-in-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which layer holds permissions such as Read, ReadAll or Write that apply within one specific engine, for example the SQL analytics endpoint?",
+      "options": {
+        "A": "Workspace roles",
+        "B": "Item permissions",
+        "C": "OneLake security",
+        "D": "Compute permissions"
+      },
+      "correct": "D",
+      "explanation": "Compute permissions control what a user can do through a particular engine. A applies to all items in the workspace. B applies to one shared item. C controls data inside an item, across engines."
+    }
+  },
+  {
+    "id": "5d751ec9-4d91-5f68-a6ad-86aa4265d989",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which warehouse security layer records logins, queries and permission changes, so you can report on compliance and spot unauthorized access?",
+      "options": {
+        "A": "Item permissions",
+        "B": "SQL audit logs",
+        "C": "Dynamic data masking",
+        "D": "Workspace roles"
+      },
+      "correct": "B",
+      "explanation": "SQL audit logs capture user activity such as logins, queries and permission changes, with audit data available through Microsoft Purview and PowerShell. A shares a warehouse without broad workspace access. C hides column values at query time. D controls who can access and manage items."
+    }
+  },
+  {
+    "id": "335c1ed7-5284-5424-bf10-f86b7df75095",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Warehouse data is encrypted at rest by default with Microsoft-managed keys. A team needs to control the encryption keys itself. What does the module point to?",
+      "options": {
+        "A": "A security policy with STATE = ON",
+        "B": "The UNMASK permission on the warehouse",
+        "C": "Item permissions on the warehouse",
+        "D": "Customer-managed keys through Azure Key Vault"
+      },
+      "correct": "D",
+      "explanation": "Data is encrypted at rest with Microsoft-managed keys by default, and customer-managed keys through Azure Key Vault give you control. A filters rows. B governs who sees unmasked values. C shares an item for downstream use."
+    }
+  },
+  {
+    "id": "ef7878ac-4305-5903-8933-7afb56ab9457",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A date column has a default() mask. What does a user without unmask rights see in the results?",
+      "options": {
+        "A": "1900-01-01",
+        "B": "XXXX",
+        "C": "0",
+        "D": "The original date with the year hidden"
+      },
+      "correct": "A",
+      "explanation": "default() replaces a value based on its data type: numbers become 0, strings become XXXX and dates become 1900-01-01. B is the string result. C is the number result. D is wrong because default() replaces the whole value, not part of it."
+    }
+  },
+  {
+    "id": "fe80bcce-a335-5842-b360-48a9272a7025",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "The Email column holds johndoe@contoso.com and has an email() mask. What does a nonprivileged user see?",
+      "options": {
+        "A": "XXXX@XXXX.com",
+        "B": "johndoe@XXXX.com",
+        "C": "jXXX@XXXX.com",
+        "D": "j*@contoso.com"
+      },
+      "correct": "C",
+      "explanation": "email() shows the first character followed by XXX@XXXX.com, whatever the original domain. A hides the first character too. B and D keep part of the real address, which email() does not."
+    }
+  },
+  {
+    "id": "118350d0-5109-51d4-a8f0-f611bd7faf06",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You want a nonprivileged user to see only the last four digits of a card number, as XXXX-XXXX-XXXX-3456. Which masking rule do you apply?",
+      "options": {
+        "A": "partial(0,\"XXXX-XXXX-XXXX-\",4)",
+        "B": "email()",
+        "C": "default()",
+        "D": "random(0, 9999)"
+      },
+      "correct": "A",
+      "explanation": "partial(prefix, padding, suffix) exposes a set number of characters at the start and end, with custom padding between. B is for email addresses. C replaces the whole value. D replaces numeric or binary values with a random number in a range."
+    }
+  },
+  {
+    "id": "b49b5b02-98bc-597d-86de-751b3045da0f",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A marketing analyst has no CONTROL permission and must see the real values in dbo.Customers, with no extra rights. Which statement do you run?",
+      "options": {
+        "A": "GRANT ALTER ANY MASK TO [analyst@contoso.com]",
+        "B": "Add the analyst to the Contributor workspace role",
+        "C": "GRANT UNMASK ON dbo.Customers TO [analyst@contoso.com]",
+        "D": "ALTER COLUMN ... DROP MASKED on every masked column"
+      },
+      "correct": "C",
+      "explanation": "UNMASK gives a non-admin user real values without admin or ownership rights. A lets them add or remove masks, not read unmasked values. B is broader than needed, since Contributors hold CONTROL. D removes the mask for everyone."
+    }
+  },
+  {
+    "id": "4b3fe95d-98c2-51f1-8b4f-a572c08886af",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A data engineer must add and remove masks on columns without being an admin. Which permission do you grant?",
+      "options": {
+        "A": "UNMASK on the table",
+        "B": "CONTROL on the warehouse",
+        "C": "EXECUTE on the schema",
+        "D": "ALTER ANY MASK"
+      },
+      "correct": "D",
+      "explanation": "Adding or removing masks needs ALTER ANY MASK. A lets a user see real values but not manage masks. B is the ownership-level permission that Admins, Members and Contributors hold, more than needed. C is for running functions and procedures."
+    }
+  },
+  {
+    "id": "f8d5788a-379a-5349-96b6-f419783bad9d",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A user with only query permission divides by a masked salary column and gets a divide-by-zero error only when the hidden value matches their guess. What does this show?",
+      "options": {
+        "A": "The mask rule was dropped",
+        "B": "The data is not physically obscured, so users can infer real values",
+        "C": "UNMASK is granted to everyone by default",
+        "D": "Masks only protect string columns"
+      },
+      "correct": "B",
+      "explanation": "The note on masking says the data is not physically obscured, so a crafted query can leak it. Masking is one layer, not the only control. A is wrong because the mask stays in place. C is wrong because only users with CONTROL see unmasked values by default. D is wrong because default() and random() mask numbers too."
+    }
+  },
+  {
+    "id": "a2cdaa42-3b2c-5066-a21d-23b6488ca924",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which two components does row-level security use together?",
+      "options": {
+        "A": "A masking rule and an UNMASK grant",
+        "B": "A DENY statement and a database role",
+        "C": "A filter predicate and a security policy",
+        "D": "A sensitivity label and an item permission"
+      },
+      "correct": "C",
+      "explanation": "RLS uses a filter predicate, an inline table-valued function that returns true or false per row, and a security policy that binds it to a table. A is masking. B is column and object security. D is classification and sharing."
+    }
+  },
+  {
+    "id": "ad0a5257-b92e-551a-9c56-c67ee9742359",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "For which operations does an RLS filter predicate hide rows from a user?",
+      "options": {
+        "A": "SELECT only",
+        "B": "SELECT, UPDATE, DELETE and INSERT",
+        "C": "INSERT and UPDATE only",
+        "D": "SELECT, UPDATE and DELETE, but not INSERT"
+      },
+      "correct": "D",
+      "explanation": "Rows where the predicate returns false are invisible for SELECT, UPDATE and DELETE, and INSERT is not affected. A leaves out UPDATE and DELETE. B wrongly includes INSERT. C is wrong on both counts."
+    }
+  },
+  {
+    "id": "23bafc3a-e9ac-52d5-b3cd-53f5c2467cf6",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A Sales table has an RLS predicate that returns true only when SalesPerson equals USER_NAME(), with no clause for admins. A workspace Admin queries the table. What do they see?",
+      "options": {
+        "A": "Only rows whose SalesPerson matches their own name, which can be none, because RLS applies to Admins, Members and Contributors too",
+        "B": "All rows, because workspace Admins are exempt from security policies",
+        "C": "All rows, because holding CONTROL overrides a filter predicate",
+        "D": "A permission error, because secured tables reject Admin queries"
+      },
+      "correct": "A",
+      "explanation": "RLS applies to all users, including workspace Admins, Members and Contributors, unless the predicate explicitly includes them. B and C contradict that. D is an invented behaviour."
+    }
+  },
+  {
+    "id": "7e3f7b15-a946-5c50-a3ab-6d1e4db2087c",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do you switch off an RLS security policy temporarily, without dropping it?",
+      "options": {
+        "A": "Drop the filter predicate function",
+        "B": "Set STATE = OFF on the security policy",
+        "C": "REVOKE UNMASK from the affected users",
+        "D": "Add DENY SELECT for each affected user"
+      },
+      "correct": "B",
+      "explanation": "Setting STATE = OFF disables the policy for the time being. A removes the predicate instead of pausing the policy. C is a masking permission. D blocks access rather than lifting a filter."
+    }
+  },
+  {
+    "id": "ef391c5c-8eb4-5689-80f6-28d9d9a0f1a7",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "RLS is open to side-channel attacks, where a crafted query reveals filtered values. What does the module recommend to reduce the risk?",
+      "options": {
+        "A": "Add a second filter predicate to the same table, so each row is checked twice",
+        "B": "Remove the filter predicate and rely on workspace roles alone",
+        "C": "Give every user the UNMASK permission, so masked values are no longer sensitive",
+        "D": "Combine RLS with column-level security and dynamic data masking, and restrict ALTER ANY SECURITY POLICY to trusted users"
+      },
+      "correct": "D",
+      "explanation": "The module advises combining RLS with column-level security and dynamic data masking, and limiting ALTER ANY SECURITY POLICY to trusted users. A does not stop crafted queries. B removes the row filtering. C weakens masking."
+    }
+  },
+  {
+    "id": "f3578e73-6742-5330-9ae0-c27755d0b06d",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "The Receptionist role must read the Patients table but never the MedicalHistory column. Which approach does the module use?",
+      "options": {
+        "A": "GRANT SELECT on dbo.Patients to the role, then DENY SELECT on the MedicalHistory column",
+        "B": "DENY SELECT on dbo.Patients to the role, then GRANT SELECT on the MedicalHistory column",
+        "C": "Add a default() mask to the MedicalHistory column",
+        "D": "Create a security policy with a filter predicate on MedicalHistory"
+      },
+      "correct": "A",
+      "explanation": "Grant SELECT on the table, then DENY SELECT on the sensitive column for the roles that must not see it. B fails because DENY wins over GRANT, so the whole table stays denied. C masks values, but the column stays queryable. D filters rows, not columns."
+    }
+  },
+  {
+    "id": "f3821393-3249-5306-a6cf-5c9df24c4fe2",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A user in the Receptionist role has SELECT on dbo.Patients and a column-level DENY on MedicalHistory. They run a query that selects MedicalHistory. What happens?",
+      "options": {
+        "A": "The column returns XXXX in every row",
+        "B": "The column returns NULL in every row",
+        "C": "They get a permission error for that column, while the rest of the table stays readable",
+        "D": "The query succeeds, with the column silently left out"
+      },
+      "correct": "C",
+      "explanation": "Users without permission to a column get an error when they select it, and the rest of the table stays accessible. A is what a mask would show. B and D are behaviours the module does not describe."
+    }
+  },
+  {
+    "id": "42e46f83-8019-5a6e-8e92-7af3aa7f6730",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Power BI reads a warehouse table in Direct Lake mode, and column-level security is applied to that table. What happens?",
+      "options": {
+        "A": "Queries are blocked until the column-level security is removed",
+        "B": "Queries automatically fall back to DirectQuery mode, and security is still enforced",
+        "C": "Direct Lake keeps working and ignores the column restriction",
+        "D": "The semantic model switches to Import mode"
+      },
+      "correct": "B",
+      "explanation": "When Power BI reads a warehouse table in Direct Lake mode and column-level security applies, queries fall back to DirectQuery, with security still enforced. A, C and D are not what the module states."
+    }
+  },
+  {
+    "id": "6397d1c3-c7da-55d2-b279-e45c818527d4",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A role must read dbo.Sales and correct existing rows, but never add or remove rows. Which permissions fit?",
+      "options": {
+        "A": "SELECT and UPDATE",
+        "B": "SELECT and INSERT",
+        "C": "SELECT and DELETE",
+        "D": "SELECT, INSERT, UPDATE and DELETE"
+      },
+      "correct": "A",
+      "explanation": "SELECT reads data and UPDATE modifies existing rows. B adds rows. C removes rows. D grants all four."
+    }
+  },
+  {
+    "id": "b98f6be8-ab85-5352-ace4-33b95afecb19",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A developer must be able to change the definition of the stored procedure dbo.usp_GetSalesData. Which is the narrowest permission on the procedure from the module's list?",
+      "options": {
+        "A": "EXECUTE",
+        "B": "SELECT",
+        "C": "ALTER",
+        "D": "CONTROL"
+      },
+      "correct": "C",
+      "explanation": "ALTER modifies the definition of a function or stored procedure. A only runs it. B applies to tables and views. D gives full ownership-level rights over the object, which is broader than needed."
+    }
+  },
+  {
+    "id": "e97d9d92-85a0-5da8-b767-fa5eeee7fce8",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A user is granted SELECT on dbo.Payroll through one role and denied SELECT on dbo.Payroll through another. What is the result?",
+      "options": {
+        "A": "GRANT wins, because it was applied first",
+        "B": "The most recent statement wins",
+        "C": "The two cancel out and the user gets default access",
+        "D": "DENY wins, and the user cannot read the table"
+      },
+      "correct": "D",
+      "explanation": "When a user has both a GRANT and a DENY on the same permission, DENY always wins. A, B and C describe rules the module does not use."
+    }
+  },
+  {
+    "id": "1f31f864-17b9-5e62-a241-213151670c62",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Secure a Microsoft Fabric data warehouse",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "secure-a-microsoft-fabric-data-warehouse",
+      "level-2",
+      "order:20",
+      "module:secure-data-warehouse-in-microsoft-fabric",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "An application reads data only through the stored procedure dbo.usp_GetSalesData. Following least privilege, what does it get?",
+      "options": {
+        "A": "SELECT on the underlying Sales tables",
+        "B": "EXECUTE on the procedure, with no direct SELECT on the tables",
+        "C": "CONTROL on the procedure",
+        "D": "ALTER on the procedure and SELECT on the views"
+      },
+      "correct": "B",
+      "explanation": "An application that reads through stored procedures gets EXECUTE on those procedures, not SELECT on the underlying tables. A is the broad table access the module warns against. C and D give more than the application needs."
+    }
+  },
+  {
+    "id": "f092ce65-72ad-5c99-b30c-bfc3ad97b792",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A lakehouse holds employee salary data in a workspace where anyone with Viewer access can export it. Which feature makes the sensitivity visible before someone opens or exports it, and can restrict who opens it?",
+      "options": {
+        "A": "A Promoted endorsement on the lakehouse",
+        "B": "A domain assignment for the workspace",
+        "C": "A lineage view of the lakehouse",
+        "D": "A sensitivity label with a protection policy"
+      },
+      "correct": "D",
+      "explanation": "Sensitivity labels are metadata tags that classify items by sensitivity, are visible for all item types, and can restrict who opens an item through protection policies. A signals trust, not sensitivity. B groups workspaces by business area. C shows how data flows from source to destination."
+    }
+  },
+  {
+    "id": "8f2823d9-7bf0-5c70-be7c-ea541bc85b59",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You apply a sensitivity label to a lakehouse at ingestion. What happens to the warehouse or SQL analytics endpoint, semantic model and reports built from it?",
+      "options": {
+        "A": "Nothing happens to them, so each must be labeled by hand",
+        "B": "The label flows to them automatically through inheritance",
+        "C": "Only the reports built from the lakehouse inherit the label",
+        "D": "They are blocked until their owners relabel them"
+      },
+      "correct": "B",
+      "explanation": "Labels flow with the data automatically through inheritance, so classifying at the source can protect every item built from it. A, C and D contradict that."
+    }
+  },
+  {
+    "id": "cb5933cd-7931-50b6-b41a-ff4a98d1ecc0",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A report that carries a sensitivity label is exported. What does the module say about the label?",
+      "options": {
+        "A": "It travels with the data through supported paths such as Excel, PDF, PowerPoint and Power BI Desktop files",
+        "B": "It is removed on export, so the file can be shared freely",
+        "C": "It stays on the Fabric item and never reaches the exported file",
+        "D": "It travels only with Power BI Desktop files"
+      },
+      "correct": "A",
+      "explanation": "Labels travel with the data when it is exported through supported paths such as Excel, PDF, PowerPoint and Power BI Desktop files. B and C contradict that. D names only one of the supported paths."
+    }
+  },
+  {
+    "id": "8799fe04-3ad7-537b-a509-0863cc6ded56",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Your organization's security team has not set up sensitivity labels yet. What can you do in the meantime, and what is the limit?",
+      "options": {
+        "A": "Use endorsement badges, which control who can open each item",
+        "B": "Create the sensitivity labels yourself in the workspace settings",
+        "C": "Use clear item descriptions, workspace naming conventions and tags, which make sensitivity visible but enforce no access controls",
+        "D": "Wait, because nothing else can signal sensitivity"
+      },
+      "correct": "C",
+      "explanation": "Descriptions, workspace naming conventions and tags make sensitivity visible, but none of them enforce access controls. A is wrong because endorsement signals trust and enforces no access. B is wrong because labels need configuration by the security team. D is wrong because the alternatives exist."
+    }
+  },
+  {
+    "id": "5df60b62-8077-56bb-aaea-f25ac60bc163",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A team skips labeling a lakehouse because it holds only exploratory data. What does the module say?",
+      "options": {
+        "A": "That is fine, since labels are only for production data",
+        "B": "Even exploratory data benefits from a baseline label, because an unlabeled item tells consumers nothing about its sensitivity",
+        "C": "Exploratory items pick up a label from their workspace, so none is needed",
+        "D": "The team should mark the lakehouse as Promoted instead"
+      },
+      "correct": "B",
+      "explanation": "Even exploratory data benefits from a baseline label, since an unlabeled item gives consumers no information about its sensitivity. A is wrong because labels are not limited to production data. C describes a behaviour the module does not state, since inheritance runs downstream from the data item. D confuses endorsement, which signals trust, with classification."
+    }
+  },
+  {
+    "id": "f953505f-1e88-5fae-b2ea-610e71af2552",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A team member with write permission on a semantic model wants to mark it as tested and ready for team use. What can they apply themselves?",
+      "options": {
+        "A": "Certified, because any user with write permission can certify",
+        "B": "Master data, because it applies to semantic models",
+        "C": "Nothing, because every endorsement level needs an authorized reviewer",
+        "D": "Promoted, while Certified and Master data are for authorized reviewers only"
+      },
+      "correct": "D",
+      "explanation": "Promoted can be applied by any user with write permissions. Certified and Master data are for authorized reviewers only. A and B give those levels to a writer. C is wrong because Promoted needs only write permission."
+    }
+  },
+  {
+    "id": "15fd294b-db7b-5339-b900-63af483b416d",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Master data endorsement is limited to which items?",
+      "options": {
+        "A": "Any Fabric or Power BI item except dashboards",
+        "B": "Only items that already carry a sensitivity label",
+        "C": "Items that contain data, such as lakehouses and semantic models",
+        "D": "Only items inside a workspace that has a domain"
+      },
+      "correct": "C",
+      "explanation": "Master data endorsement applies only to items that contain data, such as lakehouses and semantic models. A is the scope for Promoted and Certified, which cover nearly all items except Power BI dashboards. B and D are not conditions the module states."
+    }
+  },
+  {
+    "id": "8af301e6-1ff5-5918-aed9-3269848abd37",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "In a well-governed environment, what does an item with no endorsement signal?",
+      "options": {
+        "A": "That it is understood to be personal, experimental or not yet reviewed",
+        "B": "That it is blocked from catalog searches",
+        "C": "That it has failed certification",
+        "D": "That it is hidden from users without a sensitivity label"
+      },
+      "correct": "A",
+      "explanation": "The absence of endorsement is also a signal: in a well-governed environment, unendorsed items are understood to be personal, experimental or not yet reviewed. B is wrong because unendorsed items are not blocked, they just lack the badge and the search priority. C and D are not meanings the module gives."
+    }
+  },
+  {
+    "id": "2fd12aa5-13ee-59bb-b715-66d94ce87447",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which metadata groups workspaces into business areas such as Sales, Finance or Operations, and sets ownership boundaries?",
+      "options": {
+        "A": "Tags",
+        "B": "Descriptions",
+        "C": "Lineage",
+        "D": "Domains"
+      },
+      "correct": "D",
+      "explanation": "Fabric admins create domains and assign workspaces to them, with subdomains for finer groupings. A categorize individual items, and admins define them while data owners apply them. B explain what an item contains. C shows how data flows."
+    }
+  },
+  {
+    "id": "75404801-46dd-515d-bb3b-cf3b13edec4f",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A consumer wants to check whether a semantic model is built on trusted sources by tracing where its data comes from. Which metadata helps?",
+      "options": {
+        "A": "A description of the item",
+        "B": "A tag such as fiscal year",
+        "C": "Lineage",
+        "D": "A domain assignment"
+      },
+      "correct": "C",
+      "explanation": "Lineage shows how data flows from source to destination, so consumers can trace where data comes from. A and B describe or categorize the item. D groups workspaces by business area."
+    }
+  },
+  {
+    "id": "768c9ea8-76a0-508f-9074-c725407cfd0a",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which part of the OneLake catalog highlights governance gaps, such as items without descriptions or missing sensitivity labels, and offers recommended actions to close them?",
+      "options": {
+        "A": "The Govern section",
+        "B": "The Secure section",
+        "C": "The endorsement settings",
+        "D": "The item's lineage view"
+      },
+      "correct": "A",
+      "explanation": "The Govern section shows insights on gaps, recommended actions with a filtered list of items to fix, and reports on label coverage, endorsement and freshness. B shows who can access what. C and D do not report governance gaps."
+    }
+  },
+  {
+    "id": "7ce69d97-d98b-54ca-b6b4-284826f38821",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A Fabric admin and a data owner both open the Govern section. How do their views differ?",
+      "options": {
+        "A": "They see the same tenant-wide insights, refreshed hourly",
+        "B": "The admin sees tenant-wide insights refreshed daily from admin monitoring storage, while the owner sees insights for the items they own, refreshed when they open the section",
+        "C": "The owner sees tenant-wide insights, while the admin sees only the admin's own items",
+        "D": "Only admins can open the Govern section"
+      },
+      "correct": "B",
+      "explanation": "Admins see tenant-wide insights that refresh daily from admin monitoring storage, and data owners see insights scoped to their own items, refreshed when they access the section. A, C and D each misstate scope or refresh."
+    }
+  },
+  {
+    "id": "91da1922-b85c-5645-8411-a744a557473a",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "The Govern section lists several gaps. Which one leaves sensitive data unprotected?",
+      "options": {
+        "A": "Items without descriptions",
+        "B": "Unendorsed production data",
+        "C": "Items without sensitivity labels",
+        "D": "Reports with stale data"
+      },
+      "correct": "C",
+      "explanation": "Missing sensitivity labels leave sensitive data unprotected. A leaves items invisible to consumers searching the catalog. B looks the same as someone's experiment. D concerns data freshness, not protection."
+    }
+  },
+  {
+    "id": "1dbd4bf8-4096-53b2-af4f-c4e06a69a812",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which capability lets you audit user access and create, edit or delete OneLake security roles from one place, without opening each item?",
+      "options": {
+        "A": "Role management in the Secure section of the OneLake catalog",
+        "B": "Recommended actions in the Govern section",
+        "C": "Protection policies on sensitivity labels",
+        "D": "Domain assignment by a Fabric admin"
+      },
+      "correct": "A",
+      "explanation": "The Secure section gives a centralized view of access, and role management lets you audit access and create, edit or delete security roles in one place. B closes governance gaps. C controls who opens labeled items. D groups workspaces."
+    }
+  },
+  {
+    "id": "9d25a770-ca56-56fd-9da2-e8bcff3d89e8",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do governance signals affect Copilot and data agents?",
+      "options": {
+        "A": "They ignore sensitivity labels and read every item they can see",
+        "B": "They use only items marked Certified and skip Promoted items",
+        "C": "They treat all items alike, so metadata matters only to human consumers",
+        "D": "They prioritize endorsed items over unendorsed ones, follow the same access boundaries that labels set for people, and use metadata as context"
+      },
+      "correct": "D",
+      "explanation": "Copilot and data agents prioritize endorsed items, sensitivity labels set the same access boundaries for AI as for people, and rich metadata gives AI better context. A, B and C each contradict one of those."
+    }
+  },
+  {
+    "id": "42d45c6d-b123-52e4-b44e-28d364c81d45",
+    "type": "mcq",
+    "domain": "maintain-solution",
+    "topic": "Govern analytics data in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "maintain-solution",
+      "govern-analytics-data-in-microsoft-fabric",
+      "level-2",
+      "order:21",
+      "module:fabric-govern-analytics-data",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which pairing of governance signal and what it tells consumers is right?",
+      "options": {
+        "A": "Endorsement shows what is sensitive, classification shows what is trusted, and security controls show where data came from",
+        "B": "Classification shows what is sensitive, endorsement shows what is trusted, and security controls decide who can open and use the data",
+        "C": "Classification shows what is trusted, endorsement shows who can open the data, and security controls show what is sensitive",
+        "D": "Classification and endorsement decide who can open the data, and security controls show what is trusted"
+      },
+      "correct": "B",
+      "explanation": "Classification tells consumers what is sensitive, endorsement tells them what is trusted, and security controls determine who can actually open and use the data. A, C and D swap those roles."
+    }
+  }
+]
