@@ -37,6 +37,13 @@
  * a two-option MCQ (A = True, B = False) — the mcq schema requires only A and
  * B, so no filler distractors have to be invented.
  *
+ * A newer per-module format is also accepted (see isNewFormat), detected by a
+ * `## Questions` heading. It carries the module slug in a `**Learn module:**
+ * <slug>` bullet and the domain in `**Exam link:** Domain <n>`, lists
+ * questions as `**Q<n>.**` with A.–D. options, and answers them under a
+ * `## Answer key` as `**Q<n>. <letter>.** <rationale>`. Every such question is
+ * a four-option MCQ filed at difficulty 2.
+ *
  * IDs are UUIDv5 over "<file stem>#<question number>", so re-running the
  * import is idempotent — the same question keeps the same id and the seed
  * CLI's cross-bank duplicate check stays happy.
@@ -103,6 +110,13 @@ interface ModuleInfo {
    * Only the `order:` tag follows the current filename.
    */
   idStem: string;
+  /**
+   * Study-order number, used for the `order:` tag when the quiz filename has
+   * no leading number (the newer `## Questions` format names files by title,
+   * e.g. "DP-600 MCQs 5.1 …", not "19-…"). A leading number in the filename
+   * still wins, so a renumbered old-format file keeps behaving as before.
+   */
+  order?: number;
 }
 
 const MODULES: Record<string, ModuleInfo> = {
@@ -223,19 +237,22 @@ const MODULES: Record<string, ModuleInfo> = {
     title: 'Secure data access in Microsoft Fabric',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'DP-600_secure-data-access-in-fabric', // study order 19
+    idStem: 'DP-600_secure-data-access-in-fabric',
+    order: 19,
   },
   'secure-data-warehouse-in-microsoft-fabric': {
     title: 'Secure a Microsoft Fabric data warehouse',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'DP-600_secure-data-warehouse-in-microsoft-fabric', // study order 20
+    idStem: 'DP-600_secure-data-warehouse-in-microsoft-fabric',
+    order: 20,
   },
   'fabric-govern-analytics-data': {
     title: 'Govern analytics data in Microsoft Fabric',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'DP-600_fabric-govern-analytics-data', // study order 21
+    idStem: 'DP-600_fabric-govern-analytics-data',
+    order: 21,
   },
 };
 
@@ -401,7 +418,178 @@ function parseAnswers(body: string, file: string): Map<number, ParsedAnswer> {
   return map;
 }
 
+/**
+ * The newer per-module format (lp5 onward) is detected by a `## Questions`
+ * heading. It carries the module slug in a `**Learn module:** <slug>` bullet
+ * and the primary domain in `**Exam link:** Domain <n>`, lists questions as
+ * `**Q<n>.**` with A.–D. options, and answers them under `## Answer key` as
+ * `**Q<n>. <letter>.** <rationale>`. The older Section A/B/C files, with their
+ * `Source module:` URL and `DP-600 domains:` line, are left to the original
+ * parser below.
+ */
+function isNewFormat(body: string): boolean {
+  return /^##\s+Questions\s*$/m.test(body);
+}
+
+/** Exam-skills domain numbers (DP-600, skills measured as of 2026-10-19). */
+const DOMAIN_BY_NUMBER: Record<string, Domain> = {
+  '1': 'maintain-solution',
+  '2': 'prepare-data',
+  '3': 'semantic-models',
+};
+
+/**
+ * New-format files hold one flat list rather than recall/scenario sections, so
+ * there is no per-question difficulty signal. They are exam-style practice
+ * questions, so each is filed at the middle level.
+ */
+const NEW_FORMAT_DIFFICULTY: 1 | 2 | 3 = 2;
+
+/** "**Learn module:** secure-data-access-in-fabric. Units used: …" */
+function parseModuleSlugNew(body: string): string | undefined {
+  return body.match(/\*\*Learn module:\*\*\s*([a-z0-9][a-z0-9-]*)/i)?.[1];
+}
+
+/** "**Exam link:** Domain 1, subskills …" — the first number is the domain. */
+function parseDomainNew(body: string, file: string): Domain {
+  const n = body.match(/\*\*Exam link:\*\*\s*Domain\s*(\d+)/i)?.[1];
+  const domain = n ? DOMAIN_BY_NUMBER[n] : undefined;
+  if (!domain) {
+    warn(`${file}: no "**Exam link:** Domain <n>" header; defaulted to maintain-solution`);
+    return 'maintain-solution';
+  }
+  return domain;
+}
+
+function parseQuestionsNew(body: string, file: string): ParsedQuestion[] {
+  const start = body.match(/^##\s+Questions\s*$/m);
+  if (!start) return [];
+  const end = body.match(/^##\s+Answer key/im)?.index ?? body.length;
+  const chunk = body.slice(start.index! + start[0].length, end);
+
+  const out: ParsedQuestion[] = [];
+  // A question runs from its "**Q<n>.**" marker to the next one (or chunk end).
+  const qRe = /^\*\*Q(\d+)\.\*\*\s*([\s\S]*?)(?=^\*\*Q\d+\.\*\*|$(?![\s\S]))/gm;
+  for (const m of chunk.matchAll(qRe)) {
+    const number = Number(m[1]);
+    const raw = m[2]!.trim();
+    const optRe = /^([A-D])\.\s+(.+)$/gm;
+    const options = {} as Record<'A' | 'B' | 'C' | 'D', string>;
+    let promptEnd = raw.length;
+    for (const o of raw.matchAll(optRe)) {
+      if (o.index! < promptEnd) promptEnd = o.index!;
+      options[o[1] as 'A'] = plain(o[2]!);
+    }
+    const missing = (['A', 'B', 'C', 'D'] as const).filter((k) => !options[k]);
+    if (missing.length > 0) {
+      warn(`${file} Q${number}: missing option(s) ${missing.join(', ')}; skipped`);
+      continue;
+    }
+    // section is unused for this format (difficulty is fixed), 'A' is filler.
+    out.push({ number, section: 'A', prompt: plain(raw.slice(0, promptEnd)), options });
+  }
+  return out;
+}
+
+function parseAnswersNew(body: string, file: string): Map<number, ParsedAnswer> {
+  const map = new Map<number, ParsedAnswer>();
+  const keyStart = body.match(/^##\s+Answer key.*$/im);
+  if (!keyStart) {
+    warn(`${file}: no "## Answer key" section; every question in this file is unanswerable`);
+    return map;
+  }
+  const chunk = body.slice(keyStart.index! + keyStart[0].length);
+  // "**Q1. C.** rationale" — a bare letter, optionally restated after a dash.
+  const re =
+    /^\*\*Q(\d+)\.\s*([A-D])(?:\s*[—–-]\s*[^*]*?)?\.?\*\*\s*([\s\S]*?)(?=^\*\*Q\d+\.|^---|$(?![\s\S]))/gm;
+  for (const m of chunk.matchAll(re)) {
+    const number = Number(m[1]);
+    map.set(number, { number, verdict: m[2]!, explanation: plain(m[3] ?? '') });
+  }
+  return map;
+}
+
+/** Build items from a new-format (`## Questions`) file. Four-option MCQ only. */
+function buildItemsNewFormat(file: string, body: string): BankItem[] {
+  const stem = file.replace(/\.md$/, '');
+  const domain = parseDomainNew(body, file);
+  const headingTitle = plain(body.match(/^#\s+(.+)$/m)?.[1] ?? stem);
+
+  const slug = parseModuleSlugNew(body);
+  const info = slug ? MODULES[slug] : undefined;
+  if (slug && !info) {
+    warn(`${file}: module "${slug}" is not in MODULES; using the file heading as topic and tagging no learning path`);
+  } else if (!slug) {
+    warn(`${file}: no parsable "**Learn module:**" slug; using the file heading as topic`);
+  }
+  const topic = info?.title ?? headingTitle;
+
+  // These files are named by title, not by study order, so prefer a leading
+  // number in the filename but fall back to the module's registered order.
+  const orderPrefix = stem.match(/^(\d+)/)?.[1];
+  const orderNum = orderPrefix ? Number(orderPrefix) : info?.order;
+  if (orderNum === undefined) {
+    warn(`${file}: no leading number in the filename and no "order" in MODULES; the module picker falls back to alphabetical order`);
+  }
+  const orderTag = orderNum !== undefined ? `order:${orderNum}` : undefined;
+  const pathTags = (info?.paths ?? []).map((p) => `path:${p}`);
+  const moduleTag = slug ? `module:${slug}` : undefined;
+  const primaryPathTag = info?.primaryPath ? `primary-path:${info.primaryPath}` : undefined;
+
+  const questions = parseQuestionsNew(body, file);
+  const answers = parseAnswersNew(body, file);
+  const difficulty = NEW_FORMAT_DIFFICULTY;
+  const items: BankItem[] = [];
+
+  for (const q of questions) {
+    const a = answers.get(q.number);
+    if (!a) {
+      warn(`${file} Q${q.number}: no answer-key entry; skipped`);
+      continue;
+    }
+    if (!/^[A-D]$/.test(a.verdict)) {
+      warn(`${file} Q${q.number}: answer "${a.verdict}" is not A–D; skipped`);
+      continue;
+    }
+    const id = uuidv5(`${info?.idStem ?? stem}#${q.number}`, NS);
+    const tags = [
+      domain,
+      slugify(topic),
+      `level-${difficulty}`,
+      ...(orderTag ? [orderTag] : []),
+      ...(moduleTag ? [moduleTag] : []),
+      ...pathTags,
+      ...(primaryPathTag ? [primaryPathTag] : []),
+    ];
+    const explanation = capped(a.explanation, LIMITS.explanation, `${file} Q${q.number} explanation`);
+    const options = Object.fromEntries(
+      (['A', 'B', 'C', 'D'] as const).map((k) => [
+        k,
+        capped(q.options![k], LIMITS.mcqOption, `${file} Q${q.number} option ${k}`),
+      ]),
+    ) as Record<'A' | 'B' | 'C' | 'D', string>;
+
+    items.push({
+      id,
+      type: 'mcq',
+      domain,
+      topic,
+      difficulty,
+      source: 'bank',
+      tags,
+      content: {
+        question: capped(q.prompt, LIMITS.mcqQuestion, `${file} Q${q.number} question`),
+        options,
+        correct: a.verdict,
+        explanation,
+      },
+    });
+  }
+  return items;
+}
+
 function buildItems(file: string, body: string): BankItem[] {
+  if (isNewFormat(body)) return buildItemsNewFormat(file, body);
   const stem = file.replace(/\.md$/, '');
   const domain = parseDomain(body, file);
   const headingTitle = plain(body.match(/^#\s+(.+)$/m)?.[1] ?? stem).replace(

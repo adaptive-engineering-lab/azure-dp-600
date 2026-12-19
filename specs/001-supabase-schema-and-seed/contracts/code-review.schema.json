@@ -57,10 +57,9 @@
   "$defs": {
     "domain": {
       "enum": [
+        "maintain-solution",
         "prepare-data",
-        "model-data",
-        "visualize-analyze",
-        "manage-secure"
+        "semantic-models"
       ]
     },
     "source": { "enum": ["bank", "ai-generated"] }
