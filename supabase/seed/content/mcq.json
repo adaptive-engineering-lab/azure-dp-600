@@ -2464,6 +2464,2246 @@
     }
   },
   {
+    "id": "5c37b81c-8758-5828-9f7e-549903db9cfa",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Fabric data store supports structured, semi-structured, and unstructured data, with Spark plus read-only T-SQL access to its tables?",
+      "options": {
+        "A": "Warehouse",
+        "B": "Lakehouse",
+        "C": "Eventhouse",
+        "D": "SQL database in Fabric"
+      },
+      "correct": "B",
+      "explanation": "A lakehouse handles structured, semi-structured, and unstructured data with Spark and read-only T-SQL over its tables. A is structured-only, C is time-series/event focused, and D is an operational store outside this module's scope."
+    }
+  },
+  {
+    "id": "52780749-14a4-5252-9b4c-a66e130dc202",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A team's analysts know SQL and want to read curated tables that another team already maintains in a lakehouse. What additional requirement would justify creating a warehouse instead of reading through the lakehouse SQL analytics endpoint?",
+      "options": {
+        "A": "The team needs to maintain analytical tables with coordinated T-SQL writes",
+        "B": "The team simply prefers SQL syntax",
+        "C": "The data will eventually be used in a Power BI report",
+        "D": "The team only needs read-only access"
+      },
+      "correct": "A",
+      "explanation": "A warehouse is justified when the team must maintain analytical tables with coordinated T-SQL writes — reading alone can go through the lakehouse SQL analytics endpoint. B, C and D are all satisfied without a warehouse."
+    }
+  },
+  {
+    "id": "347889b6-d941-5555-8a5b-0370be462110",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Fabric integration point references data in another store without duplicating it?",
+      "options": {
+        "A": "A full COPY INTO load",
+        "B": "Importing the data into a semantic model",
+        "C": "A shortcut",
+        "D": "A staging table"
+      },
+      "correct": "C",
+      "explanation": "A shortcut references data in another store without duplicating it. A and D create copies, and B imports data into a model."
+    }
+  },
+  {
+    "id": "54c03307-0981-591b-adc9-456de609d6de",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "To expose an eventhouse's KQL database tables as Delta tables to other Fabric engines, what must you do?",
+      "options": {
+        "A": "Nothing — every eventhouse table is already available through a shortcut",
+        "B": "Turn on OneLake availability",
+        "C": "Convert the eventhouse into a lakehouse",
+        "D": "Create a warehouse on top of it"
+      },
+      "correct": "B",
+      "explanation": "Turning on OneLake availability exposes KQL database data as Delta tables to other Fabric engines; you can't assume it's already shared. A is false, and C and D aren't how eventhouse data is exposed."
+    }
+  },
+  {
+    "id": "19457ba9-30af-52a1-b51c-36adde434da8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A team uploads JSON log files to a lakehouse's Files area and expects to query them through the SQL analytics endpoint, but can't. Why?",
+      "options": {
+        "A": "The SQL analytics endpoint is temporarily unavailable",
+        "B": "The endpoint exposes read-only table data (supported Delta tables), not arbitrary raw files; the files must be transformed and registered as tables",
+        "C": "Files in a lakehouse can never be queried by any engine",
+        "D": "The team needs a separate warehouse license"
+      },
+      "correct": "B",
+      "explanation": "The SQL analytics endpoint exposes read-only table data (supported Delta tables), not arbitrary raw files — uploading files doesn't make them SQL-queryable until they're transformed and registered as tables. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "ee8147f3-2a78-56ab-a4a8-3fd2beb24595",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A university team uses PySpark to combine CSV measurements and JSON instrument logs, and other researchers need SQL reads over the curated results. Which store best supports both needs?",
+      "options": {
+        "A": "A warehouse with only T-SQL transformations",
+        "B": "An eventhouse with KQL ingestion rules",
+        "C": "A lakehouse with curated Delta tables",
+        "D": "Two separate stores, one per team"
+      },
+      "correct": "C",
+      "explanation": "A lakehouse with curated Delta tables supports PySpark preparation of mixed formats and read-only SQL access to the results, serving both teams without duplication. A and B don't fit the mixed-format Spark need, and D copies data unnecessarily."
+    }
+  },
+  {
+    "id": "ef8997c7-0b01-5749-a6f9-3744449a55df",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A team needs to update two related lakehouse tables together through T-SQL and proposes adding a stored procedure to the lakehouse SQL analytics endpoint. Why doesn't that meet the requirement?",
+      "options": {
+        "A": "Stored procedures aren't supported on the endpoint at all",
+        "B": "The endpoint provides read-only table data and can't perform T-SQL writes to lakehouse tables",
+        "C": "Stored procedures can't contain T-SQL statements",
+        "D": "The lakehouse tables must be deleted first"
+      },
+      "correct": "B",
+      "explanation": "The lakehouse SQL analytics endpoint provides read-only table data; a stored procedure there can't perform T-SQL writes to lakehouse tables, so coordinated writes need a warehouse. A and C are false, and D is irrelevant."
+    }
+  },
+  {
+    "id": "57f618a6-e0cf-580e-8b3a-e507f31aa7fa",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which statement about Power BI access to lakehouse tables is correct?",
+      "options": {
+        "A": "Power BI can read lakehouse data only by first exporting it to CSV",
+        "B": "Power BI Direct Lake routes all table data through the SQL analytics endpoint",
+        "C": "Power BI requires a warehouse in order to read lakehouse tables",
+        "D": "Power BI semantic models can use Direct Lake over supported OneLake tables, without routing that table data through the SQL endpoint"
+      },
+      "correct": "D",
+      "explanation": "Power BI semantic models can use Direct Lake over supported OneLake tables, and that access doesn't route table data through the SQL endpoint. A, B and C misstate Power BI's access options."
+    }
+  },
+  {
+    "id": "fb6c9cdc-6dcb-57d9-b80b-b3e3164ff13d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A load updates a product dimension and related sales facts; the dimension commits but the fact load fails. Which ACID property, enforced via an explicit transaction, keeps reports from seeing that partial load?",
+      "options": {
+        "A": "Atomicity — both sets of changes commit, or neither does",
+        "B": "Consistency",
+        "C": "Durability",
+        "D": "Isolation"
+      },
+      "correct": "A",
+      "explanation": "Atomicity ensures both the dimension and fact changes commit together or neither does, preventing a partially committed load. B, C and D are real ACID properties but don't describe the all-or-nothing guarantee at issue."
+    }
+  },
+  {
+    "id": "e79ca839-a369-5061-9225-91e710e9d37f",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A warehouse load wraps customer and payment inserts in one transaction, yet duplicate customer keys still enter the data. What actually addresses the gap?",
+      "options": {
+        "A": "Declare a warehouse primary key and repeat the load",
+        "B": "Move the whole load into a single stored procedure",
+        "C": "Validate key uniqueness before accepting the load, because Fabric warehouse doesn't enforce key constraints",
+        "D": "Enable snapshot isolation on the load"
+      },
+      "correct": "C",
+      "explanation": "Fabric warehouse doesn't enforce primary-key, foreign-key, or unique constraints, so the load must validate key uniqueness before accepting it; the transaction only commits accepted changes together. A relies on unenforced constraints, and B and D don't check uniqueness."
+    }
+  },
+  {
+    "id": "0003db16-fdc7-556f-9db0-ce0c1fffedf8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Fabric warehouse uses which mechanism so that each transaction reads a consistent view of committed data and doesn't see others' uncommitted changes?",
+      "options": {
+        "A": "Dirty reads",
+        "B": "Table locking only",
+        "C": "Two-phase commit across workspaces",
+        "D": "Snapshot isolation"
+      },
+      "correct": "D",
+      "explanation": "Fabric uses snapshot isolation so each transaction reads a consistent view of committed data without seeing others' uncommitted changes. A, B and C don't describe Fabric's isolation model."
+    }
+  },
+  {
+    "id": "e60c1dee-2c73-51d1-b5e9-8cf375effd67",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A logistics team needs to join existing warehouse tables with supported lakehouse tables in the same workspace, and only needs the query results. Which approach avoids creating another stored copy?",
+      "options": {
+        "A": "Load the lakehouse rows into a new staging table",
+        "B": "Load a new warehouse fact table before each query",
+        "C": "Use a cross-database query through the SQL analytics endpoint",
+        "D": "Copy the lakehouse tables into a new warehouse"
+      },
+      "correct": "C",
+      "explanation": "A cross-database query through the lakehouse SQL analytics endpoint (same workspace, permissions in place) returns results without a stored copy. A, B and D all materialize another copy."
+    }
+  },
+  {
+    "id": "c4c8c3b1-4d37-5ccc-86b3-6be70d2687b3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "An energy operator loads historical equipment logs in nightly batches; engineers need KQL text searches and time-window comparisons. What justifies evaluating an eventhouse despite the batch arrival?",
+      "options": {
+        "A": "Event-oriented searches and time-series analysis are the main task",
+        "B": "Coordinated row updates across relational tables are required",
+        "C": "The work is mixed-document transformation with PySpark",
+        "D": "The data arrives only once per night"
+      },
+      "correct": "A",
+      "explanation": "Event-oriented searches and time-series comparisons justify an eventhouse even when data arrives in batches — choose by how the team investigates, not how often data arrives. B points to a warehouse, C to a lakehouse, and D is irrelevant to the choice."
+    }
+  },
+  {
+    "id": "b67b63f7-aec7-5fff-88ff-0e98bfcf7433",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which statement about an eventhouse is correct?",
+      "options": {
+        "A": "An eventhouse is itself a Fabric workspace",
+        "B": "An eventhouse can contain only a single KQL database",
+        "C": "An eventhouse replaces Eventstream for ingestion",
+        "D": "An eventhouse groups one or more KQL databases as an item within a workspace, sharing compute"
+      },
+      "correct": "D",
+      "explanation": "An eventhouse groups one or more KQL databases as an item within a workspace and shares compute across them. A, B and C are each false."
+    }
+  },
+  {
+    "id": "e9674e30-0fa9-5749-b3f0-3ed4afdb3e0d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Operations retains eventhouse events for 30 days and turns on OneLake availability; finance expects to reach a year of that data through the shared Delta access. Why doesn't OneLake availability alone satisfy finance?",
+      "options": {
+        "A": "OneLake availability disables KQL queries on the database",
+        "B": "Delta format can't store a year of data",
+        "C": "Finance needs a separate warehouse license",
+        "D": "Shared Delta access follows the source KQL database's retention policy, so only the retained 30 days are reachable — it isn't an independent archive"
+      },
+      "correct": "D",
+      "explanation": "OneLake availability provides shared Delta access that follows the source KQL database's retention policy, so only the 30 retained days are reachable — it's not an independent archive. A, B and C are wrong."
+    }
+  },
+  {
+    "id": "1adb5f27-b60a-5bcb-b2bf-af70b3cd25ed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Choose data stores in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "choose-data-stores-in-microsoft-fabric",
+      "level-2",
+      "order:6",
+      "module:choose-data-store-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A transport team turns on OneLake availability for eventhouse data retained 30 days but needs a year of history. Which recommendation addresses the retention gap?",
+      "options": {
+        "A": "Plan an appropriate retention period, or route events to a separately retained copy such as a lakehouse",
+        "B": "Use the Delta shortcut as an independent long-term archive",
+        "C": "Increase the dashboard refresh frequency",
+        "D": "Convert the eventhouse into a warehouse"
+      },
+      "correct": "A",
+      "explanation": "To keep a year of history, plan an appropriate retention period in the source, or route events to a separately retained copy such as a lakehouse. B misuses the shortcut, and C and D don't address retention."
+    }
+  },
+  {
+    "id": "1dfee3d3-25d0-566b-b1ff-27ff4364b724",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which schema is recommended for most analytics workloads in Fabric and is a prerequisite for enterprise Power BI semantic models?",
+      "options": {
+        "A": "A snowflake schema",
+        "B": "A star schema",
+        "C": "A fully normalized (3NF) schema",
+        "D": "A single flat table"
+      },
+      "correct": "B",
+      "explanation": "A star schema is recommended for most Fabric analytics and is a prerequisite for enterprise Power BI semantic models, giving fewer joins and an intuitive structure. A adds joins, and C and D aren't the recommended analytical design."
+    }
+  },
+  {
+    "id": "13847b91-a92c-55e4-acf6-c49fe7e70635",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You built a snowflake schema and now want a Power BI semantic model with a product hierarchy. What must you do, and why?",
+      "options": {
+        "A": "Nothing — Power BI builds hierarchies across tables automatically",
+        "B": "Normalize the fact table as well",
+        "C": "Create a view that joins the snowflake dimension tables back together, because Power BI hierarchies require columns from a single table",
+        "D": "Convert the whole model to one flat table"
+      },
+      "correct": "C",
+      "explanation": "Power BI hierarchies require columns from a single table, so a snowflake model needs a view that joins the normalized dimension tables back together. A is false, and B and D are unnecessary or wrong."
+    }
+  },
+  {
+    "id": "78f85529-9fd4-5ace-a2cf-c2ae58d50834",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which table stores the numeric, aggregatable measurements of business events?",
+      "options": {
+        "A": "The fact table",
+        "B": "The dimension table",
+        "C": "A role-playing dimension",
+        "D": "A junk dimension"
+      },
+      "correct": "A",
+      "explanation": "The fact table stores the numeric, aggregatable measurements of business events. B provides descriptive context, and C and D are kinds of dimension."
+    }
+  },
+  {
+    "id": "4dfbcc65-7a6c-53a1-b85f-88e087a31ff0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "When is a snowflake schema a reasonable choice?",
+      "options": {
+        "A": "For every analytics workload, by default",
+        "B": "When you want the fewest possible joins",
+        "C": "When you want to maximize Copilot accuracy",
+        "D": "When a dimension is extremely large, or you need keys relating data at different levels of granularity"
+      },
+      "correct": "D",
+      "explanation": "Snowflaking is reasonable when a dimension is extremely large (storage outweighs query performance) or you need keys relating data at different grain levels. A, B and C describe the star schema's strengths, not reasons to snowflake."
+    }
+  },
+  {
+    "id": "8108209b-1dcd-5fd5-92d9-451431dcb258",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What is the single most important fact-table design decision, and when should you make it?",
+      "options": {
+        "A": "Define the grain (what one row represents) first, before identifying dimension keys and measures",
+        "B": "Choose the measure data types, done last",
+        "C": "Pick the table-name prefix, done first",
+        "D": "Decide the number of partitions, done first"
+      },
+      "correct": "A",
+      "explanation": "Define the grain — what one row represents — first; it determines which dimension keys and measures belong in the table. B, C and D are minor or later decisions."
+    }
+  },
+  {
+    "id": "415f3c90-0436-5a08-85fe-d8895d69dc56",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "An order number stored directly on the fact table — describing the event without needing its own dimension table — is called what?",
+      "options": {
+        "A": "A surrogate key",
+        "B": "A degenerate dimension",
+        "C": "A conformed dimension",
+        "D": "A semi-additive measure"
+      },
+      "correct": "B",
+      "explanation": "An attribute like an order number stored on the fact table, describing the event without a separate dimension, is a degenerate dimension. A is a key, C is a shared dimension, and D is a measure type."
+    }
+  },
+  {
+    "id": "e3ac84b9-3263-5647-87b8-294633c4a95c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which fact table type creates a row when a process begins and updates it as milestones (placed, shipped, delivered) are reached, using multiple date keys?",
+      "options": {
+        "A": "A transaction fact table",
+        "B": "A periodic snapshot fact table",
+        "C": "An accumulating snapshot fact table",
+        "D": "A factless fact table"
+      },
+      "correct": "C",
+      "explanation": "An accumulating snapshot fact table opens a row when a process starts and updates it as milestones are reached, with multiple date keys and duration measures. A records fixed events, B records periodic state, and D has no measures."
+    }
+  },
+  {
+    "id": "2b9d2712-6e55-5538-95f0-ba988d9ed1da",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "An inventory level can be summed across products but not across time. What kind of measure is it?",
+      "options": {
+        "A": "Additive",
+        "B": "Non-additive",
+        "C": "Degenerate",
+        "D": "Semi-additive"
+      },
+      "correct": "D",
+      "explanation": "An inventory level is semi-additive: summable across some dimensions (products) but not across time. A sums across all, B across none, and C is not a measure-additivity category."
+    }
+  },
+  {
+    "id": "bded9f3e-807c-5a20-bf60-254196ee3a9c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Why use a system-generated surrogate key as a dimension's primary key, even when a natural key exists?",
+      "options": {
+        "A": "It insulates the warehouse from source key changes, consolidates multiple sources, and supports SCD Type 2 versioning",
+        "B": "It is required by T-SQL syntax",
+        "C": "It stores the dimension's descriptive attributes",
+        "D": "It removes the need for a fact table"
+      },
+      "correct": "A",
+      "explanation": "A surrogate key insulates the warehouse from source key changes, consolidates multiple sources without conflicts, and gives each SCD Type 2 version a distinct key. B, C and D are false."
+    }
+  },
+  {
+    "id": "5f18e368-a7a5-5abd-a0fb-3d8fd848d659",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A sales fact references the date dimension three times — order date, ship date, delivery date — using one physical table. What is this?",
+      "options": {
+        "A": "A conformed dimension",
+        "B": "A role-playing dimension",
+        "C": "A junk dimension",
+        "D": "A snowflaked dimension"
+      },
+      "correct": "B",
+      "explanation": "A single physical dimension referenced several times in one fact table, each as a different role, is a role-playing dimension. A is shared across fact tables, C consolidates flags, and D is a normalization style."
+    }
+  },
+  {
+    "id": "8623ff21-ca11-509f-a59a-78f05f50e809",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Several low-cardinality flags and status indicators are cluttering the fact table with foreign keys. What consolidates them into a single table with a surrogate key?",
+      "options": {
+        "A": "A conformed dimension",
+        "B": "A degenerate dimension",
+        "C": "A junk dimension",
+        "D": "A role-playing dimension"
+      },
+      "correct": "C",
+      "explanation": "A junk dimension consolidates many small, low-cardinality attributes into one table with a surrogate key, cutting fact-table foreign keys. A, B and D are different dimension concepts."
+    }
+  },
+  {
+    "id": "ac105139-5463-5317-b4ed-cd623112ec24",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Fact_Sales and Fact_Inventory both reference the same Dim_Product and Dim_Date so analysts can compare across both processes consistently. What are those shared dimensions called?",
+      "options": {
+        "A": "Role-playing dimensions",
+        "B": "Junk dimensions",
+        "C": "Snowflaked dimensions",
+        "D": "Conformed dimensions"
+      },
+      "correct": "D",
+      "explanation": "A dimension shared across multiple fact tables for consistent cross-process analysis is a conformed dimension. A, B and C don't describe sharing across fact tables."
+    }
+  },
+  {
+    "id": "69b9e20b-8552-5297-b40a-4d509e8380ec",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which SCD type inserts a new row for each change — new surrogate key, start/end dates, and an is-current flag — to preserve full history?",
+      "options": {
+        "A": "Type 2",
+        "B": "Type 1",
+        "C": "Type 0",
+        "D": "Type 3"
+      },
+      "correct": "A",
+      "explanation": "SCD Type 2 adds a new row per change — new surrogate key, start/end dates, and is-current flag — preserving full history. B overwrites, C never changes, and D adds a column for one prior value."
+    }
+  },
+  {
+    "id": "260748e5-3959-5d8e-9051-9ecb3412b3c5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A salesperson moves to a new region and you overwrite the region attribute (SCD Type 1). What happens to their past sales in reports?",
+      "options": {
+        "A": "Past sales keep the old region",
+        "B": "All their past sales now appear under the new region, because Type 1 keeps no history",
+        "C": "A new historical row is created automatically",
+        "D": "The fact table rows are deleted"
+      },
+      "correct": "B",
+      "explanation": "Type 1 overwrites with no history, so all of the salesperson's past sales now report under the new region. A, C and D describe other SCD behaviors, not Type 1."
+    }
+  },
+  {
+    "id": "d9de3a9d-aa6b-585c-9ea2-9a340659aa40",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which SCD type adds a column (for example CurrentRegion and PreviousRegion) to track only the current versus one prior value, losing intermediate changes?",
+      "options": {
+        "A": "Type 2",
+        "B": "Type 6",
+        "C": "Type 3",
+        "D": "Type 0"
+      },
+      "correct": "C",
+      "explanation": "SCD Type 3 adds a column for the previous value alongside the current one, tracking only current-vs-prior and losing intermediate changes. A keeps full history, B is the hybrid, and D never changes."
+    }
+  },
+  {
+    "id": "d0a5a8a1-8e04-5dd4-a212-c626a234f470",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Design dimensional models for analytics in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "design-dimensional-models-for-analytics-in-microsoft-fabric",
+      "level-2",
+      "order:7",
+      "module:design-dimensional-models-fabric",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What is the recommended practice when applying SCD Type 2 tracking?",
+      "options": {
+        "A": "Apply Type 2 to every attribute for safety",
+        "B": "Never combine Type 2 with surrogate keys",
+        "C": "Store no dates on Type 2 rows",
+        "D": "Track history only on attributes the business needs it for, and use Type 1 for the rest"
+      },
+      "correct": "D",
+      "explanation": "Track history (Type 2) only on attributes the business needs it for, and use Type 1 for the rest, to keep the dimension manageable. A, B and C are poor or incorrect practices."
+    }
+  },
+  {
+    "id": "718776bd-44cb-59e8-ab0e-ba36ecc9cb25",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Dataflows Gen2 are best described as what?",
+      "options": {
+        "A": "A Spark-based distributed compute engine",
+        "B": "A low-code cloud ETL tool that uses Power Query, where each transformation is recorded as an applied step",
+        "C": "A T-SQL stored-procedure framework",
+        "D": "A real-time streaming ingestion service"
+      },
+      "correct": "B",
+      "explanation": "Dataflows Gen2 are a low-code cloud ETL tool built on Power Query, where every transformation is recorded as an auditable, repeatable applied step. A, C and D describe other Fabric tools."
+    }
+  },
+  {
+    "id": "7b10ba6d-b40a-5962-aa3e-66f4e043c2dd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You want each refresh to load only new or changed rows using a DateTime column, to cut refresh time on a large dataset. Which destination update method?",
+      "options": {
+        "A": "Replace",
+        "B": "Append",
+        "C": "Full reload",
+        "D": "Incremental refresh"
+      },
+      "correct": "D",
+      "explanation": "Incremental refresh loads only new or changed data using a DateTime column, cutting refresh time and resource use. A reloads everything, B always appends, and C is not an update method."
+    }
+  },
+  {
+    "id": "f8d5bbb3-98c7-5cb6-b6f3-aa7ea12bafe9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What happens if you don't configure a data destination for a dataflow?",
+      "options": {
+        "A": "The dataflow still runs and processes the transformations; you can use it as a source in a pipeline or from Power BI",
+        "B": "The dataflow fails to publish",
+        "C": "The transformed data is permanently lost",
+        "D": "It automatically loads to a warehouse by default"
+      },
+      "correct": "A",
+      "explanation": "A destination is optional — the dataflow still runs its transformations, and you can consume it as a source in a pipeline or from Power BI. B, C and D are false."
+    }
+  },
+  {
+    "id": "00942176-0e45-5ea7-943a-5512a22143ed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which scenario is a reason to choose Spark notebooks or T-SQL instead of a dataflow?",
+      "options": {
+        "A": "Your team prefers low-code Power Query",
+        "B": "The work is simple filtering, merging, and reshaping",
+        "C": "Large-scale distributed processing, or logic needing stored procedures and complex DML",
+        "D": "You need the same data loaded to both a lakehouse and a warehouse"
+      },
+      "correct": "C",
+      "explanation": "Large-scale distributed processing and logic needing stored procedures or complex DML point to Spark notebooks or T-SQL. A, B and D are all cases where a dataflow fits well."
+    }
+  },
+  {
+    "id": "85b09ea4-f188-500d-bd59-fc0f6a766c22",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A dataflow loads to an Azure Data Explorer / KQL database destination. Which update method is supported?",
+      "options": {
+        "A": "Replace only",
+        "B": "Incremental refresh",
+        "C": "Any update method",
+        "D": "Append only"
+      },
+      "correct": "D",
+      "explanation": "Azure Data Explorer and KQL database destinations support only the Append update method. A, B and C overstate what those destinations allow."
+    }
+  },
+  {
+    "id": "b4eb974e-3da1-55d4-bcee-e912a217551d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In Power Query, which operation joins two queries on matching columns, like a SQL JOIN?",
+      "options": {
+        "A": "Merge queries",
+        "B": "Append queries",
+        "C": "Group by",
+        "D": "Unpivot columns"
+      },
+      "correct": "A",
+      "explanation": "Merge queries joins two queries on matching columns, like a SQL JOIN. B is a UNION, C aggregates, and D reshapes columns to rows."
+    }
+  },
+  {
+    "id": "288e3d34-b2c7-51dd-bf37-f3a7a67d18c3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Power Query operation stacks rows from two or more queries, like a SQL UNION?",
+      "options": {
+        "A": "Merge queries",
+        "B": "Append queries",
+        "C": "Pivot columns",
+        "D": "Change data type"
+      },
+      "correct": "B",
+      "explanation": "Append queries stacks rows from two or more queries, like a SQL UNION. A is a JOIN, and C and D are unrelated transformations."
+    }
+  },
+  {
+    "id": "4d7975e1-e56f-57c7-a0d1-3fd010b74623",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Where does Power Query record each transformation you apply, so you can reorder, rename, or modify it?",
+      "options": {
+        "A": "The Diagram view",
+        "B": "The Ribbon",
+        "C": "The Applied Steps list in Query settings",
+        "D": "Only in the Advanced Editor"
+      },
+      "correct": "C",
+      "explanation": "The Applied Steps list in Query settings records each transformation, where you can reorder, rename, delete, or modify it. A visualizes query relationships, B holds commands, and D shows the full M script."
+    }
+  },
+  {
+    "id": "fd354749-97bc-5e14-8b01-f5e4d33c6782",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Every transformation you apply generates code in which language, which you can view and edit through the Advanced Editor?",
+      "options": {
+        "A": "T-SQL",
+        "B": "Python",
+        "C": "DAX",
+        "D": "M"
+      },
+      "correct": "D",
+      "explanation": "Every transformation generates M, a functional language you can view and edit in the Advanced Editor. A, B and C aren't Power Query's underlying language."
+    }
+  },
+  {
+    "id": "f41917ca-93c7-581b-8741-22f8aea305d5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A lookup query is used only inside a merge and shouldn't be written to the destination. What's the efficient way to handle it?",
+      "options": {
+        "A": "Deselect \"Enable load\" on that query so it stages without loading to the destination",
+        "B": "Delete the query right after the merge",
+        "C": "Mark it for incremental refresh",
+        "D": "Convert it into a warehouse table"
+      },
+      "correct": "A",
+      "explanation": "Deselecting \"Enable load\" keeps the lookup as a staging/reference query without writing it to the destination, reducing processing. B breaks the merge, and C and D don't fit a lookup query."
+    }
+  },
+  {
+    "id": "e2ea1aab-8320-5e98-9b8d-809395012c86",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What is query folding?",
+      "options": {
+        "A": "Caching the data preview in memory",
+        "B": "Pushing transformation logic down to the data source, which executes it (for example as SQL) and returns only the results",
+        "C": "Compressing the dataflow output into Parquet",
+        "D": "Running steps in parallel on a Spark cluster"
+      },
+      "correct": "B",
+      "explanation": "Query folding pushes transformation logic to the data source, which executes it (e.g., as SQL) and returns only the transformed results — faster and less network transfer. A, C and D describe other things."
+    }
+  },
+  {
+    "id": "59819b24-1f4f-5c26-8aed-4ba65208ea08",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "How do you tell whether a specific step folds to the data source?",
+      "options": {
+        "A": "Check the color of the step in Diagram view",
+        "B": "Run the dataflow and read the row count",
+        "C": "Right-click the step and look for \"View Native Query\" — available means it folds; grayed out means that step and all later steps run in the Power Query engine",
+        "D": "Open the Advanced Editor and count the steps"
+      },
+      "correct": "C",
+      "explanation": "Right-clicking a step and checking \"View Native Query\" tells you if it folds; grayed out means that step and all following steps run in the Power Query engine. A, B and D don't reveal folding."
+    }
+  },
+  {
+    "id": "e97e77a4-5186-5fe9-88f4-fa0003f4ea86",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Why might none of your steps fold when the source is a CSV file?",
+      "options": {
+        "A": "CSV files are too large to fold",
+        "B": "Power Query disables folding on weekends",
+        "C": "Folding requires a warehouse destination",
+        "D": "Query folding is primarily for structured sources like SQL and OData; file-based sources such as CSV and Excel generally don't support it"
+      },
+      "correct": "D",
+      "explanation": "Query folding is primarily available for structured sources like SQL and OData; file-based sources such as CSV and Excel generally don't support it. A, B and C are false."
+    }
+  },
+  {
+    "id": "8c00d948-b676-5bbe-8898-b3213b4db46d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which transformation typically breaks query folding, forcing it and all later steps to run locally in the Power Query engine?",
+      "options": {
+        "A": "Filter rows (WHERE)",
+        "B": "A pivot/unpivot operation, or a custom column with complex M",
+        "C": "Select specific columns",
+        "D": "Change data types (CAST)"
+      },
+      "correct": "B",
+      "explanation": "Pivot/unpivot and custom columns with complex M typically break folding, and once folding breaks every later step runs locally — so step order matters. A, C and D are fold-friendly."
+    }
+  },
+  {
+    "id": "429ec56a-475b-567e-9132-9b23b2361440",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You want to sample rows while authoring a large dataset without changing the production refresh output. What do you use?",
+      "options": {
+        "A": "Incremental refresh",
+        "B": "The Replace update method",
+        "C": "A preview-only step (\"Enable only in previews\")",
+        "D": "A Table.Buffer call"
+      },
+      "correct": "C",
+      "explanation": "A preview-only step runs during authoring/preview but is excluded from the production refresh, so you can sample a large dataset without changing output. A, B and D don't provide authoring-only sampling."
+    }
+  },
+  {
+    "id": "6db00e42-fe07-5303-b7fe-91b86a479504",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using Dataflows Gen2 in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-dataflows-gen2-in-microsoft-fabric",
+      "level-2",
+      "order:8",
+      "module:fabric-transform-data-dataflows",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which practice best reduces how much data every later step must process?",
+      "options": {
+        "A": "Filter rows and remove unneeded columns as early as possible in the query",
+        "B": "Add all custom columns as the first steps",
+        "C": "Load every staging query to the destination",
+        "D": "Disable the Modern Query Evaluator"
+      },
+      "correct": "A",
+      "explanation": "Filtering rows and removing unneeded columns early means every subsequent step processes less data. B increases early work, C wastes processing, and D removes a performance benefit."
+    }
+  },
+  {
+    "id": "eef97433-ad2d-57a8-ac2f-1d2723137164",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A Fabric notebook runs on which engine, and which languages does it support?",
+      "options": {
+        "A": "On a dedicated SQL Server; T-SQL only",
+        "B": "On Apache Spark; PySpark, Spark SQL, Scala, and R",
+        "C": "On Power Query; the M language only",
+        "D": "On a KQL cluster; KQL only"
+      },
+      "correct": "B",
+      "explanation": "A Fabric notebook is a web-based coding surface on Apache Spark supporting PySpark, Spark SQL, Scala, and R. A, C and D name the wrong engine and language set."
+    }
+  },
+  {
+    "id": "f3358c8d-ef88-578d-b924-3eec07150dd3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You pin a default lakehouse to a notebook. What does that enable?",
+      "options": {
+        "A": "You can query the lakehouse's tables by name in Spark SQL without specifying a full path, because it sets the Hive metastore context",
+        "B": "It converts the lakehouse into a warehouse",
+        "C": "It disables every language except Python",
+        "D": "It permanently copies the data into the notebook"
+      },
+      "correct": "A",
+      "explanation": "Pinning a default lakehouse sets the Hive metastore context, so Spark SQL can query its tables by name without a full path. B, C and D are false."
+    }
+  },
+  {
+    "id": "bcf00ecf-fd6e-59df-a41e-a7c9b9c11419",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Your notebook's default language is PySpark, but you want to run one cell in Spark SQL. What do you add?",
+      "options": {
+        "A": "A brand-new notebook",
+        "B": "A CAST expression",
+        "C": "The %%sql magic command at the top of the cell",
+        "D": "A parameters cell"
+      },
+      "correct": "C",
+      "explanation": "The %%sql magic command at the top of a cell runs that cell in Spark SQL even when the notebook default is PySpark. A, B and D don't switch the cell language."
+    }
+  },
+  {
+    "id": "83d0283b-5e84-5cde-ab21-83d518bfa6e3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which scenario most favors a notebook over a Dataflow Gen2?",
+      "options": {
+        "A": "A team that prefers a visual, low-code interface",
+        "B": "Simple filtering and column renaming on a small table",
+        "C": "A requirement to avoid writing any code",
+        "D": "Complex joins and window functions over large datasets that benefit from Spark's distributed processing"
+      },
+      "correct": "D",
+      "explanation": "Notebooks suit complex joins, window functions, and large datasets using Spark's distributed processing. A, B and C are cases where Dataflows Gen2 fit better."
+    }
+  },
+  {
+    "id": "144831c9-b6f4-5d55-94a1-48973719e752",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You want to keep one row per order_id from a table that was loaded in repeated batches. Which approach fits?",
+      "options": {
+        "A": "dropDuplicates([\"order_id\"]) in PySpark, or ROW_NUMBER() OVER (PARTITION BY order_id ...) filtered to 1 in Spark SQL",
+        "B": "A plain SELECT *",
+        "C": "A GROUP BY with no aggregate function",
+        "D": "CAST the column to an integer"
+      },
+      "correct": "A",
+      "explanation": "dropDuplicates([\"order_id\"]) (or ROW_NUMBER() partitioned by order_id, keeping row 1) keeps one row per order. B, C and D don't deduplicate by the business key."
+    }
+  },
+  {
+    "id": "8d25cd17-cf5a-5719-bcff-2e8e768b02ee",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which function replaces null region values with \"Unknown\" so calculations and grouping behave predictably?",
+      "options": {
+        "A": "CAST",
+        "B": "COALESCE(region, 'Unknown') / fillna({\"region\": \"Unknown\"})",
+        "C": "ROW_NUMBER()",
+        "D": "PIVOT"
+      },
+      "correct": "B",
+      "explanation": "COALESCE / fillna replaces nulls with a default like \"Unknown\", keeping calculations and grouping predictable. A changes type, and C and D are unrelated."
+    }
+  },
+  {
+    "id": "0ac61bf5-0394-55bb-98fc-687bb187ed72",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In PySpark, how do you correctly filter for order year 2024 and amount greater than 0?",
+      "options": {
+        "A": "filter(year == 2024 and amount > 0) using Python's and",
+        "B": "filter(\"year=2024, amount>0\")",
+        "C": "filter((year(col(\"order_date\")) == 2024) & (col(\"amount\") > 0)) — parentheses around each condition and & for AND",
+        "D": "filter(year(col(\"order_date\")) == 2024 || col(\"amount\") > 0)"
+      },
+      "correct": "C",
+      "explanation": "In PySpark, wrap each condition in parentheses and use & for AND — (... == 2024) & (... > 0). A uses Python's and (wrong for columns), B is invalid, and D uses OR."
+    }
+  },
+  {
+    "id": "c403778e-4e89-5a84-a974-18997841abbe",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Data loaded from a CSV arrives with amounts stored as strings, breaking math operations. What fixes it at transformation time?",
+      "options": {
+        "A": "Removing duplicate rows",
+        "B": "A window function",
+        "C": "A LEFT join",
+        "D": "CAST / .cast() the column to the correct type, such as DECIMAL(10,2)"
+      },
+      "correct": "D",
+      "explanation": "Casting the string column to the correct type (e.g., DECIMAL(10,2)) at transform time fixes broken math from CSV string values. A, B and C don't address the type mismatch."
+    }
+  },
+  {
+    "id": "821b52eb-a75f-5bdf-82cc-df124639bffd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You inner-join sales to customers on customer_id. What happens to a sales row whose customer_id doesn't exist in customers?",
+      "options": {
+        "A": "It's excluded from the result",
+        "B": "It's kept, with the customer columns filled in",
+        "C": "The join fails with an error",
+        "D": "It's duplicated for every customer"
+      },
+      "correct": "A",
+      "explanation": "An inner join returns only rows that match in both tables, so an unmatched sales row is excluded. B describes a left join, and C and D are wrong."
+    }
+  },
+  {
+    "id": "59807639-4d70-5520-a24c-f380e50fe57e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You need a per-customer running total while keeping every individual order row. What do you use?",
+      "options": {
+        "A": "GROUP BY customer_id",
+        "B": "A window function: SUM(amount) OVER (PARTITION BY customer_id ORDER BY order_date)",
+        "C": "A HAVING clause",
+        "D": "A PIVOT"
+      },
+      "correct": "B",
+      "explanation": "A window function (SUM(...) OVER (PARTITION BY customer_id ORDER BY order_date)) computes a running total while keeping every row. A collapses rows, and C and D don't produce a running total per row."
+    }
+  },
+  {
+    "id": "849ae34c-03c8-5b07-be25-74b333c3de8b",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In Spark SQL, how do you filter aggregated results — for example, only regions whose total sales exceed 10,000?",
+      "options": {
+        "A": "A WHERE clause placed before GROUP BY",
+        "B": "A window function",
+        "C": "A HAVING clause after GROUP BY (or .filter() after .agg() in PySpark)",
+        "D": "dropDuplicates()"
+      },
+      "correct": "C",
+      "explanation": "HAVING filters aggregated results after GROUP BY (or .filter() after .agg() in PySpark). A filters before aggregation, and B and D don't filter group totals."
+    }
+  },
+  {
+    "id": "87a0a4e6-229e-5876-afd2-083649674e34",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "When you pivot quarterly sales into Q1–Q4 columns, why specify the pivot values explicitly?",
+      "options": {
+        "A": "It's required, or the query errors",
+        "B": "It changes which aggregate function runs",
+        "C": "It converts the table to Delta format",
+        "D": "It improves performance, because Spark doesn't have to scan the data first to discover the distinct values"
+      },
+      "correct": "D",
+      "explanation": "Specifying the pivot values lets Spark skip the scan it would otherwise need to discover distinct values, improving performance. A, B and C are false."
+    }
+  },
+  {
+    "id": "79a7eaa9-a7c9-538c-98dd-1c6c929b9d11",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Delta write mode adds new daily rows to an existing table without replacing it?",
+      "options": {
+        "A": "append",
+        "B": "overwrite",
+        "C": "replace",
+        "D": "pivot"
+      },
+      "correct": "A",
+      "explanation": "append mode adds new rows to an existing Delta table. B and C replace the table, and D is not a write mode."
+    }
+  },
+  {
+    "id": "35c94ffe-4e8d-58e0-a2c8-08c646fbecf4",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You need to update specific rows in a Delta table, not replace the whole table. What should you use instead of overwrite?",
+      "options": {
+        "A": "VACUUM",
+        "B": "A Delta MERGE operation",
+        "C": "OPTIMIZE",
+        "D": "append mode"
+      },
+      "correct": "B",
+      "explanation": "To update specific rows rather than replace the table, use a Delta MERGE. A and C maintain files, and D only adds rows."
+    }
+  },
+  {
+    "id": "c33aa1f0-2545-51c1-9b0d-5a7ba9c353a0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "When is partitioning a Delta table appropriate?",
+      "options": {
+        "A": "Always, on every table",
+        "B": "On small tables under 1 TB, partitioned by a high-cardinality column like customer ID",
+        "C": "When the table exceeds roughly 1 TB and queries frequently filter on the partition column, targeting at least 1 GB per partition",
+        "D": "Never, because Delta handles all sizing automatically"
+      },
+      "correct": "C",
+      "explanation": "Partition when the table exceeds ~1 TB and queries filter on the partition column, targeting ≥1 GB per partition; skip it for smaller tables. A over-partitions, B creates a small-files problem, and D is false."
+    }
+  },
+  {
+    "id": "c8ba8df1-af5a-5f89-ae22-d66e21204940",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using notebooks in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-notebooks-in-microsoft-fabric",
+      "level-2",
+      "order:9",
+      "module:fabric-transform-data-notebooks",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which statement about V-Order in new Fabric workspaces is correct?",
+      "options": {
+        "A": "It's enabled by default and can't be changed",
+        "B": "It automatically compacts small files",
+        "C": "It enforces schema on writes",
+        "D": "It's a write-time Parquet optimization for read-heavy workloads, disabled by default in new workspaces, that you can enable at the session level"
+      },
+      "correct": "D",
+      "explanation": "V-Order is a write-time Parquet optimization for read-heavy workloads, disabled by default in new Fabric workspaces, and enabled at the session level. A, B and C describe other features or are false."
+    }
+  },
+  {
+    "id": "5c1ba47f-82eb-5587-ad40-5cf214911711",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You want only regions whose total sales exceed 50,000. Where does that filter belong?",
+      "options": {
+        "A": "In a HAVING clause, which filters groups after aggregation (WHERE filters rows before grouping)",
+        "B": "In a WHERE clause placed after GROUP BY",
+        "C": "In the SELECT list",
+        "D": "In an ORDER BY clause"
+      },
+      "correct": "A",
+      "explanation": "HAVING filters groups after aggregation, whereas WHERE filters individual rows before grouping — so a group-total threshold goes in HAVING. B, C and D can't filter aggregated group totals."
+    }
+  },
+  {
+    "id": "e7418ad6-bd74-58fe-af4c-03cb7906c1de",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You run a CREATE TABLE AS SELECT (CTAS) nightly with the same table name. What happens on the second run?",
+      "options": {
+        "A": "It refreshes the existing table in place",
+        "B": "It fails, because CTAS creates a new table and can't recreate one that already exists",
+        "C": "It appends the new rows to the table",
+        "D": "It silently does nothing"
+      },
+      "correct": "B",
+      "explanation": "CTAS creates and populates a new table in one statement; rerunning it with an existing table name fails. For recurring refreshes, use a stored procedure instead. A, C and D misdescribe CTAS."
+    }
+  },
+  {
+    "id": "5152e7e0-f3f9-5d7e-98f1-e8ba647d9c90",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You need a running total per customer while keeping every individual order row. What do you use?",
+      "options": {
+        "A": "GROUP BY customer_id",
+        "B": "A HAVING clause",
+        "C": "A window function: SUM(amount) OVER (PARTITION BY customer_id ORDER BY order_date)",
+        "D": "A CTAS statement"
+      },
+      "correct": "C",
+      "explanation": "A window function like SUM(...) OVER (PARTITION BY customer_id ORDER BY order_date) computes a running total while keeping every row. A collapses rows, B filters groups, and D persists a table."
+    }
+  },
+  {
+    "id": "e107043b-ee12-51e7-810a-9c6bc4031eed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which function returns the first non-null value from a list, so you can fall back from shipping_address to billing_address?",
+      "options": {
+        "A": "CAST",
+        "B": "ROW_NUMBER",
+        "C": "ISNULL (it accepts only one replacement value)",
+        "D": "COALESCE"
+      },
+      "correct": "D",
+      "explanation": "COALESCE returns the first non-null value from a list of expressions. ISNULL (C) takes only a single replacement value, and A and B are unrelated."
+    }
+  },
+  {
+    "id": "01288971-a7bc-52a2-a2ae-42f0a94effaa",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which statement about a warehouse view is correct?",
+      "options": {
+        "A": "A view is a stored SELECT that holds no data of its own and reflects the current source tables when queried",
+        "B": "A view stores a physical copy of its results",
+        "C": "A view always runs faster than a table",
+        "D": "A view removes consumers' permissions on the underlying tables"
+      },
+      "correct": "A",
+      "explanation": "A view is a stored SELECT that holds no data and reflects the current source tables each time it's queried. B, C and D are false."
+    }
+  },
+  {
+    "id": "9cdc7173-0892-533e-ba2c-1ae0de6ed1e9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A view exposes only selected columns to analysts. What is true about its security effect?",
+      "options": {
+        "A": "It grants analysts administrator rights",
+        "B": "It can expose selected columns or filtered rows, but it doesn't remove permissions consumers already have on the underlying tables",
+        "C": "It encrypts the underlying tables",
+        "D": "It blocks all access to the warehouse"
+      },
+      "correct": "B",
+      "explanation": "A view can expose selected columns or filtered rows, but it doesn't remove permissions consumers already hold on the underlying tables. A, C and D misstate its security effect."
+    }
+  },
+  {
+    "id": "753ee1e0-b7dc-5817-9da3-4ffc82a1af1d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You ALTER a view to add subcategory to its GROUP BY. Why might this break dependent reports?",
+      "options": {
+        "A": "ALTER VIEW deletes the underlying tables",
+        "B": "Views can't be altered once created",
+        "C": "The result now has one row per month, category, and subcategory instead of per month and category — changing the grain reports depend on",
+        "D": "It converts the view into a table"
+      },
+      "correct": "C",
+      "explanation": "Adding subcategory to the GROUP BY changes the view's grain to one row per month, category, and subcategory, which can break reports expecting one row per category. A, B and D are false."
+    }
+  },
+  {
+    "id": "7624aa7e-dc98-5706-9cc2-ba3e08abab84",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A report tolerates yesterday's data but reruns the same expensive transformation all day. What's the stronger choice, and why?",
+      "options": {
+        "A": "A view, because it always recomputes from source",
+        "B": "A view, because it needs no refresh process",
+        "C": "Neither — use a window function instead",
+        "D": "A refreshed table, because it reuses stored results instead of recomputing — though you must verify it actually performs better and add a refresh process"
+      },
+      "correct": "D",
+      "explanation": "When a report tolerates stale data but reruns an expensive transformation repeatedly, a refreshed table reuses stored results — but you should confirm it's actually faster and add a refresh process. A and B keep recomputing, and C doesn't address the tradeoff."
+    }
+  },
+  {
+    "id": "4132083c-34a5-5e73-b764-fadb9461e7d8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What can a stored procedure do that a view cannot?",
+      "options": {
+        "A": "Contain write operations (INSERT/UPDATE/DELETE/CREATE TABLE), accept parameters, run multi-step logic, and handle errors with TRY...CATCH",
+        "B": "Reflect the current state of source tables",
+        "C": "Be queried with SELECT *",
+        "D": "Hide complex joins behind a simple name"
+      },
+      "correct": "A",
+      "explanation": "Stored procedures add write operations, parameters, multi-step logic, and TRY...CATCH error handling beyond what a view offers. B, C and D are things a view already does."
+    }
+  },
+  {
+    "id": "c24ae83b-7678-59f5-9ada-9b8c01a9eade",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A refresh procedure deletes a month's rows and then inserts fresh ones. Why wrap both in a transaction?",
+      "options": {
+        "A": "To make the procedure run faster",
+        "B": "So the delete and insert are one unit of work — if the insert fails, rollback preserves the previously committed rows instead of leaving the month empty",
+        "C": "Because DELETE isn't allowed outside a transaction",
+        "D": "To avoid having to use parameters"
+      },
+      "correct": "B",
+      "explanation": "Wrapping the delete and insert in a transaction makes them one unit of work: if the insert fails, rollback preserves the previously committed rows rather than leaving the month empty. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "af94cf6a-faaa-5bba-a475-bfc7702e3a17",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Why is a full-rebuild (delete-all-and-reload) unsuitable for a dimension with generated surrogate keys that existing fact rows reference?",
+      "options": {
+        "A": "Full refresh is never allowed in Fabric",
+        "B": "It is always slower than an incremental load",
+        "C": "Recreating the dimension rows can assign new surrogate keys, breaking the fact rows that referenced the old keys",
+        "D": "It requires a MERGE statement to run"
+      },
+      "correct": "C",
+      "explanation": "A full rebuild can assign new surrogate keys to dimension rows, breaking the fact rows that referenced the old keys — so an update pattern that preserves keys is needed. A, B and D are false."
+    }
+  },
+  {
+    "id": "5f881bdd-b1ee-5546-af9e-22f3ec5678e0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "An incremental load uses a source modified_date as a watermark. When should you update the saved watermark?",
+      "options": {
+        "A": "Before the load starts",
+        "B": "Never — the watermark is fixed",
+        "C": "Halfway through the load",
+        "D": "Only after a successful load, so a failed run's changes stay eligible for the next attempt"
+      },
+      "correct": "D",
+      "explanation": "Update the saved watermark only after a successful load, so a failed run's changed rows remain eligible for the next attempt. A, B and C risk skipping unprocessed changes."
+    }
+  },
+  {
+    "id": "6de66290-9bad-5fa4-8c86-8d8e8cd8aca9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which statement about an IDENTITY surrogate key in a Fabric warehouse is correct?",
+      "options": {
+        "A": "It must be the bigint data type, you can't set a seed or increment, and generated values are unique but not necessarily sequential (gaps can occur)",
+        "B": "It must be an int with a seed of 1 and increment of 1",
+        "C": "It guarantees gap-free sequential values",
+        "D": "It is automatically enforced as a primary key"
+      },
+      "correct": "A",
+      "explanation": "A Fabric warehouse IDENTITY surrogate key must be bigint, can't take a seed or increment, and produces unique but not necessarily sequential values (gaps occur). B, C and D are false."
+    }
+  },
+  {
+    "id": "deaf79fe-5ea3-5f52-9b31-5485f4d2d3bc",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "How do primary and foreign key constraints behave in a Fabric warehouse?",
+      "options": {
+        "A": "They are fully enforced at the engine level",
+        "B": "They can only be declared NOT ENFORCED (PK/UNIQUE also NONCLUSTERED) and added via ALTER TABLE, so your load logic remains responsible for referential integrity",
+        "C": "They can't be declared at all",
+        "D": "They are enforced only on dimension tables"
+      },
+      "correct": "B",
+      "explanation": "Fabric warehouses don't enforce key constraints; you declare them NOT ENFORCED (PK/UNIQUE also NONCLUSTERED) via ALTER TABLE, so load logic owns referential integrity. A, C and D misstate this."
+    }
+  },
+  {
+    "id": "44343959-200d-52d0-aec7-e63cc79afa36",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You load facts by joining to the dimension on is_current = 1, but a historical report changes after a customer moves region. Why?",
+      "options": {
+        "A": "The fact table was deleted",
+        "B": "is_current joins are invalid T-SQL",
+        "C": "is_current = 1 links the sale to the customer's current version, not the version in effect at the time of the sale; as-of-event reporting must match the row whose effective interval contains the order date",
+        "D": "The surrogate keys changed during the load"
+      },
+      "correct": "C",
+      "explanation": "Joining on is_current = 1 attaches the sale to the customer's current version, not the version in effect at sale time; as-of-event reporting must match the row whose effective interval contains the order date. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "59577b8f-384d-53c5-b727-b6cd25edd367",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Transform data using T-SQL in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "transform-data-using-t-sql-in-microsoft-fabric",
+      "level-2",
+      "order:10",
+      "module:fabric-transform-data-tsql",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You want to test a risky transformation without endangering the production fact table and without copying all the data. What do you create?",
+      "options": {
+        "A": "A brand-new warehouse",
+        "B": "A view over the fact table",
+        "C": "A full INSERT ... SELECT copy",
+        "D": "A zero-copy table clone (CREATE TABLE ... AS CLONE OF ...), which shares data files initially and isolates changes from the source"
+      },
+      "correct": "D",
+      "explanation": "A zero-copy table clone (CREATE TABLE ... AS CLONE OF ...) shares the source's data files initially and isolates later changes, letting you test safely without copying data. A, B and C don't provide an isolated point-in-time copy cheaply."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
