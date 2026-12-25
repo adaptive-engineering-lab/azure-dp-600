@@ -4704,6 +4704,2582 @@
     }
   },
   {
+    "id": "695303fb-2e2c-5fba-9d9c-0e24f6fc5a71",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why would you create a calculated table such as Ship Date = 'Date'?",
+      "options": {
+        "A": "To get a second date table so you can build an active relationship on ship date, since only one relationship between Sales and Date can be active at a time",
+        "B": "To reduce the model's size",
+        "C": "To delete the original Date table",
+        "D": "To avoid using measures"
+      },
+      "correct": "A",
+      "explanation": "Duplicating the Date table gives a second date table you can relate to Sales on ship date, since only one Sales-to-Date relationship can be active at a time. B is false (it adds size), and C and D are wrong."
+    }
+  },
+  {
+    "id": "6ab2f241-186c-5ac9-ba95-eafe7c43a511",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does the 6 do in CALENDARAUTO(6)?",
+      "options": {
+        "A": "Generates six years of dates",
+        "B": "Sets June as the last month of the fiscal year",
+        "C": "Starts the calendar in June only",
+        "D": "Creates six columns"
+      },
+      "correct": "B",
+      "explanation": "The optional argument to CALENDARAUTO sets the last month of the fiscal year, so 6 means a June year-end. A, C and D misread the argument."
+    }
+  },
+  {
+    "id": "fcddb999-5564-59df-8416-acb4a21dd1da",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "To mark a column as the model's date table, Power BI validates that it has what?",
+      "options": {
+        "A": "At least one null value",
+        "B": "Duplicate values for grouping",
+        "C": "Unique, non-null, contiguous date values (with a consistent timestamp for Date/Time types)",
+        "D": "Fewer than 365 rows"
+      },
+      "correct": "C",
+      "explanation": "Marking a date table requires unique, non-null, contiguous dates (and a consistent timestamp for Date/Time). A, B and D would fail validation."
+    }
+  },
+  {
+    "id": "e050d477-3446-5028-9e47-a67c0c164300",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You only need to filter Sales by one alternate date role. What's the lighter-weight alternative to duplicating the Date table?",
+      "options": {
+        "A": "Create two more calculated tables",
+        "B": "Delete the active relationship",
+        "C": "Use the built-in auto date/time feature",
+        "D": "Use a measure that activates the inactive relationship (e.g., USERELATIONSHIP), avoiding the extra table and its model-size cost"
+      },
+      "correct": "D",
+      "explanation": "When only one alternate date role is needed, a measure using USERELATIONSHIP activates the inactive relationship without the model-size cost of a duplicate table. A, B and C don't meet the need efficiently."
+    }
+  },
+  {
+    "id": "f64b935e-22f1-5d39-be36-0f100a9b3f2b",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need a new column. Which approach is generally preferred, and why?",
+      "options": {
+        "A": "A custom column in Power Query, because it loads into the model more compactly than a DAX calculated column",
+        "B": "A calculated column always, because it's faster",
+        "C": "A measure, because columns can't be added after load",
+        "D": "Neither — add it in the report visual"
+      },
+      "correct": "A",
+      "explanation": "A Power Query custom column loads into the model more compactly than a DAX calculated column, so it's generally preferred. B, C and D are wrong."
+    }
+  },
+  {
+    "id": "3caa0fd1-e80b-50ea-bfdd-9c42f981a069",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "When is a DAX calculated column the recommended choice?",
+      "options": {
+        "A": "For every new column",
+        "B": "When adding columns to a calculated table, or when the formula depends on summarized data or needs DAX-only functions like RELATED/RELATEDTABLE",
+        "C": "Only for text columns",
+        "D": "When you want to avoid storage entirely"
+      },
+      "correct": "B",
+      "explanation": "Calculated columns are recommended for calculated tables, formulas that depend on summarized data, or DAX-only functions like RELATED/RELATEDTABLE. A over-uses them, and C and D are false."
+    }
+  },
+  {
+    "id": "f0330414-976f-59f9-88f9-746a368ac42e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A calculated column on Sales needs List Price from the related Product table. Which function, and why?",
+      "options": {
+        "A": "LOOKUPVALUE, because RELATED doesn't work with relationships",
+        "B": "RELATEDTABLE, because it returns a scalar value",
+        "C": "RELATED, because it fetches the one-side value and is usually faster than LOOKUPVALUE",
+        "D": "SUMX, because it iterates rows"
+      },
+      "correct": "C",
+      "explanation": "RELATED fetches the value from the one-side of a relationship and is usually faster than LOOKUPVALUE. A and B misstate the functions, and D doesn't fetch a related scalar."
+    }
+  },
+  {
+    "id": "bccc5a4b-c995-5609-a6a2-7796531a649f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does \"row context\" mean when a calculated-column formula is evaluated?",
+      "options": {
+        "A": "The filter context coming from the report visual",
+        "B": "All rows aggregated together",
+        "C": "The relationship between two tables",
+        "D": "The current row — the formula is evaluated once per row, using that row's values"
+      },
+      "correct": "D",
+      "explanation": "Row context means the current row: a calculated column's formula is evaluated once per row using that row's values. A, B and C describe other concepts."
+    }
+  },
+  {
+    "id": "87756945-84ba-5a9a-b34a-2842989242df",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is an implicit measure?",
+      "options": {
+        "A": "An automatic summarization of a column in a visual, controlled by the column's Summarization property",
+        "B": "A DAX formula you write and store in the model",
+        "C": "A calculated column",
+        "D": "A relationship between two tables"
+      },
+      "correct": "A",
+      "explanation": "An implicit measure is the automatic summarization of a column in a visual, governed by its Summarization property. B describes an explicit measure, and C and D are different objects."
+    }
+  },
+  {
+    "id": "cdfac4cf-1304-5360-ac34-16bf0ebcda2f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why does Power BI default Unit Price to Average rather than Sum?",
+      "options": {
+        "A": "Because averages are always more correct",
+        "B": "Because unit prices are rates (non-additive), so summing them produces misleading results",
+        "C": "Because Unit Price is a text column",
+        "D": "Because the column contains nulls"
+      },
+      "correct": "B",
+      "explanation": "Unit prices are rates (non-additive), so Power BI defaults them to Average because summing them misleads. A, C and D are false."
+    }
+  },
+  {
+    "id": "1cc591a5-e3d5-50bd-9f1e-4ec61a6e321d",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which statement about summarization is correct?",
+      "options": {
+        "A": "Only numeric columns can ever be summarized in a visual",
+        "B": "The sigma (∑) symbol appears next to every column",
+        "C": "Non-numeric columns can still be aggregated (e.g., Count Distinct on text, Earliest/Latest on dates) even though the sigma shows only on numeric fields",
+        "D": "Date columns can't be counted at all"
+      },
+      "correct": "C",
+      "explanation": "Non-numeric columns can still be aggregated (Count Distinct on text, Earliest/Latest on dates) even though the sigma appears only on numeric fields. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "af26dfc5-1b1d-5b3d-b232-8677181073ab",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What's the biggest limitation of implicit measures?",
+      "options": {
+        "A": "Report authors can never change them",
+        "B": "They only work on date columns",
+        "C": "They store a value for every row",
+        "D": "They handle only simple single-aggregation scenarios; a ratio like month-over-year sales needs an explicit measure"
+      },
+      "correct": "D",
+      "explanation": "Implicit measures handle only simple single-aggregation scenarios; a ratio such as month-over-year sales requires an explicit measure. A, B and C are false."
+    }
+  },
+  {
+    "id": "5515c5bb-a193-5d60-92f2-9d9159231bc0",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which statement about an explicit measure is correct?",
+      "options": {
+        "A": "It isn't stored in the model; Power BI evaluates it at query time using filter context, and it must use a function to summarize",
+        "B": "It stores a value for every row at refresh time",
+        "C": "It can reference a column directly without any function",
+        "D": "It is evaluated using row context like a calculated column"
+      },
+      "correct": "A",
+      "explanation": "An explicit measure isn't stored; Power BI evaluates it at query time in filter context, and it must use a function to summarize. B, C and D describe calculated-column behavior or are wrong."
+    }
+  },
+  {
+    "id": "712115b8-831e-593d-b074-20f6524f8fd5",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "An order can have multiple order lines, so the Sales Order column has duplicates. Which function gives the correct order count?",
+      "options": {
+        "A": "COUNT",
+        "B": "DISTINCTCOUNT",
+        "C": "COUNTROWS(Sales)",
+        "D": "SUM"
+      },
+      "correct": "B",
+      "explanation": "DISTINCTCOUNT counts unique values, giving the correct order count when Sales Order has duplicate rows per order. COUNT and COUNTROWS count lines, and SUM adds values."
+    }
+  },
+  {
+    "id": "3fe4a3b8-6a17-5a87-abfc-e8831b0910d6",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Redefining Profit = [Revenue] - [Cost] (a compound measure) instead of using a Profit Amount calculated column does what?",
+      "options": {
+        "A": "Increases the model's size",
+        "B": "Breaks the Revenue measure",
+        "C": "Reduces model size and shortens refresh time, because the calculated column is no longer needed",
+        "D": "Has no effect either way"
+      },
+      "correct": "C",
+      "explanation": "Replacing the calculated column with a compound measure reduces model size and refresh time, since the column is no longer stored. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "91277bfa-6343-5d01-9552-ce5823b335c1",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do calculated columns and measures differ in evaluation?",
+      "options": {
+        "A": "Both use filter context at query time",
+        "B": "Both use row context at refresh time",
+        "C": "Columns use filter context; measures use row context",
+        "D": "A calculated column is evaluated in row context at refresh time; a measure is evaluated in filter context at query time"
+      },
+      "correct": "D",
+      "explanation": "A calculated column is evaluated in row context at refresh time; a measure is evaluated in filter context at query time. A, B and C mix these up."
+    }
+  },
+  {
+    "id": "b0595777-1d6b-5fb1-8362-70b0891a0130",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which statement about iterator (X) functions is correct?",
+      "options": {
+        "A": "They evaluate an expression for each row of a table using row context, and SUM is internally converted to SUMX with the same result and performance",
+        "B": "They never use row context",
+        "C": "They can only aggregate a single column",
+        "D": "They store their results in the model"
+      },
+      "correct": "A",
+      "explanation": "Iterator functions evaluate an expression per row using row context, and SUM is internally SUMX with identical result and performance. B, C and D are false."
+    }
+  },
+  {
+    "id": "d5ae0bda-7988-580c-b591-af2ad3399802",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need revenue = quantity × unit price × (1 − discount), summed across rows. Which approach works?",
+      "options": {
+        "A": "SUM(Sales[Sales Amount]) only",
+        "B": "SUMX(Sales, Sales[Order Quantity] Sales[Unit Price] (1 - Sales[Unit Price Discount Pct])), because SUM can't multiply columns row by row",
+        "C": "A calculated column plus SUM, which is always better",
+        "D": "COUNTROWS(Sales)"
+      },
+      "correct": "B",
+      "explanation": "SUMX iterates each row and can multiply columns before summing, which plain SUM can't do. A sums a single column, and C and D don't produce the row-level product."
+    }
+  },
+  {
+    "id": "f10e66ac-7f68-5836-bc82-07aa0525a1d1",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You want average revenue per sales order, but each row is one order line. How do you compute it?",
+      "options": {
+        "A": "AVERAGEX(Sales, [Revenue]), iterating line items",
+        "B": "AVERAGE(Sales[Revenue])",
+        "C": "AVERAGEX(VALUES('Sales Order'[Sales Order]), [Revenue]) — iterate the unique orders, not the line items",
+        "D": "SUMX(Sales, [Revenue])"
+      },
+      "correct": "C",
+      "explanation": "AVERAGEX(VALUES('Sales Order'[Sales Order]), [Revenue]) iterates unique orders, giving per-order average; iterating Sales (A) averages line items instead. B and D don't compute per-order average."
+    }
+  },
+  {
+    "id": "60077a21-5f99-509c-83db-0f34b0b29233",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "By default RANKX skips ranks for ties and also ranks the total row. How do you get sequential ranks with no gaps and blank the total?",
+      "options": {
+        "A": "Use COUNT instead of RANKX",
+        "B": "Remove the ALL function",
+        "C": "Switch to ascending order",
+        "D": "Pass the DENSE argument for no gaps, and wrap it in IF(HASONEVALUE(...)) to return BLANK for the total"
+      },
+      "correct": "D",
+      "explanation": "The DENSE argument removes rank gaps, and wrapping in IF(HASONEVALUE(...)) returns BLANK for the total row. A, B and C don't achieve both."
+    }
+  },
+  {
+    "id": "c2fada91-0d91-5858-bb80-5121e2a9f057",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which statement describes Direct Lake, the default storage mode in Fabric?",
+      "options": {
+        "A": "It reads Delta tables from OneLake into memory on demand, combining Import's speed with near-real-time freshness and no scheduled refresh",
+        "B": "It copies all data into the model and needs a scheduled refresh",
+        "C": "It sends every query to the source system at query time",
+        "D": "It stores no data and can't be queried at all"
+      },
+      "correct": "A",
+      "explanation": "Direct Lake reads Delta tables from OneLake into memory on demand, giving Import-like speed with near-real-time freshness and no scheduled refresh. B describes Import, C describes DirectQuery, and D is false."
+    }
+  },
+  {
+    "id": "a77c903a-fcb3-5dd0-b90a-b8e846419f51",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "When is Import mode the right choice?",
+      "options": {
+        "A": "When data lives in OneLake and you just want the default",
+        "B": "When the source is outside Fabric and query performance matters more than near-real-time freshness",
+        "C": "When you need zero model storage",
+        "D": "When you require sub-second freshness straight from the source"
+      },
+      "correct": "B",
+      "explanation": "Import fits when the source is outside Fabric and query performance outweighs near-real-time freshness. A points to Direct Lake, C to DirectQuery, and D to DirectQuery/Direct Lake."
+    }
+  },
+  {
+    "id": "f613ea67-2152-5c8d-ab49-157ed1f3ca72",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A complex DAX query exceeds what Direct Lake can handle, and fallback is allowed. What happens?",
+      "options": {
+        "A": "The query returns an error",
+        "B": "The model switches permanently to Import mode",
+        "C": "The query falls back to DirectQuery against the SQL analytics endpoint — users get results, but performance may decrease",
+        "D": "The report refuses to load"
+      },
+      "correct": "C",
+      "explanation": "With fallback allowed, a query Direct Lake can't run falls back to DirectQuery via the SQL analytics endpoint — results still return, but performance may drop. A describes disallow-fallback, and B and D are false."
+    }
+  },
+  {
+    "id": "2cc30100-34f1-534a-bdc9-5b728d1799e2",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which scenario calls for a composite model?",
+      "options": {
+        "A": "All tables are Delta tables in one lakehouse",
+        "B": "You want the simplest default configuration",
+        "C": "The model has only one fact table",
+        "D": "You need Fabric and non-Fabric sources together — for example a Direct Lake fact table plus an Import reference table — in the same model"
+      },
+      "correct": "D",
+      "explanation": "Composite models combine Fabric and non-Fabric sources (e.g., a Direct Lake fact plus an Import reference) in one model. A, B and C don't need composite."
+    }
+  },
+  {
+    "id": "fbc8da8c-1fd0-5698-be77-5b547d7ada1d",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Enabling \"Assume referential integrity\" improves performance how, and what's the risk?",
+      "options": {
+        "A": "The engine uses INNER instead of LEFT OUTER joins (fewer rows), but if integrity is violated, rows with unmatched keys silently disappear from results",
+        "B": "It copies data into memory, with no risk",
+        "C": "It turns on bi-directional filtering, with no risk",
+        "D": "It disables relationships entirely"
+      },
+      "correct": "A",
+      "explanation": "\"Assume referential integrity\" lets the engine use INNER rather than LEFT OUTER joins (fewer rows, faster), but if integrity is violated, unmatched-key rows silently vanish from results. B, C and D mischaracterize it."
+    }
+  },
+  {
+    "id": "40b9e034-ef72-5126-af71-970d2ccd8e49",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A customer can have many accounts and an account can belong to many customers. How do you model this?",
+      "options": {
+        "A": "A single one-to-many relationship",
+        "B": "A bridge table holding unique key combinations, with one-to-many relationships to both tables",
+        "C": "Bi-directional filtering with no bridge table",
+        "D": "A calculated column on the fact table"
+      },
+      "correct": "B",
+      "explanation": "A many-to-many needs a bridge table of unique key combinations, with one-to-many relationships to each side. A, C and D don't correctly resolve many-to-many."
+    }
+  },
+  {
+    "id": "80ec7490-b135-5350-ae24-84c7eee1029b",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Source data arrives as a Product / Subcategory / Category snowflake. What's the recommended default in the semantic model, and where do you do it?",
+      "options": {
+        "A": "Always preserve the snowflake structure in the model",
+        "B": "Flatten it inside each report visual",
+        "C": "Flatten it into one denormalized dimension during data prep (lakehouse or dataflow), for simpler filter paths and better AI consumption",
+        "D": "Delete the subdimension tables with no replacement"
+      },
+      "correct": "C",
+      "explanation": "The recommended default is to flatten the snowflake into one denormalized dimension during data prep (lakehouse/dataflow), for simpler filter paths and better AI consumption. A is the exception, and B and D are wrong."
+    }
+  },
+  {
+    "id": "fbd08429-5f65-5201-bc54-384de7370bdb",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Order date and ship date both relate to the Date dimension. How do you use the ship-date path in a measure?",
+      "options": {
+        "A": "Make both relationships active at once",
+        "B": "Use bi-directional filtering",
+        "C": "Always create a second physical Date table",
+        "D": "Keep one relationship active and the other inactive, then use USERELATIONSHIP in the measure to activate the inactive one"
+      },
+      "correct": "D",
+      "explanation": "Keep one relationship active and the other inactive, then activate the inactive one in a measure with USERELATIONSHIP. A, B and C aren't the right approach."
+    }
+  },
+  {
+    "id": "5d2f47b1-c840-5a22-b9aa-818741f7ac2c",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What problem do calculation groups solve?",
+      "options": {
+        "A": "They apply one calculation pattern (e.g., YTD/QTD/MTD) across many measures, avoiding measure proliferation like 50 × 3 = 150 extra measures",
+        "B": "They store data at a higher grain for performance",
+        "C": "They replace table relationships",
+        "D": "They enforce row-level security"
+      },
+      "correct": "A",
+      "explanation": "Calculation groups apply one pattern (like time intelligence) across many measures, avoiding the explosion of 50 × 3 = 150 extra measures. B, C and D describe other features."
+    }
+  },
+  {
+    "id": "e6880e2d-2220-5f94-9b44-6b29f87259e0",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why use a VAR (variable) in a DAX measure?",
+      "options": {
+        "A": "To store data permanently in the model",
+        "B": "To store intermediate results, improve readability, and evaluate a repeated expression only once",
+        "C": "To create a new calculated table",
+        "D": "To enable bi-directional filtering"
+      },
+      "correct": "B",
+      "explanation": "Variables store intermediate results, improve readability, and evaluate a repeated expression only once. A, C and D are false."
+    }
+  },
+  {
+    "id": "7c79ffef-8917-5481-bf30-af65ce7146ea",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "For summing a single column over a large fact table, which is faster, and why?",
+      "options": {
+        "A": "An iterator like SUMX, because it processes every row",
+        "B": "Either one — they're identical in every case",
+        "C": "An aggregation function like SUM, because the engine can use prebuilt data structures instead of a row-by-row scan",
+        "D": "A calculated column added to the fact table"
+      },
+      "correct": "C",
+      "explanation": "For a single-column sum, an aggregation function like SUM is faster because the engine uses prebuilt structures rather than a row-by-row scan. A is slower, B is false, and D adds storage."
+    }
+  },
+  {
+    "id": "48fde33c-efec-5475-b96d-3233d706a2aa",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What are aggregations in a semantic model?",
+      "options": {
+        "A": "Relationships between two fact tables",
+        "B": "A way to enforce referential integrity",
+        "C": "Variables reused across measures",
+        "D": "Summary tables storing precalculated totals at a higher grain, so queries hit the smaller table instead of scanning millions of detail rows"
+      },
+      "correct": "D",
+      "explanation": "Aggregations are summary tables of precalculated higher-grain totals, so queries hit the small table instead of scanning millions of detail rows. A, B and C are different concepts."
+    }
+  },
+  {
+    "id": "95cb58e2-956b-5c50-a6a2-455678f84218",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "The large semantic model storage format does what, and what depends on it?",
+      "options": {
+        "A": "Removes the 10-GB limit (auto-enabled for Direct Lake) and is a prerequisite for XMLA read/write access and query scaleout",
+        "B": "Enables Copilot and nothing else",
+        "C": "Converts Import models into Direct Lake models",
+        "D": "Is required for every report to load"
+      },
+      "correct": "A",
+      "explanation": "The large semantic model storage format removes the 10-GB limit (auto-enabled for Direct Lake) and is a prerequisite for XMLA read/write and query scaleout. B, C and D are false."
+    }
+  },
+  {
+    "id": "ecbcfd65-d26d-5f14-a1eb-83618fba4d57",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does enabling XMLA endpoint read/write access allow?",
+      "options": {
+        "A": "Faster report rendering only",
+        "B": "External tools like Tabular Editor and DAX Studio to connect for development, debugging, and CI/CD deployment",
+        "C": "Direct Lake fallback to be disabled",
+        "D": "The 10-GB model limit to be removed"
+      },
+      "correct": "B",
+      "explanation": "XMLA read/write access lets external tools like Tabular Editor and DAX Studio connect for development, debugging, and CI/CD deployment. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "6e0e49c7-9abf-5c75-9080-c08d6dba15ab",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Query scaleout helps with what, and what's the caveat?",
+      "options": {
+        "A": "It speeds up a single user's query, with no caveat",
+        "B": "It reduces model size, and replicas are always perfectly current",
+        "C": "It distributes read queries across read-only replicas for high concurrency, but replicas sync after each refresh, so there can be a brief delay before they reflect updated data",
+        "D": "It lets reports write back to the model"
+      },
+      "correct": "C",
+      "explanation": "Query scaleout distributes read queries across read-only replicas for high concurrency, but replicas sync after each refresh, so updated data can appear after a brief delay. A, B and D are false."
+    }
+  },
+  {
+    "id": "0492c4d3-7810-5c92-95d3-e8d21db6c884",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Design semantic models for scale in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "design-semantic-models-for-scale-in-microsoft-fabric",
+      "level-2",
+      "order:12",
+      "module:design-semantic-models-scale",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You enable OneLake integration to expose semantic model data as Delta tables. Which tables actually export?",
+      "options": {
+        "A": "All tables, including measures and calculation groups",
+        "B": "Only DirectQuery tables",
+        "C": "Nothing is ever exported",
+        "D": "Only Import mode tables — Direct Lake, DirectQuery, measures, and calculation-group tables can't be exported (though a Direct Lake model's underlying Delta tables are already accessible)"
+      },
+      "correct": "D",
+      "explanation": "OneLake integration exports Import mode tables only; Direct Lake, DirectQuery, measures, and calculation-group tables can't be exported (a Direct Lake model's Delta tables are already accessible). A, B and C are wrong."
+    }
+  },
+  {
+    "id": "b0e5f06e-9991-5c69-9827-1c7a6aed177a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Before measuring with Performance analyzer, what should you do, and why?",
+      "options": {
+        "A": "Clear the visual cache, because cached results mask the real query execution time",
+        "B": "Import more data into the model",
+        "C": "Delete the slowest visual",
+        "D": "Disable all relationships"
+      },
+      "correct": "A",
+      "explanation": "Clear the visual cache first, because cached results mask real query execution time. B, C and D don't give an accurate baseline."
+    }
+  },
+  {
+    "id": "d2872ca7-4596-5470-9f58-9422cbf6eeac",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A visual shows 4,500 ms DAX query time and 300 ms visual display time. Where is the problem?",
+      "options": {
+        "A": "The visual is rendering too much — fix the visual",
+        "B": "In the measure or data model, since DAX query time dominates",
+        "C": "In the network only",
+        "D": "In the report theme"
+      },
+      "correct": "B",
+      "explanation": "When DAX query time dominates (4,500 ms vs 300 ms display), the bottleneck is the measure or data model, not rendering. A, C and D misread the metrics."
+    }
+  },
+  {
+    "id": "749981d8-498b-59f6-91d7-7e9006e6692f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which tool separates query time into formula-engine vs storage-engine time and shows the query plan?",
+      "options": {
+        "A": "Performance analyzer",
+        "B": "The Power Query editor",
+        "C": "DAX Studio (Server Timings and Query Plan)",
+        "D": "The Optimize ribbon's accessibility checker"
+      },
+      "correct": "C",
+      "explanation": "DAX Studio's Server Timings split formula-engine from storage-engine time, and its Query Plan shows inefficient operations. A, B and D don't expose engine-level timings."
+    }
+  },
+  {
+    "id": "e327b671-ce28-578b-9a8f-a7b77ea39ad0",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do you get the exact DAX query a visual sends, so you can analyze why it's slow?",
+      "options": {
+        "A": "Retype it from memory",
+        "B": "Take a screenshot of the visual",
+        "C": "Delete and recreate the visual",
+        "D": "Expand the visual in Performance analyzer and use \"Run in DAX query view\" or \"Copy query\""
+      },
+      "correct": "D",
+      "explanation": "Expand the visual in Performance analyzer and use \"Run in DAX query view\" or \"Copy query\" to get the exact query. A, B and C don't capture it."
+    }
+  },
+  {
+    "id": "743c7cc6-6999-55ba-84c7-a9c313372aa2",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A year-over-year measure evaluates the same PARALLELPERIOD expression twice. What's the fix?",
+      "options": {
+        "A": "Store it in a VAR and reference it twice, so the engine evaluates it once",
+        "B": "Duplicate the whole measure",
+        "C": "Add a calculated column for it",
+        "D": "Wrap the expression in FILTER"
+      },
+      "correct": "A",
+      "explanation": "Storing the repeated PARALLELPERIOD result in a VAR makes the engine evaluate it once, cutting query time. B, C and D don't remove the redundant evaluation."
+    }
+  },
+  {
+    "id": "0daa975c-967c-583c-9c9e-b21e2ef9095a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "CALCULATE([Total Sales], FILTER(Sales, Sales[Amount] > 1000)) is slow on a huge table. What's more efficient?",
+      "options": {
+        "A": "Nest another CALCULATE",
+        "B": "Use a column predicate: CALCULATE([Total Sales], Sales[Amount] > 1000)",
+        "C": "Add KEEPFILTERS around the FILTER",
+        "D": "Convert it to an iterator function"
+      },
+      "correct": "B",
+      "explanation": "A column predicate (Sales[Amount] > 1000) avoids the row-by-row FILTER iteration over the whole table. A, C and D keep or add iteration cost."
+    }
+  },
+  {
+    "id": "43ce7bbb-9251-53f6-9ee8-3d6110c261c4",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which rewrite of COUNTROWS(FILTER(Sales, Sales[Amount] > 1000)) performs better?",
+      "options": {
+        "A": "SUMX(Sales, 1)",
+        "B": "COUNTROWS(ALL(Sales))",
+        "C": "CALCULATE(COUNTROWS(Sales), Sales[Amount] > 1000)",
+        "D": "FILTER(COUNTROWS(Sales), ...)"
+      },
+      "correct": "C",
+      "explanation": "CALCULATE(COUNTROWS(Sales), Sales[Amount] > 1000) replaces the expensive COUNTROWS(FILTER(...)) table iteration. A, B and D don't improve it."
+    }
+  },
+  {
+    "id": "e1f0b3f2-cab9-5437-b51a-b0739ee1fd47",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A calculated column concatenates first and last name and never changes between refreshes. Where's the better place for it, and what extra benefit?",
+      "options": {
+        "A": "Keep it as a DAX measure that runs on every query",
+        "B": "Leave it as a DAX calculated column; there's no better option",
+        "C": "Put it in a visual-level calculation",
+        "D": "Compute it in Power Query (or the SQL source) — it compresses better and reduces refresh time, since DAX calculated columns evaluate after Power Query loads"
+      },
+      "correct": "D",
+      "explanation": "Compute the static concatenation in Power Query (or the SQL source): it compresses better and cuts refresh time, since DAX calculated columns evaluate after Power Query loads. A, B and C keep the cost."
+    }
+  },
+  {
+    "id": "1e93aa8f-bc10-5c4a-b0c6-a840e11ff86a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is cardinality, and why does it matter to the VertiPaq engine?",
+      "options": {
+        "A": "The number of unique values in a column; fewer unique values compress better and query faster",
+        "B": "The number of rows in the fact table only",
+        "C": "The number of relationships in the model",
+        "D": "The number of report pages"
+      },
+      "correct": "A",
+      "explanation": "Cardinality is the number of unique values in a column; VertiPaq compresses column-by-column, so fewer unique values compress better and query faster. B, C and D are wrong."
+    }
+  },
+  {
+    "id": "9eed83a1-588f-5850-ad50-accf8b29d88e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Reporting needs only daily granularity, but a datetime column stores millisecond precision. What reduces cardinality the most?",
+      "options": {
+        "A": "Add more measures",
+        "B": "Truncate the datetime to date in Power Query before loading",
+        "C": "Switch the model to DirectQuery",
+        "D": "Add a calculated column of the full timestamp"
+      },
+      "correct": "B",
+      "explanation": "Truncating the datetime to date in Power Query collapses millions of unique values to a few thousand, sharply reducing cardinality. A, C and D don't reduce it."
+    }
+  },
+  {
+    "id": "fae677e1-e1fc-506c-be70-8873274ad374",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Order numbers are stored as text like \"SO123456\". How can you improve compression?",
+      "options": {
+        "A": "Add a longer prefix",
+        "B": "Store them as free text with extra comments",
+        "C": "Remove the prefix and store them as a number, so VertiPaq can use efficient value encoding instead of hash encoding",
+        "D": "Mark the column as a relationship key only"
+      },
+      "correct": "C",
+      "explanation": "Storing order numbers as a number (dropping the text prefix) lets VertiPaq use efficient value encoding instead of hash encoding. A, B and D hurt or don't help compression."
+    }
+  },
+  {
+    "id": "a490e975-9470-5a33-a087-c58e71077af1",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A GUID surrogate key isn't used in any relationship, measure, or visual. What should you do?",
+      "options": {
+        "A": "Keep it, just in case",
+        "B": "Convert it to a date",
+        "C": "Bucket it into ranges",
+        "D": "Don't import it (vertical filtering) — an unused high-cardinality column only bloats the model"
+      },
+      "correct": "D",
+      "explanation": "An unused high-cardinality column should not be imported (vertical filtering), since it only bloats the model. A, B and C keep or transform an unneeded column."
+    }
+  },
+  {
+    "id": "c118c136-cbb0-5f6b-82a2-acd88e166143",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do aggregations speed up queries over a huge fact table?",
+      "options": {
+        "A": "The engine checks a small precomputed summary (Import) table first and returns from it when the query matches, falling through to the detail table only when needed",
+        "B": "They delete the detail table",
+        "C": "They convert the whole model to Import mode",
+        "D": "They disable relationships"
+      },
+      "correct": "A",
+      "explanation": "Aggregations store precomputed summaries in an Import table the engine checks first, returning from it on a match and falling through to detail only when needed. B, C and D are false."
+    }
+  },
+  {
+    "id": "dd9aa876-e284-576d-baa0-4c79f8497737",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "User-defined aggregations require what model structure?",
+      "options": {
+        "A": "A single Import table",
+        "B": "A composite model — the aggregation table in Import mode, the detail table typically in DirectQuery, both related to the same dimensions",
+        "C": "Direct Lake mode only",
+        "D": "No relationships at all"
+      },
+      "correct": "B",
+      "explanation": "User-defined aggregations need a composite model: the aggregation table in Import, the detail table typically in DirectQuery, both related to the same dimensions. A, C and D don't meet the requirement."
+    }
+  },
+  {
+    "id": "3395425a-2096-500f-82bd-114c8acc4461",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What distinguishes automatic aggregations from user-defined ones?",
+      "options": {
+        "A": "They require no capacity or data-source support",
+        "B": "They work only in Import mode",
+        "C": "They use machine learning on the query log (7 days) to create, update, and remove aggregations by usage, requiring Premium/PPU/Fabric capacity and DirectQuery",
+        "D": "They can't be combined with user-defined aggregations"
+      },
+      "correct": "C",
+      "explanation": "Automatic aggregations use ML over the 7-day query log to create/update/remove aggregations by usage, requiring Premium/PPU/Fabric capacity and DirectQuery. A, B and D are false (they can coexist with user-defined ones)."
+    }
+  },
+  {
+    "id": "d818141c-39f6-5278-b6c2-72a38b927d0e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What's the guidance for aggregations in a Direct Lake model?",
+      "options": {
+        "A": "Always add aggregations before testing",
+        "B": "Direct Lake can't use aggregations",
+        "C": "Aggregations replace Direct Lake",
+        "D": "Direct Lake is already fast; test performance first and add aggregations only when measurement shows a clear need"
+      },
+      "correct": "D",
+      "explanation": "Direct Lake is already fast, so test first and add aggregations only when measurement shows a clear need. A, B and C are wrong."
+    }
+  },
+  {
+    "id": "ea71c87b-7fe3-595c-bdf0-846db6c9b141",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A query is fast in DAX query view but slow in the visual. What does that tell you?",
+      "options": {
+        "A": "The issue is rendering (the visual), not the measure or model",
+        "B": "The measure is the problem",
+        "C": "The data-model relationships are broken",
+        "D": "The capacity is offline"
+      },
+      "correct": "A",
+      "explanation": "Fast in DAX query view but slow in the visual points to a rendering (visual) issue, not the measure or model. B, C and D don't fit that split."
+    }
+  },
+  {
+    "id": "10be1b9a-3aa5-5e06-ae9c-0123c8bedde0",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which tool scans a model against 60+ rules to flag unused columns, high-cardinality keys, and inefficient DAX?",
+      "options": {
+        "A": "Performance analyzer",
+        "B": "Best Practice Analyzer (BPA), via Fabric notebooks or Tabular Editor",
+        "C": "The Power Query diagram view",
+        "D": "SQL Server Management Studio"
+      },
+      "correct": "B",
+      "explanation": "Best Practice Analyzer checks a model against 60+ rules (unused columns, high-cardinality keys, inefficient DAX), via Fabric notebooks or Tabular Editor. A, C and D don't run the rule set."
+    }
+  },
+  {
+    "id": "bce473c4-a4e9-5bf5-bbd7-4343983b53f2",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What's the general guideline for visuals per report page, and why?",
+      "options": {
+        "A": "Unlimited — visuals don't affect load time",
+        "B": "Exactly one visual per page",
+        "C": "No more than about eight, because each visual queries the model independently and more increases load time",
+        "D": "Exactly 30 visuals"
+      },
+      "correct": "C",
+      "explanation": "Aim for no more than about eight visuals per page, because each visual queries the model independently and more visuals increase load time. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "2413171c-acff-5342-be85-00906a3f0247",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A DirectQuery report is slow. Which source-side issue should you check first?",
+      "options": {
+        "A": "The report theme",
+        "B": "The number of bookmarks",
+        "C": "Whether too many measures are formatted",
+        "D": "Query folding failures (transformations that can't fold force slow local processing), plus slow source queries and round-trip latency"
+      },
+      "correct": "D",
+      "explanation": "For a slow DirectQuery report, check query folding failures first (plus slow source queries and round-trip latency), since unfolded transformations force slow local processing. A, B and C aren't source-side causes."
+    }
+  },
+  {
+    "id": "81ff1f74-001b-53bd-b793-1e4668187afb",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does row-level security (RLS) restrict data?",
+      "options": {
+        "A": "You define roles containing DAX filter expressions, and a user in a role sees only rows where the expression evaluates to TRUE",
+        "B": "It encrypts the fact table at rest",
+        "C": "It hides entire columns from users",
+        "D": "It applies only to Excel exports"
+      },
+      "correct": "A",
+      "explanation": "RLS uses roles with DAX filter expressions; a user in a role sees only rows where the expression is TRUE. B, C and D misdescribe it (C is OLS behavior)."
+    }
+  },
+  {
+    "id": "bbd2caf5-db25-55d6-82bc-0802d6a6347e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "For best performance in a star schema, which tables should RLS filter expressions target?",
+      "options": {
+        "A": "The fact tables directly",
+        "B": "The dimension tables, letting relationships propagate the filter to the facts",
+        "C": "Calculated tables only",
+        "D": "Every table at once"
+      },
+      "correct": "B",
+      "explanation": "Filter dimension tables and let relationships propagate to the (larger) fact tables — more efficient than filtering facts directly. A, C and D are slower or wrong."
+    }
+  },
+  {
+    "id": "01967696-2466-57fc-a8c0-98cec5cb1344",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why is dynamic security with USERPRINCIPALNAME() preferred over separate static per-region roles?",
+      "options": {
+        "A": "It encrypts user email addresses",
+        "B": "It requires republishing the model for each new user",
+        "C": "Adding or removing users becomes a data change, not a model change, so it scales without new roles",
+        "D": "It bypasses model relationships"
+      },
+      "correct": "C",
+      "explanation": "With dynamic security, adding/removing users is a data change, not a model change, so it scales without new roles or republishing. A, B and D are false."
+    }
+  },
+  {
+    "id": "b430a8a4-20ad-5ef0-ae8a-61fa50b906df",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You test RLS in Power BI Desktop and deploy to the service. Which function returns the same user@domain.com format in both, making it the reliable choice?",
+      "options": {
+        "A": "USERNAME(), because it's always DOMAIN\\username",
+        "B": "LOOKUPVALUE()",
+        "C": "USEROBJECTID()",
+        "D": "USERPRINCIPALNAME(), which always returns the user principal name format"
+      },
+      "correct": "D",
+      "explanation": "USERPRINCIPALNAME() always returns user@domain.com in both Desktop and the service, so it's the consistent choice; USERNAME() differs by environment. A, B and C are wrong."
+    }
+  },
+  {
+    "id": "85a79eef-3fcc-59cb-96b2-410e4a55875d",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You want a role whose members see no detail rows in the Sales table. Which filter expression achieves that?",
+      "options": {
+        "A": "FALSE() on the Sales table",
+        "B": "TRUE() on the Sales table",
+        "C": "A role with no rules at all",
+        "D": "USERPRINCIPALNAME() with no column comparison"
+      },
+      "correct": "A",
+      "explanation": "FALSE() on the Sales table blocks all its rows. A no-rules role (C) exposes all rows, TRUE() (B) shows everything, and D isn't a valid detail-blocking filter."
+    }
+  },
+  {
+    "id": "00e23afe-2483-5bef-b78e-09c3e92083d6",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Your DirectQuery source supports single sign-on (SSO). What does that mean for RLS?",
+      "options": {
+        "A": "You must still define every RLS role in the semantic model",
+        "B": "The source database can enforce its own row-level security using the passed-through identity, so you don't need RLS roles in the model",
+        "C": "RLS becomes impossible",
+        "D": "Only static rules will work"
+      },
+      "correct": "B",
+      "explanation": "With DirectQuery SSO, the source enforces its own RLS using the passed-through identity, so you don't define RLS roles in the model. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "2800d785-94ec-52a9-9f93-eaf67308c4a7",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does object-level security (OLS) differ from RLS?",
+      "options": {
+        "A": "OLS filters rows while RLS hides columns",
+        "B": "They are identical features",
+        "C": "OLS controls which tables and columns are visible (hiding the object and its metadata); RLS filters which rows are returned",
+        "D": "OLS works only in Excel"
+      },
+      "correct": "C",
+      "explanation": "OLS controls which tables/columns are visible (hiding the object and its metadata); RLS filters rows. A reverses them, B and D are false."
+    }
+  },
+  {
+    "id": "b770c524-9490-5f12-8ca4-f0b8389e64e1",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Where do you configure OLS, given it can't be done natively in Power BI Desktop?",
+      "options": {
+        "A": "In the Power Query editor",
+        "B": "In the report view",
+        "C": "In a DAX measure",
+        "D": "In an external tool like Tabular Editor, by setting a table or column permission to None"
+      },
+      "correct": "D",
+      "explanation": "OLS isn't configurable natively in Desktop; use an external tool like Tabular Editor and set the object's permission to None. A, B and C can't set OLS."
+    }
+  },
+  {
+    "id": "cc668dec-b83d-5b2b-a7d6-5432dc907c1f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A user is a workspace Member and is also in an OLS role that hides the Salary column. Do they see Salary?",
+      "options": {
+        "A": "Yes — Admin, Member, and Contributor roles have edit permission and bypass OLS; only Viewers are subject to it",
+        "B": "No — OLS always applies to everyone",
+        "C": "Only when they open the report in the service",
+        "D": "Only when they open the report in Desktop"
+      },
+      "correct": "A",
+      "explanation": "Admin, Member, and Contributor workspace roles have edit permission and bypass OLS; only Viewers are subject to it, so the Member sees Salary. B, C and D are wrong."
+    }
+  },
+  {
+    "id": "6236b58a-8fa4-5f5c-a968-652630b17ef5",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Tables A, B, and C are related in a chain (A → B → C). Can you secure table B with OLS?",
+      "options": {
+        "A": "Yes, securing B has no side effects",
+        "B": "No — securing B would break the filter path between A and C; you can still secure individual columns in B as long as the table itself stays accessible",
+        "C": "Yes, but only in Desktop",
+        "D": "No table can ever be secured"
+      },
+      "correct": "B",
+      "explanation": "Securing the middle table B would break the A→C filter path, so you can't; you can still secure individual columns in B while the table stays accessible. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "540f752d-9aec-589c-8cea-2b988cc6a2db",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Can you hide a measure directly with OLS, and what happens to a measure that references a secured column?",
+      "options": {
+        "A": "Yes, measures are hidden directly, and referencing measures are unaffected",
+        "B": "No, and referencing measures stay fully visible with their values",
+        "C": "No — measures can't be hidden directly, but any measure that references a secured table or column is automatically restricted for users without access",
+        "D": "Measures are always exposed to everyone regardless of OLS"
+      },
+      "correct": "C",
+      "explanation": "Measures can't be hidden directly, but a measure referencing a secured table/column is automatically restricted for users without access. A, B and D are false."
+    }
+  },
+  {
+    "id": "f920a27b-0d90-53d1-b82d-7c477ecf7e8e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What's the fastest way to preview a report as a specific role (entering a test email for dynamic rules) before publishing?",
+      "options": {
+        "A": "Publish first and ask a user to check",
+        "B": "Delete the role and re-add it",
+        "C": "Export the report to Excel",
+        "D": "Use \"View as\" on the Modeling tab, select the role, and enter a test address in the Other user field"
+      },
+      "correct": "D",
+      "explanation": "\"View as\" on the Modeling tab previews a role, and for dynamic rules you enter a test address in the Other user field. A, B and C don't preview a role quickly."
+    }
+  },
+  {
+    "id": "ad981a2b-5ca8-5b52-9f9c-0e8d02643b04",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You want to assign role membership to a group. Which group type is NOT supported, forcing you to use Microsoft Entra security groups instead?",
+      "options": {
+        "A": "Microsoft 365 groups",
+        "B": "Microsoft Entra security groups",
+        "C": "Distribution groups",
+        "D": "Service principals"
+      },
+      "correct": "A",
+      "explanation": "Microsoft 365 groups aren't supported for role membership; use Microsoft Entra security groups. Entra security groups, distribution groups, and service principals (B, C, D) are all supported."
+    }
+  },
+  {
+    "id": "28409907-4399-59d1-851a-bf8715624050",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A user is assigned to two RLS roles — one filtering to \"West\" and one to \"East\". What data do they see?",
+      "options": {
+        "A": "Only West (the first role listed)",
+        "B": "The union of both — RLS across multiple roles is additive, so they see West and East rows",
+        "C": "No rows, because the roles conflict",
+        "D": "Only rows common to both roles"
+      },
+      "correct": "B",
+      "explanation": "Multiple RLS roles are additive: the user sees the union of all permitted rows (West and East). A, C and D misstate the combination."
+    }
+  },
+  {
+    "id": "eb8e8ed0-ffd6-518a-89ee-635537849d1a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A user has Viewer access to a workspace but isn't assigned to any RLS role. What do they see?",
+      "options": {
+        "A": "No data at all",
+        "B": "Only aggregated data",
+        "C": "All data — a Viewer not assigned to any role sees everything, so you must always assign Viewers to a role",
+        "D": "An access error"
+      },
+      "correct": "C",
+      "explanation": "A Viewer not assigned to any RLS role sees all data, so you must always assign Viewers to a role. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "14a010b7-1f99-580a-ad73-bc7fd724835f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Enforce semantic model security",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "enforce-semantic-model-security",
+      "level-2",
+      "order:14",
+      "module:enforce-semantic-model-security",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What's the recommended approach for scalable role-membership management?",
+      "options": {
+        "A": "Add each user individually to every role",
+        "B": "Use Microsoft 365 groups",
+        "C": "Avoid groups entirely",
+        "D": "Map roles to Microsoft Entra security groups, so membership changes update data access automatically without touching Power BI"
+      },
+      "correct": "D",
+      "explanation": "Map roles to Microsoft Entra security groups so membership changes propagate automatically without editing Power BI. A doesn't scale, B is unsupported, and C forgoes the benefit."
+    }
+  },
+  {
+    "id": "4195f242-dd3a-5531-8926-6c8674be888c",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do reports consume a shared semantic model to get a single source of truth for business metrics?",
+      "options": {
+        "A": "They connect to the published model (the Power BI semantic models data source) via DirectQuery to a semantic model, so metric definitions stay consistent",
+        "B": "Each report embeds its own private copy of the model",
+        "C": "They import a nightly CSV snapshot",
+        "D": "They email the model file between authors"
+      },
+      "correct": "A",
+      "explanation": "Reports connect to the published shared model via DirectQuery to a semantic model (the Power BI semantic models source), keeping metric definitions consistent. B, C and D defeat the single-source-of-truth goal."
+    }
+  },
+  {
+    "id": "0d8e4cfb-19a1-5bd1-8cde-123f7f26925f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does a Power BI template (.pbit) capture?",
+      "options": {
+        "A": "The report structure plus all of its data",
+        "B": "The complete structure (pages, visuals, model, queries, parameters) without the data, prompting for parameters and credentials when opened",
+        "C": "Only the connection string and nothing else",
+        "D": "Only the DAX measures"
+      },
+      "correct": "B",
+      "explanation": "A .pbit template captures the full structure — pages, visuals, model, queries, parameters — without data, prompting for parameters and credentials on open. A, C and D are wrong."
+    }
+  },
+  {
+    "id": "989cf3e0-3f36-56dd-b57f-8e5d5584d85a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Where does each reusable asset establish consistency?",
+      "options": {
+        "A": "Both establish it only at consumption",
+        "B": "Both establish it only at development",
+        "C": "Templates establish consistency at the development stage; shared semantic models at the consumption stage",
+        "D": "Neither establishes consistency"
+      },
+      "correct": "C",
+      "explanation": "Templates establish consistency at the development stage; shared semantic models do so at the consumption stage. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "4607ff94-4d49-5859-ab1a-e24413bafad5",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does a Power BI data source (.pbids) file preserve?",
+      "options": {
+        "A": "The full report and its data",
+        "B": "Every measure and visual",
+        "C": "A compressed data cache",
+        "D": "Only the connection information, so opening it launches Desktop with the connection preconfigured and the user only authenticates"
+      },
+      "correct": "D",
+      "explanation": "A .pbids file preserves only connection information, so opening it launches Desktop with the connection preconfigured and the user just authenticates. A, B and C overstate its contents."
+    }
+  },
+  {
+    "id": "c9d458f2-21a2-5337-ba77-eda3e825a9d2",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why does saving as a Power BI Project (.pbip) enable meaningful version control that .pbix doesn't?",
+      "options": {
+        "A": "It stores the model and report as plain-text files (TMDL for the model, .pbir JSON for the report), so diff tools show exactly what changed",
+        "B": "It compresses the .pbix into a smaller binary",
+        "C": "It encrypts the file before saving",
+        "D": "It strips out all the measures"
+      },
+      "correct": "A",
+      "explanation": ".pbip stores the model and report as plain text (TMDL + .pbir JSON), so diff tools show exactly what changed — unlike the binary .pbix. B, C and D are false."
+    }
+  },
+  {
+    "id": "07a7ab9a-cb01-569a-81ed-ac571cd2d89b",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does Fabric Git integration connect, and how does it sync?",
+      "options": {
+        "A": "A single report only, one-way",
+        "B": "A whole Fabric workspace to an Azure DevOps or GitHub repository, syncing changes bidirectionally",
+        "C": "Only lakehouses, never Power BI items",
+        "D": "The local machine to a USB drive"
+      },
+      "correct": "B",
+      "explanation": "Git integration connects a whole Fabric workspace to an Azure DevOps or GitHub repo and syncs bidirectionally. A, C and D misstate its scope."
+    }
+  },
+  {
+    "id": "875b7208-6dce-535a-80b0-2fc58bcac892",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What practice is recommended to catch issues before changes reach the workspace?",
+      "options": {
+        "A": "Commit directly to main with no review",
+        "B": "Disable Git integration entirely",
+        "C": "Use pull requests as quality gates, requiring at least one reviewer to approve before merging to main",
+        "D": "Only deploy on Fridays"
+      },
+      "correct": "C",
+      "explanation": "Use pull requests as quality gates, requiring reviewer approval before merging to main, to catch issues before they reach the workspace. A, B and D don't."
+    }
+  },
+  {
+    "id": "fcd63cd9-f79d-5d95-881e-379bca4cbb34",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In the combined team workflow, what does the text-based .pbip format make possible?",
+      "options": {
+        "A": "It replaces Git",
+        "B": "It stores data for offline reports",
+        "C": "It eliminates the need for a workspace",
+        "D": "It makes code reviews practical, because reviewers can see exactly which measures, columns, or visuals changed in a commit"
+      },
+      "correct": "D",
+      "explanation": "The text-based .pbip format makes code reviews practical because reviewers can see exactly which measures, columns, or visuals changed. A, B and C are wrong."
+    }
+  },
+  {
+    "id": "d4209658-c1bd-5288-adf2-59e7d63a807b",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "By default, what access does the XMLA endpoint provide, and who can change it?",
+      "options": {
+        "A": "Read-only (query data and metadata); a capacity administrator can enable read-write for deploying changes and triggering refresh",
+        "B": "Read-write for everyone by default",
+        "C": "No access at all until a report is published",
+        "D": "Write-only access"
+      },
+      "correct": "A",
+      "explanation": "The XMLA endpoint defaults to read-only (query data/metadata); a capacity administrator can enable read-write for deploying changes and triggering refresh. B, C and D are false."
+    }
+  },
+  {
+    "id": "0eeb192f-72f4-56a8-ab88-181045d1148e",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which SemPy function finds orphaned foreign keys that have no matching primary key?",
+      "options": {
+        "A": "fabric.list_tables()",
+        "B": "fabric.list_relationship_violations()",
+        "C": "fabric.evaluate_dax()",
+        "D": "fabric.read_table()"
+      },
+      "correct": "B",
+      "explanation": "fabric.list_relationship_violations() returns rows whose foreign keys have no matching primary key. A lists tables, C runs DAX, and D reads a table."
+    }
+  },
+  {
+    "id": "cbf4ff3c-e78f-5dd9-b208-42d395ce691f",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which external XMLA tool compares schemas between two semantic models (for example development and production) before deployment?",
+      "options": {
+        "A": "DAX Studio",
+        "B": "The Power Query editor",
+        "C": "ALM Toolkit",
+        "D": "The Monitoring Hub"
+      },
+      "correct": "C",
+      "explanation": "ALM Toolkit compares schemas between two semantic models (e.g., dev vs prod) before deployment. DAX Studio tests queries, Power Query transforms data, and the Monitoring Hub tracks refreshes."
+    }
+  },
+  {
+    "id": "8dbdc62d-0b84-5b2b-9a45-be6cb3f324af",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "When should you choose SemPy in notebooks over interactive external tools?",
+      "options": {
+        "A": "When you need real-time visual feedback on the desktop",
+        "B": "When the XMLA endpoint is disabled",
+        "C": "They are interchangeable in every case",
+        "D": "When you need automated, repeatable validation you can run before every deployment"
+      },
+      "correct": "D",
+      "explanation": "Choose SemPy for automated, repeatable validation you can run before every deployment; external tools are for interactive feedback. A, B and C are wrong."
+    }
+  },
+  {
+    "id": "34684ff1-a001-5489-9c62-e3527c9b34af",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What are the default deployment pipeline stages, and what does each map to?",
+      "options": {
+        "A": "Development, Test, Production — each mapping to a separate workspace (customizable to 2–10 stages)",
+        "B": "A single shared stage for all teams",
+        "C": "Only Dev and Prod, with no option to add more",
+        "D": "Stages that map to individual reports rather than workspaces"
+      },
+      "correct": "A",
+      "explanation": "The default stages are Development, Test, and Production, each mapping to a separate workspace, and you can customize to 2–10 stages. B, C and D are false."
+    }
+  },
+  {
+    "id": "24e935d5-2fc3-5b1c-a00f-9d18a544a294",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Development connects to a test database, but production must connect to the live database. How do you handle this in a pipeline?",
+      "options": {
+        "A": "Manually edit the model after every deployment",
+        "B": "Configure a data source deployment rule — and set it up before the first deployment, since rules apply only during deployment",
+        "C": "Use Git branches instead",
+        "D": "It's impossible; build separate pipelines"
+      },
+      "correct": "B",
+      "explanation": "Configure a data source deployment rule, and set it up before the first deployment, since rules apply only during deployment and don't alter the source. A, C and D don't solve it cleanly."
+    }
+  },
+  {
+    "id": "d7380e45-1ec6-53c5-8517-4e8fcb23401b",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A semantic model is validated but a report is still in progress. What does selective deployment let you do?",
+      "options": {
+        "A": "Deploy nothing until everything is ready",
+        "B": "Deploy only reports, never models",
+        "C": "Promote the validated semantic model while keeping the in-progress report in the development stage",
+        "D": "Automatically delete the in-progress report"
+      },
+      "correct": "C",
+      "explanation": "Selective deployment lets you promote the validated semantic model while keeping the in-progress report in development. A, B and D are wrong."
+    }
+  },
+  {
+    "id": "db1bc6fe-6777-5183-8e72-79c6e273c3e6",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What question do deployment pipelines answer that Git integration does not?",
+      "options": {
+        "A": "\"Who wrote this DAX measure?\"",
+        "B": "\"What changed and who approved it?\"",
+        "C": "\"What's the full commit history?\"",
+        "D": "\"Is the right content in the right environment with the correct configuration?\""
+      },
+      "correct": "D",
+      "explanation": "Pipelines answer \"Is the right content in the right environment with the correct configuration?\" Git answers the change/approval/history questions (A, B, C)."
+    }
+  },
+  {
+    "id": "3b434d53-563c-532b-8347-42515113ffca",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Your semantic model refreshes from an on-premises SQL Server. What's required that a cloud source wouldn't need?",
+      "options": {
+        "A": "A data gateway installed and configured to bridge the cloud service and the on-premises server",
+        "B": "Nothing extra — it behaves exactly like a cloud source",
+        "C": "A deployment pipeline",
+        "D": "Read-write XMLA access"
+      },
+      "correct": "A",
+      "explanation": "An on-premises source needs a data gateway to bridge the cloud service and the on-prem server; cloud sources connect directly. B, C and D are wrong."
+    }
+  },
+  {
+    "id": "e496c923-50e6-5b35-b10a-0af4d40aba5a",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Your model depends on an upstream lakehouse refresh that must finish first. Why use a Data Factory pipeline with a semantic model refresh activity instead of just scheduling?",
+      "options": {
+        "A": "Pipelines refresh faster",
+        "B": "The pipeline enforces sequential order (lakehouse → transform → model refresh), so the model refreshes only after upstream steps succeed, rather than relying on timing and hoping",
+        "C": "Pipelines don't consume capacity",
+        "D": "Scheduling can't refresh models at all"
+      },
+      "correct": "B",
+      "explanation": "A Data Factory pipeline enforces sequential order (lakehouse → transform → model refresh), so the model refreshes only after upstream steps succeed, instead of relying on timing. A, C and D are false."
+    }
+  },
+  {
+    "id": "15c0b2d6-4530-52c7-a86a-fc0daefce1f6",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Where do you verify that scheduled refreshes completed and investigate failures across a workspace?",
+      "options": {
+        "A": "The Power Query editor",
+        "B": "The report's visual pane",
+        "C": "The Monitoring Hub in the Fabric portal",
+        "D": "The .pbip project folder"
+      },
+      "correct": "C",
+      "explanation": "The Monitoring Hub in the Fabric portal shows refresh status across a workspace and lets you investigate failures. A, B and D don't."
+    }
+  },
+  {
+    "id": "1ae00c52-e957-5482-9053-221628f62802",
+    "type": "mcq",
+    "domain": "semantic-models",
+    "topic": "Manage the semantic model development lifecycle",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "semantic-models",
+      "manage-the-semantic-model-development-lifecycle",
+      "level-2",
+      "order:15",
+      "module:manage-semantic-model-lifecycle",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Before making a schema change to a deployed model, what should you run to find downstream consumers that might break?",
+      "options": {
+        "A": "A full capacity restart",
+        "B": "A scheduled refresh",
+        "C": "A deployment pipeline comparison",
+        "D": "Impact analysis (and use lineage view afterward to troubleshoot data freshness)"
+      },
+      "correct": "D",
+      "explanation": "Run impact analysis before a schema change to find downstream consumers that might break, and use lineage view afterward to troubleshoot freshness. A, B and C don't identify consumers."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
