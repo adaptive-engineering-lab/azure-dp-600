@@ -448,6 +448,454 @@
     }
   },
   {
+    "id": "d8c71d00-ef2d-5649-8fbe-e86eeef30aee",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why does OneLake remove the need for separate storage accounts in Fabric?",
+      "options": {
+        "A": "Each workspace is given its own isolated storage account automatically",
+        "B": "All Fabric workloads read from and write to the same OneLake storage",
+        "C": "Data must be exported to a storage account before anyone can use it",
+        "D": "Only one workspace is allowed per tenant"
+      },
+      "correct": "B",
+      "explanation": "OneLake is the single storage layer built into every tenant, and all Fabric workloads read from and write to the same location, so separate storage accounts aren't needed. A and D are false, and C contradicts the read/write-in-place design."
+    }
+  },
+  {
+    "id": "2bb154b0-628f-55b1-8cb1-185ddb398212",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In OneLake, tables use which open format, while files can be any format such as CSV, JSON, or images?",
+      "options": {
+        "A": "Delta Lake (Parquet)",
+        "B": "Avro",
+        "C": "ORC",
+        "D": "A proprietary Fabric-only table format"
+      },
+      "correct": "A",
+      "explanation": "Tables use Delta Lake (Parquet files) and any Delta/Parquet-aware tool can read them; files can be any format. B, C and D are not the table format OneLake uses."
+    }
+  },
+  {
+    "id": "4543ecb9-d125-58d7-9355-f75599d69c91",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You must continuously replicate changes from an external Azure SQL, Cosmos DB, or Snowflake database into OneLake. Which ingestion path fits?",
+      "options": {
+        "A": "Direct upload",
+        "B": "A shortcut",
+        "C": "Mirroring",
+        "D": "A dataflow"
+      },
+      "correct": "C",
+      "explanation": "Mirroring continuously replicates changes from external databases like Azure SQL, Cosmos DB, or Snowflake. A is a manual one-off, B references without replicating, and D is Power Query batch transform, not continuous replication."
+    }
+  },
+  {
+    "id": "90f13e62-04b6-581c-93a8-f359fc40a11c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which path into OneLake uses Power Query to connect, transform, and load data?",
+      "options": {
+        "A": "Eventstreams",
+        "B": "Dataflows",
+        "C": "Mirroring",
+        "D": "Shortcuts"
+      },
+      "correct": "B",
+      "explanation": "Dataflows use Power Query to connect, transform, and load data. A handles real-time feeds, C replicates external databases, and D references data without loading it."
+    }
+  },
+  {
+    "id": "a95ffb6a-74f0-5347-b5f4-de456c980c42",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want OneLake to reference data sitting in Amazon S3 or Google Cloud Storage without copying it. Which path do you use?",
+      "options": {
+        "A": "Pipelines",
+        "B": "Direct upload",
+        "C": "Shortcuts",
+        "D": "Mirroring"
+      },
+      "correct": "C",
+      "explanation": "Shortcuts reference data in external locations such as ADLS, Amazon S3, Google Cloud Storage, or Dataverse without copying it. A and B bring copies into OneLake, and D continuously replicates rather than referencing in place."
+    }
+  },
+  {
+    "id": "2932a4d2-58b8-5a6e-ab0e-4eabc634dac4",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Because all Fabric data lives in OneLake, what does data discovery let you avoid?",
+      "options": {
+        "A": "Searching across separate storage accounts and requesting access to disconnected systems",
+        "B": "Using any catalog or discovery tool",
+        "C": "Applying any permissions to items",
+        "D": "Storing tabular data in Delta format"
+      },
+      "correct": "A",
+      "explanation": "Because all data lives in OneLake, you don't search across separate storage accounts or request access to disconnected systems. B is false (you still use catalog tools), C is unrelated, and D is a storage detail, not what discovery avoids."
+    }
+  },
+  {
+    "id": "8ba4eba4-22de-57a5-955b-c46d3a1e0bd8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What does the Explore tab of the OneLake catalog show you?",
+      "options": {
+        "A": "Every item in the tenant, regardless of your permissions",
+        "B": "Only the items you personally created",
+        "C": "All Fabric items you have permission to see, with metadata to help you evaluate them",
+        "D": "Only streaming eventstreams and KQL tables"
+      },
+      "correct": "C",
+      "explanation": "The Explore tab shows all Fabric items you have permission to see, with metadata to evaluate them before opening. A is false (permissions still apply), and B and D are too narrow."
+    }
+  },
+  {
+    "id": "88c264f8-4db3-5aa1-a2a3-2d54f1f6d580",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A user who has write permission on a semantic model wants to mark it Certified. What happens?",
+      "options": {
+        "A": "It works — any user with write permissions can certify an item",
+        "B": "It is blocked — Certified can be applied only by authorized reviewers; write permission lets them Promote, not Certify",
+        "C": "It works only if the item is a data item",
+        "D": "It is blocked — only Microsoft can certify items"
+      },
+      "correct": "B",
+      "explanation": "Promoted can be applied by any user with write permissions, but Certified is restricted to authorized reviewers. So write permission alone lets them Promote, not Certify. A, C and D misstate who can certify."
+    }
+  },
+  {
+    "id": "52b5b56f-dbef-5341-8986-f06c4fc54969",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which endorsement level marks an authoritative source for core business data, can be applied only by authorized reviewers, and applies to data items only?",
+      "options": {
+        "A": "Promoted",
+        "B": "Certified",
+        "C": "Master data",
+        "D": "Verified"
+      },
+      "correct": "C",
+      "explanation": "Master data marks an authoritative source for core business data, is restricted to authorized reviewers, and applies to data items only. A is open to write-permission users, B is a general quality signal, and D is not an endorsement level."
+    }
+  },
+  {
+    "id": "95406a19-dea8-5a7a-9882-4980437b2f96",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "The data you found is already in the shape you need and you simply want to build a report on it. What does the module recommend?",
+      "options": {
+        "A": "Connect directly — for example build a semantic model or query the SQL analytics endpoint, with no shortcut or copy",
+        "B": "Always create an internal shortcut to it first",
+        "C": "Export it to CSV and re-import it into your own lakehouse",
+        "D": "Mirror it into a brand-new lakehouse before reporting"
+      },
+      "correct": "A",
+      "explanation": "When data is already in the right shape, connect directly — build a semantic model or query the SQL analytics endpoint — with no shortcut or copy. Shortcuts (B) are for enriching/combining/transforming, and C and D needlessly duplicate the data."
+    }
+  },
+  {
+    "id": "b9c1c1da-50e2-5960-93fa-c039b41024c6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create an internal shortcut to another team's OneLake table, but you can't read any of its rows. What is the most likely cause?",
+      "options": {
+        "A": "Internal shortcuts require exporting the data first",
+        "B": "Fabric checks your identity for internal shortcuts, so you need read access on the source",
+        "C": "Shortcuts only work for external, non-Fabric sources",
+        "D": "The item must be Certified before anyone can read it through a shortcut"
+      },
+      "correct": "B",
+      "explanation": "Internal shortcuts check your identity, so you need read access on the source item; without it you see no rows. A and C are false, and D confuses endorsement with access control."
+    }
+  },
+  {
+    "id": "9d8d59ae-3cbb-59c8-8036-83d9ae4d678f",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "How do external shortcuts (to Azure Data Lake Storage, Amazon S3, or Google Cloud Storage) authenticate?",
+      "options": {
+        "A": "With a stored cloud connection, rather than your personal credentials",
+        "B": "With your personal Microsoft Entra identity, exactly like internal shortcuts",
+        "C": "With no authentication at all, since the data is outside Fabric",
+        "D": "By first mirroring the external data into OneLake"
+      },
+      "correct": "A",
+      "explanation": "External shortcuts use a stored cloud connection instead of your personal credentials. B describes internal shortcuts, C is false, and D would be mirroring, not a shortcut."
+    }
+  },
+  {
+    "id": "8a9fecf3-eba9-57ea-a759-124f010ab595",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which Fabric tool is the centralized catalog for streaming data, showing eventstreams and KQL tables that are actively running across your tenant?",
+      "options": {
+        "A": "The OneLake catalog",
+        "B": "The Admin portal",
+        "C": "Power BI",
+        "D": "The Real-Time hub"
+      },
+      "correct": "D",
+      "explanation": "The Real-Time hub is the centralized catalog for streaming data, showing eventstreams and KQL tables running across the tenant. A catalogs stored data, and B and C are not streaming catalogs."
+    }
+  },
+  {
+    "id": "57bdf972-284d-5f74-ace3-c748c931b69a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Streaming data often flows into eventhouses, which hold one or more KQL databases of time-based events. Which language queries them for fast analysis?",
+      "options": {
+        "A": "T-SQL",
+        "B": "DAX",
+        "C": "M (Power Query)",
+        "D": "Kusto Query Language (KQL)"
+      },
+      "correct": "D",
+      "explanation": "Eventhouses hold KQL databases that store time-based events and support fast querying with Kusto Query Language (KQL). A, B and C are not the eventhouse query language."
+    }
+  },
+  {
+    "id": "8fc4c0ee-fd72-5529-ab03-7371cf2c04af",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Before trusting a discovered stream for production use, which signals does the Real-Time hub's Streaming data page let you check?",
+      "options": {
+        "A": "Only the stream's name",
+        "B": "Only the stream's owner",
+        "C": "The exact row count stored in OneLake tables",
+        "D": "Whether the stream is actively receiving data and when it last updated, alongside its source, owner, workspace, endorsement, and sensitivity label"
+      },
+      "correct": "D",
+      "explanation": "The Streaming data page shows the stream name, source item, owner, workspace, endorsement, and sensitivity label, and lets you check whether it is actively receiving data and when it last updated — key for judging production readiness. A, B and C are each too narrow or wrong."
+    }
+  },
+  {
+    "id": "531898be-2ab1-524a-ab15-c73e568fe501",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You discovered an eventstream and want to be alerted automatically when a condition occurs in the stream. Which capability do you use?",
+      "options": {
+        "A": "A KQL queryset, which is the only option for eventstreams",
+        "B": "Mirroring the stream into a database",
+        "C": "A semantic model built on the stream",
+        "D": "An alert set with Fabric Activator"
+      },
+      "correct": "D",
+      "explanation": "For an eventstream you can view properties, create shortcuts, or set alerts with Fabric Activator; Activator is the alerting capability. A is false (querysets are for KQL tables), and B and C don't provide stream alerts."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
