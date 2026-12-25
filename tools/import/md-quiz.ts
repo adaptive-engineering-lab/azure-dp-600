@@ -125,112 +125,130 @@ const MODULES: Record<string, ModuleInfo> = {
     title: 'Introduction to end-to-end analytics using Microsoft Fabric',
     paths: ['lp1'],
     primaryPath: 'lp1',
-    idStem: 'DP-600_introduction-end-analytics-use-microsoft-fabric', // study order 1
+    idStem: 'DP-600_introduction-end-analytics-use-microsoft-fabric',
+    order: 1,
   },
   'discover-data-onelake': {
     title: 'Discover and connect to data in OneLake',
     paths: ['lp1'],
     primaryPath: 'lp1',
-    idStem: 'DP-600_discover-data-onelake', // study order 2
+    idStem: 'DP-600_discover-data-onelake',
+    order: 2,
   },
   'get-started-lakehouses': {
     title: 'Get started with lakehouses in Microsoft Fabric',
     paths: ['lp1'],
     primaryPath: 'lp1',
-    idStem: 'DP-600_get-started-lakehouses', // study order 3
+    idStem: 'DP-600_get-started-lakehouses',
+    order: 3,
   },
   'get-started-data-warehouse': {
     title: 'Get started with data warehouses in Microsoft Fabric',
     paths: ['lp1'],
     primaryPath: 'lp1',
-    idStem: 'DP-600_get-started-data-warehouse', // study order 4
+    idStem: 'DP-600_get-started-data-warehouse',
+    order: 4,
   },
   'get-started-kusto-fabric': {
     title: 'Get started with Real-Time Intelligence in Microsoft Fabric',
     paths: ['lp1'],
     primaryPath: 'lp1',
-    idStem: 'DP-600_get-started-kusto-fabric', // study order 5
+    idStem: 'DP-600_get-started-kusto-fabric',
+    order: 5,
   },
   // lp2 — Design and transform analytics data in Microsoft Fabric
   'choose-data-store-fabric': {
     title: 'Choose data stores in Microsoft Fabric',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: 'DP-600_choose-data-store-fabric', // study order 6
+    idStem: 'DP-600_choose-data-store-fabric',
+    order: 6,
   },
   'design-dimensional-models-fabric': {
     title: 'Design dimensional models for analytics in Microsoft Fabric',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: 'DP-600_design-dimensional-models-fabric', // study order 7
+    idStem: 'DP-600_design-dimensional-models-fabric',
+    order: 7,
   },
   'fabric-transform-data-dataflows': {
     title: 'Transform data using Dataflows Gen2 in Microsoft Fabric',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: 'DP-600_fabric-transform-data-dataflows', // study order 8
+    idStem: 'DP-600_fabric-transform-data-dataflows',
+    order: 8,
   },
   'fabric-transform-data-notebooks': {
     title: 'Transform data using notebooks in Microsoft Fabric',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: 'DP-600_fabric-transform-data-notebooks', // study order 9
+    idStem: 'DP-600_fabric-transform-data-notebooks',
+    order: 9,
   },
   'fabric-transform-data-tsql': {
     title: 'Transform data using T-SQL in Microsoft Fabric',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: 'DP-600_fabric-transform-data-tsql', // study order 10
+    idStem: 'DP-600_fabric-transform-data-tsql',
+    order: 10,
   },
   // lp3 — Design and manage semantic models in Microsoft Fabric
   'dax-power-bi-create-calculations': {
     title: 'Create DAX calculations in semantic models',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'DP-600_dax-power-bi-create-calculations', // study order 11
+    idStem: 'DP-600_dax-power-bi-create-calculations',
+    order: 11,
   },
   'design-semantic-models-scale': {
     title: 'Design semantic models for scale in Microsoft Fabric',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'DP-600_design-semantic-models-scale', // study order 12
+    idStem: 'DP-600_design-semantic-models-scale',
+    order: 12,
   },
   'optimize-semantic-model-performance': {
     title: 'Optimize semantic model performance',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'DP-600_optimize-semantic-model-performance', // study order 13
+    idStem: 'DP-600_optimize-semantic-model-performance',
+    order: 13,
   },
   'enforce-semantic-model-security': {
     title: 'Enforce semantic model security',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'DP-600_enforce-semantic-model-security', // study order 14
+    idStem: 'DP-600_enforce-semantic-model-security',
+    order: 14,
   },
   'manage-semantic-model-lifecycle': {
     title: 'Manage the semantic model development lifecycle',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'DP-600_manage-semantic-model-lifecycle', // study order 15
+    idStem: 'DP-600_manage-semantic-model-lifecycle',
+    order: 15,
   },
   // lp4 — Prepare AI-ready analytics data in Microsoft Fabric
   'fabric-prepare-semantic-layer': {
     title: 'Prepare semantic models for AI in Power BI and Microsoft Fabric',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: 'DP-600_fabric-prepare-semantic-layer', // study order 16
+    idStem: 'DP-600_fabric-prepare-semantic-layer',
+    order: 16,
   },
   'understand-fabric-iq-fundamentals': {
     title: 'Understand Microsoft Fabric IQ fundamentals',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: 'DP-600_understand-fabric-iq-fundamentals', // study order 17
+    idStem: 'DP-600_understand-fabric-iq-fundamentals',
+    order: 17,
   },
   'create-ontology-with-fabric-iq': {
     title: 'Create an ontology with Fabric IQ',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: 'DP-600_create-ontology-with-fabric-iq', // study order 18
+    idStem: 'DP-600_create-ontology-with-fabric-iq',
+    order: 18,
   },
   // lp5 — Secure and govern analytics data in Microsoft Fabric
   'secure-data-access-in-fabric': {

@@ -1,5 +1,2469 @@
 [
   {
+    "id": "30b39ee7-0d29-5005-81a1-26a126bb1961",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What type of platform is Microsoft Fabric?",
+      "options": {
+        "A": "Infrastructure-as-a-service (IaaS)",
+        "B": "Software-as-a-service (SaaS)",
+        "C": "Platform-as-a-service (PaaS)",
+        "D": "An on-premises server product you install and patch yourself"
+      },
+      "correct": "B",
+      "explanation": "Fabric is a unified software-as-a-service (SaaS) platform where all data is stored in one open format in OneLake. A, C and D describe other delivery models; Fabric is specifically SaaS, so there is no infrastructure for you to provision or patch."
+    }
+  },
+  {
+    "id": "40c5c9da-45ae-5895-be9d-1ebd6e479fba",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "For tabular data, which single open format do Fabric's analytical engines write to OneLake so that every engine can interact with the data seamlessly?",
+      "options": {
+        "A": "CSV",
+        "B": "XLSX",
+        "C": "Delta-Parquet",
+        "D": "A proprietary binary format unique to each engine"
+      },
+      "correct": "C",
+      "explanation": "For tabular data the analytical engines write delta-parquet, and all engines interact with that format seamlessly. OneLake also supports CSV and JSON for other data, but the shared tabular format the engines standardize on is delta-parquet. B is not a Fabric storage format, and D is the opposite of Fabric's single-open-format design."
+    }
+  },
+  {
+    "id": "325d849a-efa5-58bd-9c16-1b5dd9b32ea5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "OneLake is built on top of which storage technology?",
+      "options": {
+        "A": "Azure Data Lake Storage Gen2",
+        "B": "The Windows file system on each capacity node",
+        "C": "Azure SQL Database",
+        "D": "A read-only CDN cache"
+      },
+      "correct": "A",
+      "explanation": "OneLake is built on Azure Data Lake Storage Gen2 and supports Delta, Parquet, CSV and JSON. B, C and D are not what OneLake is built on."
+    }
+  },
+  {
+    "id": "563699be-d678-5e08-ac12-296ac3ac44de",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A team already keeps data in Amazon S3 and wants to use it inside Fabric without copying it, while staying in sync with the source. What should they create?",
+      "options": {
+        "A": "A nightly pipeline that copies the S3 data into a lakehouse",
+        "B": "A shortcut",
+        "C": "A separate workspace for each external source",
+        "D": "A one-time CSV export and re-import"
+      },
+      "correct": "B",
+      "explanation": "Shortcuts reference files or storage locations in OneLake or external sources such as ADLS, Amazon S3 or Dataverse, giving access without copying and keeping Fabric in sync with the source. A and D copy the data (defeating the goal and risking drift); C does not address accessing the external data."
+    }
+  },
+  {
+    "id": "f9c7a42a-e9d1-5ac1-84bf-cc8e56d8ccdd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In Microsoft Fabric, what best describes a workspace?",
+      "options": {
+        "A": "A single Power BI report and its pages",
+        "B": "A billing SKU with no effect on access",
+        "C": "A logical container that organizes items and carries its own set of permissions",
+        "D": "A physical storage region in a specific datacenter"
+      },
+      "correct": "C",
+      "explanation": "Workspaces are logical containers that organize data, reports and other items, each with its own permissions for access control and collaboration. A and D are too narrow or wrong; B is false because a workspace's roles directly govern access."
+    }
+  },
+  {
+    "id": "430910b7-19d1-5ec5-a6d6-f778a56f8a96",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which capability provides guidance on sensitivity labels, item metadata, and data refresh status to help you analyze, monitor, and maintain data governance?",
+      "options": {
+        "A": "Git integration in workspace settings",
+        "B": "Spark workload settings",
+        "C": "The data lineage view",
+        "D": "The OneLake catalog"
+      },
+      "correct": "D",
+      "explanation": "The OneLake catalog helps you analyze, monitor and maintain governance, giving guidance on sensitivity labels, item metadata and data refresh status. A and B are workspace/compute settings; C visualizes data flow and dependencies, not governance status."
+    }
+  },
+  {
+    "id": "62c83d8c-d57c-5c43-81b9-58d1ce970646",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Where is Fabric administration centralized — managing groups and permissions, configuring data sources and gateways, and monitoring usage and performance?",
+      "options": {
+        "A": "The Admin portal",
+        "B": "Each individual workspace's settings page",
+        "C": "The OneLake catalog",
+        "D": "Power BI Desktop"
+      },
+      "correct": "A",
+      "explanation": "Fabric administration is centralized in the Admin portal, where you manage groups and permissions, configure data sources and gateways, and monitor usage and performance. B governs a single workspace; C is for discovering data; D authors content."
+    }
+  },
+  {
+    "id": "94654ebc-1a99-5b13-9055-ab290f978753",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "OneLake unifies data across regions and clouds into a single logical lake. What does this let you avoid?",
+      "options": {
+        "A": "Storing data in the Delta format",
+        "B": "Moving or duplicating the data between systems",
+        "C": "Creating any workspaces at all",
+        "D": "Connecting over the internet"
+      },
+      "correct": "B",
+      "explanation": "OneLake unifies data across regions and clouds into a single logical lake without moving or duplicating it. A is false (Delta is supported but not required for every format), C is false (workspaces are still how you access data), and D is false because the platform is reached over the internet."
+    }
+  },
+  {
+    "id": "cf62218d-20d4-57ba-8e6a-f4981a5b8a24",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which role bridges data engineering and analysis by curating data assets in lakehouses, ensuring data quality, and creating semantic models in Power BI?",
+      "options": {
+        "A": "Data scientist",
+        "B": "Data engineer",
+        "C": "Analytics engineer",
+        "D": "Tenant administrator"
+      },
+      "correct": "C",
+      "explanation": "Analytics engineers bridge data engineering and analysis: they curate lakehouse data assets, ensure quality, enable self-service, and build semantic models in Power BI. A builds ML models, B ingests and transforms raw data, and D is an administrative role, not an analytics-engineering one."
+    }
+  },
+  {
+    "id": "dc12b394-bc63-533c-9dfa-fd95b5037567",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A data analyst wants Power BI to read OneLake data directly and cut down on downstream transformations. Which capability fits?",
+      "options": {
+        "A": "Import mode with a nightly scheduled refresh",
+        "B": "Direct Lake mode",
+        "C": "DirectQuery to an on-premises SQL Server",
+        "D": "Exporting the data to Excel first"
+      },
+      "correct": "B",
+      "explanation": "Direct Lake mode lets analysts connect Power BI directly to OneLake, reducing the need for downstream transformations. A and C still add a copy or an extra hop, and D abandons the governed data entirely."
+    }
+  },
+  {
+    "id": "019fa294-456a-5003-8673-751babbd6bb1",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which tools let data engineers ingest, transform, and load data into OneLake with automated, schedulable workflows and advanced scripting?",
+      "options": {
+        "A": "Pipelines and notebooks",
+        "B": "Power BI reports and dashboards only",
+        "C": "Sensitivity labels and endorsements",
+        "D": "Power BI deployment pipelines"
+      },
+      "correct": "A",
+      "explanation": "Data engineers use Pipelines (which automate workflows and support scheduling) and Notebooks (advanced scripting) to ingest, transform and load into OneLake. B and C are not ingestion tools, and D is a Power BI lifecycle feature, not a data-engineering ingest tool."
+    }
+  },
+  {
+    "id": "7d8c14d4-5785-54bb-9ac8-ec67f88b137b",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Fabric's integrated notebooks give data scientists support for which languages/engines to build and test machine learning models?",
+      "options": {
+        "A": "Only T-SQL",
+        "B": "DAX and MDX",
+        "C": "Python and Spark",
+        "D": "KQL only"
+      },
+      "correct": "C",
+      "explanation": "Integrated notebooks support Python and Spark, which data scientists use to build and test ML models, with integration to Azure Machine Learning for deployment. A, B and D each omit the languages the module names for data science."
+    }
+  },
+  {
+    "id": "28798842-17e6-55cb-bf0f-afc5e68b32ed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In a traditional, non-Fabric analytics workflow, why do data analysts often struggle to connect directly with the data?",
+      "options": {
+        "A": "They must perform time-consuming downstream transformations before building reports, which is slow and can lack context",
+        "B": "They are never granted access to Power BI",
+        "C": "OneLake makes all data read-only for analysts",
+        "D": "Spark is the only engine analysts are allowed to use"
+      },
+      "correct": "A",
+      "explanation": "The module states that analysts often need time-consuming downstream transformations before creating Power BI reports, which can lack context and makes it harder to connect with the data. B, C and D are not challenges the module describes."
+    }
+  },
+  {
+    "id": "ea2f853b-ac14-54fe-91f7-2823891619be",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Where do administrators enable Microsoft Fabric for the whole organization or for specific Microsoft 365 / Microsoft Entra security groups?",
+      "options": {
+        "A": "In Power BI Desktop options",
+        "B": "In each end user's personal profile settings",
+        "C": "In the OneLake catalog",
+        "D": "In the Admin portal, under Tenant settings"
+      },
+      "correct": "D",
+      "explanation": "Admins enable Fabric in the Admin portal under Tenant settings, for the whole organization or specific Microsoft 365 / Entra security groups, and can delegate at the capacity level. A, B and C are not where tenant enablement happens."
+    }
+  },
+  {
+    "id": "26ce7813-e782-526b-8f5a-baca28bdd50c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What is the core item of the Fabric IQ workload — the artifact that defines your business concepts, relationships, and rules so AI agents can reason in business language rather than raw table schemas?",
+      "options": {
+        "A": "A semantic model",
+        "B": "A lakehouse",
+        "C": "A Power BI dashboard",
+        "D": "An ontology"
+      },
+      "correct": "D",
+      "explanation": "The ontology is the core item of Fabric IQ; it defines business concepts, relationships and rules so agents reason in business language rather than raw schemas. A, B and C are Fabric items but not the Fabric IQ core item."
+    }
+  },
+  {
+    "id": "5f463652-342f-5d7d-b952-cba846e479ce",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Introduction to end-to-end analytics using Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "introduction-to-end-to-end-analytics-using-microsoft-fabric",
+      "level-2",
+      "order:1",
+      "module:introduction-end-analytics-use-microsoft-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A new tenant is rolled out and an admin is asked about Copilot's default state in Fabric. Which statement is correct?",
+      "options": {
+        "A": "Copilot is disabled and only Microsoft can enable it",
+        "B": "Copilot is enabled and cannot be turned off by anyone",
+        "C": "Copilot is disabled and each user must enable it individually",
+        "D": "Copilot is enabled by default, and admins can disable it in Admin portal > Tenant settings or scope it to specific security groups or capacities"
+      },
+      "correct": "D",
+      "explanation": "Copilot in Fabric is enabled by default, and administrators can disable it in Admin portal > Tenant settings or control access for specific security groups or at the capacity level. A, B and C all misstate either the default or who can change it."
+    }
+  },
+  {
+    "id": "d8c71d00-ef2d-5649-8fbe-e86eeef30aee",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why does OneLake remove the need for separate storage accounts in Fabric?",
+      "options": {
+        "A": "Each workspace is given its own isolated storage account automatically",
+        "B": "All Fabric workloads read from and write to the same OneLake storage",
+        "C": "Data must be exported to a storage account before anyone can use it",
+        "D": "Only one workspace is allowed per tenant"
+      },
+      "correct": "B",
+      "explanation": "OneLake is the single storage layer built into every tenant, and all Fabric workloads read from and write to the same location, so separate storage accounts aren't needed. A and D are false, and C contradicts the read/write-in-place design."
+    }
+  },
+  {
+    "id": "2bb154b0-628f-55b1-8cb1-185ddb398212",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In OneLake, tables use which open format, while files can be any format such as CSV, JSON, or images?",
+      "options": {
+        "A": "Delta Lake (Parquet)",
+        "B": "Avro",
+        "C": "ORC",
+        "D": "A proprietary Fabric-only table format"
+      },
+      "correct": "A",
+      "explanation": "Tables use Delta Lake (Parquet files) and any Delta/Parquet-aware tool can read them; files can be any format. B, C and D are not the table format OneLake uses."
+    }
+  },
+  {
+    "id": "4543ecb9-d125-58d7-9355-f75599d69c91",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You must continuously replicate changes from an external Azure SQL, Cosmos DB, or Snowflake database into OneLake. Which ingestion path fits?",
+      "options": {
+        "A": "Direct upload",
+        "B": "A shortcut",
+        "C": "Mirroring",
+        "D": "A dataflow"
+      },
+      "correct": "C",
+      "explanation": "Mirroring continuously replicates changes from external databases like Azure SQL, Cosmos DB, or Snowflake. A is a manual one-off, B references without replicating, and D is Power Query batch transform, not continuous replication."
+    }
+  },
+  {
+    "id": "90f13e62-04b6-581c-93a8-f359fc40a11c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which path into OneLake uses Power Query to connect, transform, and load data?",
+      "options": {
+        "A": "Eventstreams",
+        "B": "Dataflows",
+        "C": "Mirroring",
+        "D": "Shortcuts"
+      },
+      "correct": "B",
+      "explanation": "Dataflows use Power Query to connect, transform, and load data. A handles real-time feeds, C replicates external databases, and D references data without loading it."
+    }
+  },
+  {
+    "id": "a95ffb6a-74f0-5347-b5f4-de456c980c42",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want OneLake to reference data sitting in Amazon S3 or Google Cloud Storage without copying it. Which path do you use?",
+      "options": {
+        "A": "Pipelines",
+        "B": "Direct upload",
+        "C": "Shortcuts",
+        "D": "Mirroring"
+      },
+      "correct": "C",
+      "explanation": "Shortcuts reference data in external locations such as ADLS, Amazon S3, Google Cloud Storage, or Dataverse without copying it. A and B bring copies into OneLake, and D continuously replicates rather than referencing in place."
+    }
+  },
+  {
+    "id": "2932a4d2-58b8-5a6e-ab0e-4eabc634dac4",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Because all Fabric data lives in OneLake, what does data discovery let you avoid?",
+      "options": {
+        "A": "Searching across separate storage accounts and requesting access to disconnected systems",
+        "B": "Using any catalog or discovery tool",
+        "C": "Applying any permissions to items",
+        "D": "Storing tabular data in Delta format"
+      },
+      "correct": "A",
+      "explanation": "Because all data lives in OneLake, you don't search across separate storage accounts or request access to disconnected systems. B is false (you still use catalog tools), C is unrelated, and D is a storage detail, not what discovery avoids."
+    }
+  },
+  {
+    "id": "8ba4eba4-22de-57a5-955b-c46d3a1e0bd8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What does the Explore tab of the OneLake catalog show you?",
+      "options": {
+        "A": "Every item in the tenant, regardless of your permissions",
+        "B": "Only the items you personally created",
+        "C": "All Fabric items you have permission to see, with metadata to help you evaluate them",
+        "D": "Only streaming eventstreams and KQL tables"
+      },
+      "correct": "C",
+      "explanation": "The Explore tab shows all Fabric items you have permission to see, with metadata to evaluate them before opening. A is false (permissions still apply), and B and D are too narrow."
+    }
+  },
+  {
+    "id": "88c264f8-4db3-5aa1-a2a3-2d54f1f6d580",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A user who has write permission on a semantic model wants to mark it Certified. What happens?",
+      "options": {
+        "A": "It works — any user with write permissions can certify an item",
+        "B": "It is blocked — Certified can be applied only by authorized reviewers; write permission lets them Promote, not Certify",
+        "C": "It works only if the item is a data item",
+        "D": "It is blocked — only Microsoft can certify items"
+      },
+      "correct": "B",
+      "explanation": "Promoted can be applied by any user with write permissions, but Certified is restricted to authorized reviewers. So write permission alone lets them Promote, not Certify. A, C and D misstate who can certify."
+    }
+  },
+  {
+    "id": "52b5b56f-dbef-5341-8986-f06c4fc54969",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which endorsement level marks an authoritative source for core business data, can be applied only by authorized reviewers, and applies to data items only?",
+      "options": {
+        "A": "Promoted",
+        "B": "Certified",
+        "C": "Master data",
+        "D": "Verified"
+      },
+      "correct": "C",
+      "explanation": "Master data marks an authoritative source for core business data, is restricted to authorized reviewers, and applies to data items only. A is open to write-permission users, B is a general quality signal, and D is not an endorsement level."
+    }
+  },
+  {
+    "id": "95406a19-dea8-5a7a-9882-4980437b2f96",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "The data you found is already in the shape you need and you simply want to build a report on it. What does the module recommend?",
+      "options": {
+        "A": "Connect directly — for example build a semantic model or query the SQL analytics endpoint, with no shortcut or copy",
+        "B": "Always create an internal shortcut to it first",
+        "C": "Export it to CSV and re-import it into your own lakehouse",
+        "D": "Mirror it into a brand-new lakehouse before reporting"
+      },
+      "correct": "A",
+      "explanation": "When data is already in the right shape, connect directly — build a semantic model or query the SQL analytics endpoint — with no shortcut or copy. Shortcuts (B) are for enriching/combining/transforming, and C and D needlessly duplicate the data."
+    }
+  },
+  {
+    "id": "b9c1c1da-50e2-5960-93fa-c039b41024c6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create an internal shortcut to another team's OneLake table, but you can't read any of its rows. What is the most likely cause?",
+      "options": {
+        "A": "Internal shortcuts require exporting the data first",
+        "B": "Fabric checks your identity for internal shortcuts, so you need read access on the source",
+        "C": "Shortcuts only work for external, non-Fabric sources",
+        "D": "The item must be Certified before anyone can read it through a shortcut"
+      },
+      "correct": "B",
+      "explanation": "Internal shortcuts check your identity, so you need read access on the source item; without it you see no rows. A and C are false, and D confuses endorsement with access control."
+    }
+  },
+  {
+    "id": "9d8d59ae-3cbb-59c8-8036-83d9ae4d678f",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "How do external shortcuts (to Azure Data Lake Storage, Amazon S3, or Google Cloud Storage) authenticate?",
+      "options": {
+        "A": "With a stored cloud connection, rather than your personal credentials",
+        "B": "With your personal Microsoft Entra identity, exactly like internal shortcuts",
+        "C": "With no authentication at all, since the data is outside Fabric",
+        "D": "By first mirroring the external data into OneLake"
+      },
+      "correct": "A",
+      "explanation": "External shortcuts use a stored cloud connection instead of your personal credentials. B describes internal shortcuts, C is false, and D would be mirroring, not a shortcut."
+    }
+  },
+  {
+    "id": "8a9fecf3-eba9-57ea-a759-124f010ab595",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which Fabric tool is the centralized catalog for streaming data, showing eventstreams and KQL tables that are actively running across your tenant?",
+      "options": {
+        "A": "The OneLake catalog",
+        "B": "The Admin portal",
+        "C": "Power BI",
+        "D": "The Real-Time hub"
+      },
+      "correct": "D",
+      "explanation": "The Real-Time hub is the centralized catalog for streaming data, showing eventstreams and KQL tables running across the tenant. A catalogs stored data, and B and C are not streaming catalogs."
+    }
+  },
+  {
+    "id": "57bdf972-284d-5f74-ace3-c748c931b69a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Streaming data often flows into eventhouses, which hold one or more KQL databases of time-based events. Which language queries them for fast analysis?",
+      "options": {
+        "A": "T-SQL",
+        "B": "DAX",
+        "C": "M (Power Query)",
+        "D": "Kusto Query Language (KQL)"
+      },
+      "correct": "D",
+      "explanation": "Eventhouses hold KQL databases that store time-based events and support fast querying with Kusto Query Language (KQL). A, B and C are not the eventhouse query language."
+    }
+  },
+  {
+    "id": "8fc4c0ee-fd72-5529-ab03-7371cf2c04af",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Before trusting a discovered stream for production use, which signals does the Real-Time hub's Streaming data page let you check?",
+      "options": {
+        "A": "Only the stream's name",
+        "B": "Only the stream's owner",
+        "C": "The exact row count stored in OneLake tables",
+        "D": "Whether the stream is actively receiving data and when it last updated, alongside its source, owner, workspace, endorsement, and sensitivity label"
+      },
+      "correct": "D",
+      "explanation": "The Streaming data page shows the stream name, source item, owner, workspace, endorsement, and sensitivity label, and lets you check whether it is actively receiving data and when it last updated — key for judging production readiness. A, B and C are each too narrow or wrong."
+    }
+  },
+  {
+    "id": "531898be-2ab1-524a-ab15-c73e568fe501",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Discover and connect to data in OneLake",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "discover-and-connect-to-data-in-onelake",
+      "level-2",
+      "order:2",
+      "module:discover-data-onelake",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You discovered an eventstream and want to be alerted automatically when a condition occurs in the stream. Which capability do you use?",
+      "options": {
+        "A": "A KQL queryset, which is the only option for eventstreams",
+        "B": "Mirroring the stream into a database",
+        "C": "A semantic model built on the stream",
+        "D": "An alert set with Fabric Activator"
+      },
+      "correct": "D",
+      "explanation": "For an eventstream you can view properties, create shortcuts, or set alerts with Fabric Activator; Activator is the alerting capability. A is false (querysets are for KQL tables), and B and C don't provide stream alerts."
+    }
+  },
+  {
+    "id": "17fb7118-ebdc-5342-ac69-c21dc90f96d3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What gap do lakehouses in Microsoft Fabric bridge?",
+      "options": {
+        "A": "They replace OneLake with local disk storage",
+        "B": "They bring database-like capabilities directly to the data lake, so you don't maintain separate systems for different workloads",
+        "C": "They force you to choose between a data lake and a data warehouse",
+        "D": "They store only unstructured files and images"
+      },
+      "correct": "B",
+      "explanation": "Lakehouses bring database-like capabilities directly to the data lake, eliminating separate systems for different workloads. C is the old either/or that lakehouses remove; A and D misdescribe them."
+    }
+  },
+  {
+    "id": "5df235a4-c3e3-544d-a499-ad4d0b14a5d8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You drop a raw CSV into a lakehouse's Files area and try to query it through the SQL analytics endpoint, but it isn't queryable. Why?",
+      "options": {
+        "A": "Data in the Files area doesn't enforce a schema and isn't directly SQL-queryable; load it into a Delta table first",
+        "B": "The SQL analytics endpoint is temporarily offline",
+        "C": "CSV is never supported anywhere in Fabric",
+        "D": "The file must be endorsed as Certified before querying"
+      },
+      "correct": "A",
+      "explanation": "The Files area stores data in native format, doesn't enforce schema, and doesn't support direct SQL queries — you process files (e.g., with Spark or Dataflows) and load them into Delta tables for SQL. B, C and D are not the reason."
+    }
+  },
+  {
+    "id": "43bbbaed-fa8c-5b97-95fe-dfd48d180575",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A bad batch job overwrote good rows an hour ago. Which Delta Lake capability lets you query the previous version or roll back?",
+      "options": {
+        "A": "Schema enforcement",
+        "B": "ACID transactions",
+        "C": "Time travel, using the transaction log",
+        "D": "Column-level security"
+      },
+      "correct": "C",
+      "explanation": "Delta Lake maintains a transaction log that enables time travel — querying previous versions or rolling back. A prevents bad writes, B guarantees consistency, and D restricts visibility; none recovers prior data like time travel."
+    }
+  },
+  {
+    "id": "581328ea-a78c-530d-adf9-629926d771c5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What does each Delta Lake table consist of?",
+      "options": {
+        "A": "A single CSV file",
+        "B": "Parquet data files plus a transaction log that tracks all changes",
+        "C": "One JSON document per row",
+        "D": "An in-memory cache that is lost on restart"
+      },
+      "correct": "B",
+      "explanation": "Each Delta table is Parquet data files plus a transaction log tracking all changes, which is what enables ACID, time travel, and efficient updates. A, C and D are not how Delta tables are stored."
+    }
+  },
+  {
+    "id": "5b322cf7-a818-51c0-a3ef-6af3f71f7264",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which Delta Lake feature validates that the data you write matches the table schema, preventing corrupt data?",
+      "options": {
+        "A": "Time travel",
+        "B": "Schema enforcement",
+        "C": "Shortcuts",
+        "D": "Direct Lake"
+      },
+      "correct": "B",
+      "explanation": "Schema enforcement validates that written data matches the table schema, preventing corruption. A recovers versions, C references external data, and D is a Power BI storage mode."
+    }
+  },
+  {
+    "id": "b2245b17-468d-5cd3-abf0-096ec4f254d7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "An analyst needs read-only access to one lakehouse for Power BI report development — not to the whole workspace. Following least privilege, what should you use?",
+      "options": {
+        "A": "Add them as a workspace Contributor",
+        "B": "Item-level sharing of just that lakehouse",
+        "C": "Make them a workspace Admin",
+        "D": "Grant them the tenant administrator role"
+      },
+      "correct": "B",
+      "explanation": "Item-level sharing grants read-only access to a specific item such as one lakehouse — ideal for analytics or report development — without workspace-wide access. A and C grant far more than needed; D is wildly over-privileged."
+    }
+  },
+  {
+    "id": "8cbf4fb9-23e7-5281-a3a6-8a0d1848ef36",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "The SQL analytics endpoint supports which controls so you can restrict what specific users see when they query through SQL?",
+      "options": {
+        "A": "Row-level and column-level security",
+        "B": "Only workspace roles",
+        "C": "Capacity throttling",
+        "D": "Sensitivity labels only"
+      },
+      "correct": "A",
+      "explanation": "The SQL analytics endpoint supports row-level and column-level security to control what users see when querying through SQL. B, C and D don't provide that per-query filtering at the endpoint."
+    }
+  },
+  {
+    "id": "563119b7-5877-59d2-b3ac-843d25dc6b4c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create a new lakehouse. What is true about schemas?",
+      "options": {
+        "A": "Schemas are disabled by default",
+        "B": "You must create the dbo schema manually",
+        "C": "Schemas are enabled by default, and a schema named dbo is created automatically",
+        "D": "Lakehouses don't support schemas at all"
+      },
+      "correct": "C",
+      "explanation": "When you create a lakehouse, schemas are enabled by default and a dbo schema is created automatically; you can add more to organize tables by domain. A, B and D are false."
+    }
+  },
+  {
+    "id": "5d27eed9-593e-52f0-8341-b0543d27fa2e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You connect to a lakehouse's SQL analytics endpoint and try to UPDATE rows in a table, but it fails. Why?",
+      "options": {
+        "A": "The endpoint only accepts SELECT statements on certain days",
+        "B": "You must endorse the table as Certified first",
+        "C": "The endpoint requires you to use PySpark instead",
+        "D": "The SQL analytics endpoint is read-only — it queries Delta tables with T-SQL but can't modify the underlying data"
+      },
+      "correct": "D",
+      "explanation": "The SQL analytics endpoint is read-only: it queries Delta tables with T-SQL and lets you create views, functions, and security, but it can't modify the underlying data. A, B and C are not the reason."
+    }
+  },
+  {
+    "id": "4022ce3e-0421-5b28-b155-af3dabb7e73a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You have a CSV in the Files area and want to create a Delta table from it without writing any code. Which option fits?",
+      "options": {
+        "A": "Select the file and choose \"Load to tables\" — a no-code option that supports Parquet/CSV and can append or overwrite",
+        "B": "Only a Spark notebook can create a table",
+        "C": "Create a shortcut to the file",
+        "D": "Build a semantic model on the file"
+      },
+      "correct": "A",
+      "explanation": "\"Load to tables\" is the no-code option: select a file or folder and create a Delta table, supporting Parquet and CSV with append or overwrite. B is false (code isn't required), and C and D don't create a table from the file."
+    }
+  },
+  {
+    "id": "15335425-d236-597c-9cc8-3d7a341afc94",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to run Spark SQL that both reads and modifies lakehouse data, directly in the Lakehouse explorer, without opening a notebook. Which tool fits?",
+      "options": {
+        "A": "The SQL analytics endpoint",
+        "B": "Power BI Direct Lake",
+        "C": "Lakehouse Query Explorer",
+        "D": "A Data Factory pipeline"
+      },
+      "correct": "C",
+      "explanation": "Lakehouse Query Explorer is a Spark SQL editor in the explorer that, unlike the read-only SQL analytics endpoint, can read and modify lakehouse data without a notebook. A is read-only, B is a Power BI mode, and D is an orchestration tool."
+    }
+  },
+  {
+    "id": "52be7fda-c84a-550d-84fe-520e04b24d23",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create a shortcut from your lakehouse to another OneLake location but can't read the data. What does OneLake require?",
+      "options": {
+        "A": "The data to be physically copied into your lakehouse first",
+        "B": "The shortcut to be Certified",
+        "C": "A stored cloud connection, as used for external sources",
+        "D": "You to have read permissions in the target location — OneLake uses your identity to authorize access"
+      },
+      "correct": "D",
+      "explanation": "For a shortcut to another OneLake location, OneLake uses your identity to authorize access, so you must have read permissions in the target. A and B are false; C describes external (non-OneLake) shortcuts."
+    }
+  },
+  {
+    "id": "049715f5-0ef5-57c5-a4cf-9e4c80d172e2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A report author who knows Power BI and Excel but not code needs to transform data before loading it into tables. Which tool fits best?",
+      "options": {
+        "A": "Dataflows Gen2, which use the Power Query interface",
+        "B": "PySpark notebooks",
+        "C": "The read-only SQL analytics endpoint",
+        "D": "KQL querysets"
+      },
+      "correct": "A",
+      "explanation": "Dataflows Gen2 use the Power Query interface, suited to users familiar with Power BI or Excel. B needs coding, C is read-only querying (not transform-and-load), and D is for KQL streaming data."
+    }
+  },
+  {
+    "id": "8033cb30-f538-5593-9796-7ca2e665a28d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What are the two ways Power BI can connect to lakehouse data?",
+      "options": {
+        "A": "Only by exporting the tables to CSV",
+        "B": "Only through a Spark notebook",
+        "C": "Query the SQL analytics endpoint, or create a semantic model that references specific lakehouse tables",
+        "D": "Only through the Real-Time hub"
+      },
+      "correct": "C",
+      "explanation": "Power BI connects either by querying the SQL analytics endpoint or by creating a semantic model that references lakehouse tables. A, B and D are not the two documented paths."
+    }
+  },
+  {
+    "id": "2b077769-6892-5919-9d7d-ddf65c60c345",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "When you build a report on a lakehouse semantic model, which storage mode does Power BI use by default, and what does it do?",
+      "options": {
+        "A": "Import mode, copying the data on a schedule",
+        "B": "DirectQuery, translating each visual into T-SQL against the source",
+        "C": "A manual local cache that you refresh yourself",
+        "D": "Direct Lake, reading Delta Parquet files directly without importing or copying, so reports reflect current lakehouse data"
+      },
+      "correct": "D",
+      "explanation": "Reports on a lakehouse semantic model use Direct Lake by default, reading Delta Parquet files directly without importing or copying, so they always reflect current data. A, B and C describe other modes Power BI does not use here by default."
+    }
+  },
+  {
+    "id": "70dea6a3-3929-59b6-8f34-cc70ff8c9f49",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "To join tables across multiple lakehouses in a single Spark query, which naming form do you use?",
+      "options": {
+        "A": "A shortcut is the only possible way",
+        "B": "server.database.schema.table",
+        "C": "lakehouse.table",
+        "D": "The four-part namespace workspace.lakehouse.schema.table"
+      },
+      "correct": "D",
+      "explanation": "The four-part namespace workspace.lakehouse.schema.table lets a single Spark query join tables across lakehouses and workspaces. A is false, and B and C are not valid Fabric cross-lakehouse references."
+    }
+  },
+  {
+    "id": "fa071a6c-cc03-51d3-a4ab-af9670dcedfb",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which table in a dimensional model contains the numerical values you analyze (such as sales amount) and typically has a large number of rows?",
+      "options": {
+        "A": "Dimension table",
+        "B": "Fact table",
+        "C": "Time dimension",
+        "D": "Bridge table"
+      },
+      "correct": "B",
+      "explanation": "Fact tables hold the numerical data you analyze and typically have many rows. A provides descriptive context, C is a special dimension, and D is not the numeric store."
+    }
+  },
+  {
+    "id": "2e40494d-fb74-535c-8f57-b4637b36aac5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A dimension table has an integer key the warehouse generates automatically, plus the source system's product code. What are these two keys, respectively?",
+      "options": {
+        "A": "Surrogate key and alternate key",
+        "B": "Alternate key and surrogate key",
+        "C": "Primary key and foreign key",
+        "D": "Natural key and composite key"
+      },
+      "correct": "A",
+      "explanation": "The warehouse-generated integer is the surrogate key; the source system's product code is the alternate (business/natural) key. B reverses them, and C and D misname them."
+    }
+  },
+  {
+    "id": "417cd5d3-b2b7-5b8c-b9a9-2efd24484cf3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In which schema does a fact table relate directly to dimension tables that are themselves denormalized (not split into further tables)?",
+      "options": {
+        "A": "Snowflake schema",
+        "B": "A normalized OLTP schema",
+        "C": "Star schema",
+        "D": "Galaxy schema"
+      },
+      "correct": "C",
+      "explanation": "In a star schema the fact table relates directly to denormalized dimension tables. A (snowflake) normalizes dimensions into further tables, B is the transactional design warehouses avoid, and D is not the described shape."
+    }
+  },
+  {
+    "id": "00baeae3-faab-5e1b-99c3-f7793ee93100",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which type of dimension tracks changes to attributes over time, such as a customer's changing address or a product's changing price?",
+      "options": {
+        "A": "Time dimension",
+        "B": "Slowly changing dimension",
+        "C": "Degenerate dimension",
+        "D": "Role-playing dimension"
+      },
+      "correct": "B",
+      "explanation": "Slowly changing dimensions track attribute changes over time, such as an address or price change. A records when events occurred, and C and D are other dimension concepts."
+    }
+  },
+  {
+    "id": "0a19dd25-72be-5376-add5-f5c217f64157",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What best describes a Fabric data warehouse's T-SQL capability?",
+      "options": {
+        "A": "Read-only SELECT queries only",
+        "B": "Full transactional T-SQL — DDL and DML, including MERGE — with full ACID compliance",
+        "C": "Stored procedures only, with no ad-hoc queries",
+        "D": "NoSQL document operations"
+      },
+      "correct": "B",
+      "explanation": "A Fabric warehouse provides full transactional T-SQL — DDL and DML including MERGE — with ACID compliance. A, C and D understate or misstate its capabilities."
+    }
+  },
+  {
+    "id": "14569ead-0683-5a60-987d-df89277aab7e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You need to INSERT and UPDATE data and CREATE tables with T-SQL. Which item do you use, and why not the other SQL item?",
+      "options": {
+        "A": "The SQL analytics endpoint, because it allows writes",
+        "B": "Either one — they are identical",
+        "C": "A warehouse, because the SQL analytics endpoint is read-only (no writes or DDL)",
+        "D": "A lakehouse Files folder"
+      },
+      "correct": "C",
+      "explanation": "Use a warehouse for full read/write T-SQL and DDL; the SQL analytics endpoint is read-only (no INSERT/UPDATE/DELETE/MERGE and no CREATE TABLE). A is false, B is false, and D isn't a T-SQL item."
+    }
+  },
+  {
+    "id": "ef79df36-56b5-51ca-af8f-d8f791ff137c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to run ad-hoc analysis over CSV/Parquet files in external storage without first creating any tables. Which T-SQL option fits?",
+      "options": {
+        "A": "COPY INTO",
+        "B": "OPENROWSET",
+        "C": "CREATE TABLE AS CLONE",
+        "D": "MERGE"
+      },
+      "correct": "B",
+      "explanation": "OPENROWSET queries files directly from external storage or OneLake for ad-hoc analysis or ingestion without creating tables first. A bulk-loads into a table, C clones a table, and D merges rows."
+    }
+  },
+  {
+    "id": "2007202b-8387-54f9-8dd4-a0e30a51eed8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Before a risky release, you want a point-in-time copy of a table for fast recovery, without duplicating storage. What do you create?",
+      "options": {
+        "A": "A full COPY INTO load into a new table",
+        "B": "A zero-copy table clone, which copies metadata but references the same OneLake data files",
+        "C": "A shortcut to the table",
+        "D": "A semantic model of the table"
+      },
+      "correct": "B",
+      "explanation": "A zero-copy table clone copies metadata while referencing the same underlying OneLake data files, so storage isn't duplicated — ideal for dev/test, recovery after a failed release, and point-in-time reporting. A duplicates data, and C and D don't snapshot the table."
+    }
+  },
+  {
+    "id": "7a2848c7-1be9-5f4b-aca9-aea74680c6fc",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "How do you query lakehouse tables from a warehouse in a single query without copying the data?",
+      "options": {
+        "A": "Run COPY INTO to load them first",
+        "B": "You can't — the data must be copied",
+        "C": "Cross-database queries using three-part naming (database.schema.table)",
+        "D": "Mirror the lakehouse into the warehouse"
+      },
+      "correct": "C",
+      "explanation": "Cross-database queries use three-part naming (database.schema.table) to join warehouse and lakehouse tables without copying data. A and D copy data, and B is false."
+    }
+  },
+  {
+    "id": "bf1f2a51-d4c5-5702-a18e-831745f36dc0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which tool gives a no-code, Power Query diagram-style experience for querying warehouse data?",
+      "options": {
+        "A": "The Visual query editor",
+        "B": "The SQL query editor",
+        "C": "A Spark notebook",
+        "D": "A KQL queryset"
+      },
+      "correct": "A",
+      "explanation": "The Visual query editor provides a no-code experience similar to the Power Query online diagram view. B is the T-SQL editor, and C and D are other engines."
+    }
+  },
+  {
+    "id": "f6e5776f-6652-5123-a91c-9230245e7e51",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to save repeatable T-SQL transformation logic — such as loading staging data into final tables and applying business rules — to run on demand. Which object fits?",
+      "options": {
+        "A": "A view",
+        "B": "A measure",
+        "C": "A shortcut",
+        "D": "A stored procedure"
+      },
+      "correct": "D",
+      "explanation": "Stored procedures hold T-SQL logic you execute on demand for repeatable transformation tasks like loading staging into final tables. A is a saved query, B is a DAX calculation, and C references external data."
+    }
+  },
+  {
+    "id": "7c560883-09a5-54c7-8723-b39bf8eab4ca",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which object encapsulates join logic, filters, and column selections into a reusable query that consumers reference like a table, giving reports a consistent shape?",
+      "options": {
+        "A": "A view",
+        "B": "A stored procedure",
+        "C": "A Spark table",
+        "D": "A pipeline"
+      },
+      "correct": "A",
+      "explanation": "A view encapsulates join logic, filters, and column selections into a reusable query referenced like a table, giving consumers and reports a consistent shape. B runs logic on demand, and C and D are not reusable query objects of this kind."
+    }
+  },
+  {
+    "id": "2480d970-58e0-505a-b714-dfc8af71380e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why hide staging/surrogate-key columns, rename cryptic columns, and add descriptions in the warehouse model view?",
+      "options": {
+        "A": "It is purely cosmetic and has no functional effect",
+        "B": "It reduces the warehouse's storage cost",
+        "C": "It reduces clutter for consumers and helps Copilot and Fabric IQ data agents interpret natural-language questions accurately",
+        "D": "It is required before any T-SQL query will run"
+      },
+      "correct": "C",
+      "explanation": "Hiding internal objects, renaming columns, and adding descriptions reduce clutter and directly improve how Copilot and Fabric IQ data agents interpret natural-language questions. A and B are wrong, and D is false."
+    }
+  },
+  {
+    "id": "150a0525-6794-52ab-bbdf-9aa9e1f7532d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In a standard star schema, which cross-filter direction is recommended for fact-to-dimension relationships, and why?",
+      "options": {
+        "A": "Single direction (the dimension filters the fact table), because it keeps filter behavior predictable and performant",
+        "B": "Both directions, always, to maximize flexibility",
+        "C": "No filtering at all, to keep queries fast",
+        "D": "A direction chosen at random per query"
+      },
+      "correct": "A",
+      "explanation": "Single cross-filter direction (dimension filters fact) is standard for star schemas because it keeps filter behavior predictable and performant. B can cause ambiguity/performance issues, and C and D are not valid settings."
+    }
+  },
+  {
+    "id": "45e8957c-a3f2-5c79-9e7b-0a0eaf4689ea",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "\"Total Sales\" is defined as a measure in the warehouse model. The business changes how revenue is calculated. What's the benefit of the measure?",
+      "options": {
+        "A": "Every report must be edited individually",
+        "B": "The calculation is locked and can never change",
+        "C": "Only T-SQL consumers see the updated value",
+        "D": "You update the measure in one place, and it remains the single source of truth for that metric"
+      },
+      "correct": "D",
+      "explanation": "Because the measure definition lives with the data, you change it in one place and it stays the single source of truth for that metric. A, B and C each contradict how model measures work."
+    }
+  },
+  {
+    "id": "1881b443-af54-504b-97de-6ad6f5756fb2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A semantic model created from a Fabric warehouse uses which storage mode, and what does that mean?",
+      "options": {
+        "A": "Import mode, copying data into Power BI memory with scheduled refreshes",
+        "B": "DirectQuery, issuing a T-SQL query per visual",
+        "C": "Direct Lake, reading OneLake Parquet files directly so reports reflect the latest data without scheduled refreshes",
+        "D": "A manual export to a .pbix file"
+      },
+      "correct": "C",
+      "explanation": "Semantic models from a Fabric warehouse use Direct Lake, reading OneLake Parquet files directly so reports reflect the latest data without scheduled refreshes or a separate copy. A, B and D describe other modes."
+    }
+  },
+  {
+    "id": "c9941a01-94a6-54a1-8861-d42dc3a36990",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A user's connection to a warehouse's SQL analytics endpoint fails. Which item permission is the minimum required just to connect?",
+      "options": {
+        "A": "ReadAll",
+        "B": "ReadData",
+        "C": "No permission is needed to connect",
+        "D": "Read"
+      },
+      "correct": "D",
+      "explanation": "Read is the minimum item permission — it allows connecting via the SQL analytics endpoint; a connection fails without at least Read. ReadData and ReadAll grant more, and C is false."
+    }
+  },
+  {
+    "id": "a6d6ab40-65b7-58f0-9263-0ac177f6a10e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which warehouse item permission lets a user read the raw Parquet files in OneLake?",
+      "options": {
+        "A": "ReadAll",
+        "B": "Read",
+        "C": "ReadData",
+        "D": "The Viewer workspace role"
+      },
+      "correct": "A",
+      "explanation": "ReadAll allows reading the raw Parquet files in OneLake. Read only permits connecting, ReadData reads tables/views, and D is a workspace role, not the item permission described."
+    }
+  },
+  {
+    "id": "81eee480-20f5-5582-8505-43cdd31e32b1",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You must hide email addresses and account numbers from non-privileged users at query time, without changing the stored data. Which feature do you use?",
+      "options": {
+        "A": "Object-level security",
+        "B": "Row-level security",
+        "C": "Column-level security",
+        "D": "Dynamic data masking"
+      },
+      "correct": "D",
+      "explanation": "Dynamic data masking hides sensitive values such as emails or account numbers from non-privileged users at query time without changing stored data. A, B and C restrict tables/rows/columns rather than masking values in place."
+    }
+  },
+  {
+    "id": "cf0b36c9-9ba4-5256-a0a9-8ba17693f526",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A Contributor sees a long-running query and tries to terminate it with the KILL command, but can't. Why?",
+      "options": {
+        "A": "KILL is disabled in Fabric warehouses",
+        "B": "Query insights must be enabled before KILL works",
+        "C": "Only Members can run KILL",
+        "D": "You must be a workspace Admin to run KILL; Members, Contributors, and Viewers can only see their own queries"
+      },
+      "correct": "D",
+      "explanation": "Only a workspace Admin can run KILL to terminate sessions; Members, Contributors, and Viewers can see only their own queries. A and C are false, and B is unrelated to KILL permissions."
+    }
+  },
+  {
+    "id": "5d2cdce4-c001-57a5-b592-48ca06e62be6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why is real-time analytics often described as \"near real-time\"?",
+      "options": {
+        "A": "Because it only runs on a daily schedule",
+        "B": "Because there is always some degree of processing and network latency involved",
+        "C": "Because it ignores historical data entirely",
+        "D": "Because it requires a manual refresh each time"
+      },
+      "correct": "B",
+      "explanation": "Real-time analytics is \"near\" real-time because there is always some processing and network latency. A, C and D contradict how it operates on data in motion."
+    }
+  },
+  {
+    "id": "71f55c8e-9e87-58a8-940c-4fafcfba30a2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What is a stream?",
+      "options": {
+        "A": "A single static snapshot of a database",
+        "B": "A one-time file upload",
+        "C": "A sequence of events, typically ordered by the time each event occurred",
+        "D": "A dashboard tile"
+      },
+      "correct": "C",
+      "explanation": "A stream is a sequence of events, typically ordered by when each event occurred, flowing continuously. A, B and D are not streams."
+    }
+  },
+  {
+    "id": "cebccf88-837a-5625-a93c-2eb25e9dcfb6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which capability of a real-time solution uses specialized systems to handle high-velocity writes and provide fast query responses?",
+      "options": {
+        "A": "Low-latency storage",
+        "B": "Interactive dashboards",
+        "C": "Scheduled batch ETL",
+        "D": "A normalized OLTP database"
+      },
+      "correct": "A",
+      "explanation": "Low-latency storage uses specialized databases/storage to handle high-velocity writes and fast queries. B presents data, and C and D are not designed for high-velocity streaming writes."
+    }
+  },
+  {
+    "id": "40ffa73e-51f4-5114-977b-3e43eb10a44e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Where does Real-Time Intelligence store data — in KQL databases designed for time-series and fast ingestion, integrated with OneLake?",
+      "options": {
+        "A": "A lakehouse Files folder",
+        "B": "An Eventhouse",
+        "C": "A data warehouse",
+        "D": "A semantic model"
+      },
+      "correct": "B",
+      "explanation": "Real-Time Intelligence stores data in KQL databases within an Eventhouse — optimized for time-series and fast ingestion, and integrated with OneLake. A, C and D are other stores."
+    }
+  },
+  {
+    "id": "90a31aff-171a-5b94-be5b-3a4b80b89e89",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which component captures streaming data from sources, applies real-time transformations, and routes it to destinations?",
+      "options": {
+        "A": "Activator",
+        "B": "A Real-Time Dashboard",
+        "C": "An Eventstream",
+        "D": "A KQL queryset"
+      },
+      "correct": "C",
+      "explanation": "Eventstreams capture streaming data, apply real-time transformations, and route it to destinations. A acts on conditions, B visualizes, and D manages queries."
+    }
+  },
+  {
+    "id": "4d6f9cd1-4aff-5820-8460-a4ae77cde7d9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which component continuously monitors streaming data against user-defined rules and thresholds and, when conditions are met, sends notifications or triggers Power Automate, pipelines, or notebooks?",
+      "options": {
+        "A": "Activator",
+        "B": "An Eventhouse",
+        "C": "The Real-Time hub",
+        "D": "A KQL queryset"
+      },
+      "correct": "A",
+      "explanation": "Activator monitors streams against rules/thresholds and triggers notifications, Power Automate workflows, pipelines, or notebooks. B stores, C discovers, and D queries."
+    }
+  },
+  {
+    "id": "e2a5085f-7048-5f26-a059-64752d11a5a5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What is the Real-Time hub?",
+      "options": {
+        "A": "A storage engine optimized for nightly batch data",
+        "B": "A central catalog to discover and manage all the data-in-motion you can access, and to subscribe to Azure and Fabric events",
+        "C": "A Power BI report type",
+        "D": "A T-SQL stored procedure"
+      },
+      "correct": "B",
+      "explanation": "The Real-Time hub is the central catalog for discovering and managing data-in-motion and subscribing to Azure and Fabric events. A, C and D misdescribe it."
+    }
+  },
+  {
+    "id": "6b308917-2c24-55e9-ad18-1a4024bb7535",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "An eventstream is made up of which three main components?",
+      "options": {
+        "A": "Tables, files, and an endpoint",
+        "B": "Sources, transformations (optional), and destinations",
+        "C": "Facts, dimensions, and measures",
+        "D": "Ingest, model, and visualize"
+      },
+      "correct": "B",
+      "explanation": "An eventstream consists of sources (where data originates), optional transformations, and destinations (where processed data is sent). A, C and D are other structures."
+    }
+  },
+  {
+    "id": "3aaccdcb-0186-5229-b20f-f2301d3f6555",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which of these is a valid destination for an eventstream?",
+      "options": {
+        "A": "A semantic model",
+        "B": "A Power BI dashboard tile",
+        "C": "A KQL database in an Eventhouse (alongside Lakehouse, a derived stream, Activator, or a custom endpoint)",
+        "D": "A warehouse stored procedure"
+      },
+      "correct": "C",
+      "explanation": "Eventstream destinations include a KQL database in an Eventhouse, a Lakehouse, a derived stream, Activator, or a custom endpoint. A, B and D are not listed destinations."
+    }
+  },
+  {
+    "id": "f85d674e-50bd-58a1-870d-9afbdd749ae1",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which of the following is a supported external (non-Microsoft) eventstream source?",
+      "options": {
+        "A": "Azure Event Hubs",
+        "B": "Azure IoT Hub",
+        "C": "Change Data Capture from Azure SQL",
+        "D": "Apache Kafka"
+      },
+      "correct": "D",
+      "explanation": "Apache Kafka is a supported external source (with Google Cloud Pub/Sub and MQTT). A, B and C are Microsoft/Azure sources, not external ones."
+    }
+  },
+  {
+    "id": "658b38fe-7537-5aad-b916-e3fdca2a0f56",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You ingest data directly into a KQL database (not through an eventstream) and need to transform it after it lands. Which mechanism do you use?",
+      "options": {
+        "A": "Update policies, which run when new data is written to a table",
+        "B": "Eventstream transformations",
+        "C": "A Power BI measure",
+        "D": "A Direct Lake refresh"
+      },
+      "correct": "A",
+      "explanation": "When data is ingested directly into a KQL database, update policies transform it after it lands (triggered on write) — distinct from eventstream transformations that run during stream processing. B applies to eventstreams, and C and D are unrelated."
+    }
+  },
+  {
+    "id": "7e190a1b-ef78-55cb-8329-392a03edfdcd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "KQL databases are optimized for which kind of data, and how do they index incoming data?",
+      "options": {
+        "A": "Normalized transactional data, indexed by primary key",
+        "B": "Time-series data, indexed by ingestion time and partitioned for query performance",
+        "C": "Document data, indexed by JSON path",
+        "D": "Graph data, indexed by edges"
+      },
+      "correct": "B",
+      "explanation": "KQL databases are optimized for time-series data, indexing by ingestion time and partitioning for query performance. A, C and D describe other data/index models."
+    }
+  },
+  {
+    "id": "7ced3d00-70a2-598b-9618-df5e697b24ed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which KQL query returns any 10 rows from the stock table?",
+      "options": {
+        "A": "SELECT TOP 10 * FROM stock",
+        "B": "stock | limit 10 rows",
+        "C": "stock | take 10",
+        "D": "stock.head(10)"
+      },
+      "correct": "C",
+      "explanation": "In KQL, stock | take 10 returns any 10 rows. A is T-SQL, and B and D are not valid KQL syntax."
+    }
+  },
+  {
+    "id": "93755b65-0817-52f5-9dcd-2baeb8129df3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which KQL management command precalculates and stores summary results so later queries run faster?",
+      "options": {
+        "A": "A materialized view",
+        "B": "An update policy",
+        "C": "A stored function",
+        "D": "A shortcut"
+      },
+      "correct": "A",
+      "explanation": "Materialized views precalculate and store summary results for faster queries. B transforms on write, C saves reusable logic, and D references external data."
+    }
+  },
+  {
+    "id": "36772252-084a-5b00-b8b9-3677f6f49517",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A data professional who knows SQL wants to query a KQL database in an Eventhouse. What is true?",
+      "options": {
+        "A": "Only KQL is supported; SQL can't be used at all",
+        "B": "You must first convert the KQL database into a warehouse",
+        "C": "SQL works only through Power BI reports",
+        "D": "KQL databases also support a subset of T-SQL, for example SELECT TOP 10 * FROM stock"
+      },
+      "correct": "D",
+      "explanation": "KQL databases in Eventhouses also support a subset of T-SQL, such as SELECT TOP 10 * FROM stock. A, B and C are false."
+    }
+  },
+  {
+    "id": "d898afe9-a4a4-5c1d-989a-ee473fc9af2a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In a Real-Time Dashboard, what drives each tile, and what is the default visualization?",
+      "options": {
+        "A": "Each tile is based on a KQL query, and the default visualization is a table you can customize",
+        "B": "Each tile is a static image refreshed nightly",
+        "C": "Each tile is a T-SQL stored procedure rendered as a chart",
+        "D": "Each tile is a Power BI measure"
+      },
+      "correct": "A",
+      "explanation": "Each dashboard tile is based on a KQL query, and the default visualization is a table that you can customize. B, C and D misdescribe how tiles work."
+    }
+  },
+  {
+    "id": "76f6a564-98fd-5765-b614-01a72b3d4a6b",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Besides a Real-Time Dashboard, how else can you visualize KQL database data?",
+      "options": {
+        "A": "Only by exporting it to CSV",
+        "B": "Only through Activator alerts",
+        "C": "By creating a Power BI report from the KQL database data",
+        "D": "Only inside a Spark notebook"
+      },
+      "correct": "C",
+      "explanation": "You can also create Power BI reports from KQL database data. A, B and D are not the documented alternative to Real-Time Dashboards."
+    }
+  },
+  {
+    "id": "8445dca5-f57b-57b4-aad2-e975c5419cf4",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Activator operates on four core concepts. Which set is correct?",
+      "options": {
+        "A": "Sources, transformations, destinations, and sinks",
+        "B": "Facts, dimensions, measures, and keys",
+        "C": "Tables, views, functions, and procedures",
+        "D": "Events, Objects, Properties, and Rules"
+      },
+      "correct": "D",
+      "explanation": "Activator's four core concepts are Events, Objects, Properties, and Rules. A describes eventstreams, and B and C are warehouse/modeling concepts."
+    }
+  },
+  {
+    "id": "7b03e638-50da-5e84-bd73-3a189282d370",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want an email sent to a maintenance manager whenever a sensor's temperature exceeds a threshold. In Activator, what do you define?",
+      "options": {
+        "A": "A materialized view",
+        "B": "An update policy",
+        "C": "An eventstream destination",
+        "D": "A rule that triggers an action based on an object's property values"
+      },
+      "correct": "D",
+      "explanation": "In Activator you define a rule that triggers an action based on an object's property values (e.g., email when temperature exceeds a threshold). A, B and C don't send that conditional alert."
+    }
+  },
+  {
+    "id": "ec6e79c3-b05a-53e5-bca2-b370036099c7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "When an Activator rule's condition is met, which actions can it trigger?",
+      "options": {
+        "A": "Only an email notification",
+        "B": "Only a Power BI dataset refresh",
+        "C": "Nothing — it only writes a log entry",
+        "D": "Notifications, Power Automate workflows, or running Fabric data pipelines and notebooks"
+      },
+      "correct": "D",
+      "explanation": "When a rule's condition is met, Activator can send notifications, trigger Power Automate workflows, or run Fabric pipelines and notebooks. A, B and C understate its actions."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
