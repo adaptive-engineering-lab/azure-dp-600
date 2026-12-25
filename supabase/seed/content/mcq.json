@@ -1344,6 +1344,566 @@
     }
   },
   {
+    "id": "fa071a6c-cc03-51d3-a4ab-af9670dcedfb",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which table in a dimensional model contains the numerical values you analyze (such as sales amount) and typically has a large number of rows?",
+      "options": {
+        "A": "Dimension table",
+        "B": "Fact table",
+        "C": "Time dimension",
+        "D": "Bridge table"
+      },
+      "correct": "B",
+      "explanation": "Fact tables hold the numerical data you analyze and typically have many rows. A provides descriptive context, C is a special dimension, and D is not the numeric store."
+    }
+  },
+  {
+    "id": "2e40494d-fb74-535c-8f57-b4637b36aac5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A dimension table has an integer key the warehouse generates automatically, plus the source system's product code. What are these two keys, respectively?",
+      "options": {
+        "A": "Surrogate key and alternate key",
+        "B": "Alternate key and surrogate key",
+        "C": "Primary key and foreign key",
+        "D": "Natural key and composite key"
+      },
+      "correct": "A",
+      "explanation": "The warehouse-generated integer is the surrogate key; the source system's product code is the alternate (business/natural) key. B reverses them, and C and D misname them."
+    }
+  },
+  {
+    "id": "417cd5d3-b2b7-5b8c-b9a9-2efd24484cf3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In which schema does a fact table relate directly to dimension tables that are themselves denormalized (not split into further tables)?",
+      "options": {
+        "A": "Snowflake schema",
+        "B": "A normalized OLTP schema",
+        "C": "Star schema",
+        "D": "Galaxy schema"
+      },
+      "correct": "C",
+      "explanation": "In a star schema the fact table relates directly to denormalized dimension tables. A (snowflake) normalizes dimensions into further tables, B is the transactional design warehouses avoid, and D is not the described shape."
+    }
+  },
+  {
+    "id": "00baeae3-faab-5e1b-99c3-f7793ee93100",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which type of dimension tracks changes to attributes over time, such as a customer's changing address or a product's changing price?",
+      "options": {
+        "A": "Time dimension",
+        "B": "Slowly changing dimension",
+        "C": "Degenerate dimension",
+        "D": "Role-playing dimension"
+      },
+      "correct": "B",
+      "explanation": "Slowly changing dimensions track attribute changes over time, such as an address or price change. A records when events occurred, and C and D are other dimension concepts."
+    }
+  },
+  {
+    "id": "0a19dd25-72be-5376-add5-f5c217f64157",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What best describes a Fabric data warehouse's T-SQL capability?",
+      "options": {
+        "A": "Read-only SELECT queries only",
+        "B": "Full transactional T-SQL — DDL and DML, including MERGE — with full ACID compliance",
+        "C": "Stored procedures only, with no ad-hoc queries",
+        "D": "NoSQL document operations"
+      },
+      "correct": "B",
+      "explanation": "A Fabric warehouse provides full transactional T-SQL — DDL and DML including MERGE — with ACID compliance. A, C and D understate or misstate its capabilities."
+    }
+  },
+  {
+    "id": "14569ead-0683-5a60-987d-df89277aab7e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You need to INSERT and UPDATE data and CREATE tables with T-SQL. Which item do you use, and why not the other SQL item?",
+      "options": {
+        "A": "The SQL analytics endpoint, because it allows writes",
+        "B": "Either one — they are identical",
+        "C": "A warehouse, because the SQL analytics endpoint is read-only (no writes or DDL)",
+        "D": "A lakehouse Files folder"
+      },
+      "correct": "C",
+      "explanation": "Use a warehouse for full read/write T-SQL and DDL; the SQL analytics endpoint is read-only (no INSERT/UPDATE/DELETE/MERGE and no CREATE TABLE). A is false, B is false, and D isn't a T-SQL item."
+    }
+  },
+  {
+    "id": "ef79df36-56b5-51ca-af8f-d8f791ff137c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to run ad-hoc analysis over CSV/Parquet files in external storage without first creating any tables. Which T-SQL option fits?",
+      "options": {
+        "A": "COPY INTO",
+        "B": "OPENROWSET",
+        "C": "CREATE TABLE AS CLONE",
+        "D": "MERGE"
+      },
+      "correct": "B",
+      "explanation": "OPENROWSET queries files directly from external storage or OneLake for ad-hoc analysis or ingestion without creating tables first. A bulk-loads into a table, C clones a table, and D merges rows."
+    }
+  },
+  {
+    "id": "2007202b-8387-54f9-8dd4-a0e30a51eed8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Before a risky release, you want a point-in-time copy of a table for fast recovery, without duplicating storage. What do you create?",
+      "options": {
+        "A": "A full COPY INTO load into a new table",
+        "B": "A zero-copy table clone, which copies metadata but references the same OneLake data files",
+        "C": "A shortcut to the table",
+        "D": "A semantic model of the table"
+      },
+      "correct": "B",
+      "explanation": "A zero-copy table clone copies metadata while referencing the same underlying OneLake data files, so storage isn't duplicated — ideal for dev/test, recovery after a failed release, and point-in-time reporting. A duplicates data, and C and D don't snapshot the table."
+    }
+  },
+  {
+    "id": "7a2848c7-1be9-5f4b-aca9-aea74680c6fc",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "How do you query lakehouse tables from a warehouse in a single query without copying the data?",
+      "options": {
+        "A": "Run COPY INTO to load them first",
+        "B": "You can't — the data must be copied",
+        "C": "Cross-database queries using three-part naming (database.schema.table)",
+        "D": "Mirror the lakehouse into the warehouse"
+      },
+      "correct": "C",
+      "explanation": "Cross-database queries use three-part naming (database.schema.table) to join warehouse and lakehouse tables without copying data. A and D copy data, and B is false."
+    }
+  },
+  {
+    "id": "bf1f2a51-d4c5-5702-a18e-831745f36dc0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which tool gives a no-code, Power Query diagram-style experience for querying warehouse data?",
+      "options": {
+        "A": "The Visual query editor",
+        "B": "The SQL query editor",
+        "C": "A Spark notebook",
+        "D": "A KQL queryset"
+      },
+      "correct": "A",
+      "explanation": "The Visual query editor provides a no-code experience similar to the Power Query online diagram view. B is the T-SQL editor, and C and D are other engines."
+    }
+  },
+  {
+    "id": "f6e5776f-6652-5123-a91c-9230245e7e51",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to save repeatable T-SQL transformation logic — such as loading staging data into final tables and applying business rules — to run on demand. Which object fits?",
+      "options": {
+        "A": "A view",
+        "B": "A measure",
+        "C": "A shortcut",
+        "D": "A stored procedure"
+      },
+      "correct": "D",
+      "explanation": "Stored procedures hold T-SQL logic you execute on demand for repeatable transformation tasks like loading staging into final tables. A is a saved query, B is a DAX calculation, and C references external data."
+    }
+  },
+  {
+    "id": "7c560883-09a5-54c7-8723-b39bf8eab4ca",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which object encapsulates join logic, filters, and column selections into a reusable query that consumers reference like a table, giving reports a consistent shape?",
+      "options": {
+        "A": "A view",
+        "B": "A stored procedure",
+        "C": "A Spark table",
+        "D": "A pipeline"
+      },
+      "correct": "A",
+      "explanation": "A view encapsulates join logic, filters, and column selections into a reusable query referenced like a table, giving consumers and reports a consistent shape. B runs logic on demand, and C and D are not reusable query objects of this kind."
+    }
+  },
+  {
+    "id": "2480d970-58e0-505a-b714-dfc8af71380e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why hide staging/surrogate-key columns, rename cryptic columns, and add descriptions in the warehouse model view?",
+      "options": {
+        "A": "It is purely cosmetic and has no functional effect",
+        "B": "It reduces the warehouse's storage cost",
+        "C": "It reduces clutter for consumers and helps Copilot and Fabric IQ data agents interpret natural-language questions accurately",
+        "D": "It is required before any T-SQL query will run"
+      },
+      "correct": "C",
+      "explanation": "Hiding internal objects, renaming columns, and adding descriptions reduce clutter and directly improve how Copilot and Fabric IQ data agents interpret natural-language questions. A and B are wrong, and D is false."
+    }
+  },
+  {
+    "id": "150a0525-6794-52ab-bbdf-9aa9e1f7532d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In a standard star schema, which cross-filter direction is recommended for fact-to-dimension relationships, and why?",
+      "options": {
+        "A": "Single direction (the dimension filters the fact table), because it keeps filter behavior predictable and performant",
+        "B": "Both directions, always, to maximize flexibility",
+        "C": "No filtering at all, to keep queries fast",
+        "D": "A direction chosen at random per query"
+      },
+      "correct": "A",
+      "explanation": "Single cross-filter direction (dimension filters fact) is standard for star schemas because it keeps filter behavior predictable and performant. B can cause ambiguity/performance issues, and C and D are not valid settings."
+    }
+  },
+  {
+    "id": "45e8957c-a3f2-5c79-9e7b-0a0eaf4689ea",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "\"Total Sales\" is defined as a measure in the warehouse model. The business changes how revenue is calculated. What's the benefit of the measure?",
+      "options": {
+        "A": "Every report must be edited individually",
+        "B": "The calculation is locked and can never change",
+        "C": "Only T-SQL consumers see the updated value",
+        "D": "You update the measure in one place, and it remains the single source of truth for that metric"
+      },
+      "correct": "D",
+      "explanation": "Because the measure definition lives with the data, you change it in one place and it stays the single source of truth for that metric. A, B and C each contradict how model measures work."
+    }
+  },
+  {
+    "id": "1881b443-af54-504b-97de-6ad6f5756fb2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A semantic model created from a Fabric warehouse uses which storage mode, and what does that mean?",
+      "options": {
+        "A": "Import mode, copying data into Power BI memory with scheduled refreshes",
+        "B": "DirectQuery, issuing a T-SQL query per visual",
+        "C": "Direct Lake, reading OneLake Parquet files directly so reports reflect the latest data without scheduled refreshes",
+        "D": "A manual export to a .pbix file"
+      },
+      "correct": "C",
+      "explanation": "Semantic models from a Fabric warehouse use Direct Lake, reading OneLake Parquet files directly so reports reflect the latest data without scheduled refreshes or a separate copy. A, B and D describe other modes."
+    }
+  },
+  {
+    "id": "c9941a01-94a6-54a1-8861-d42dc3a36990",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A user's connection to a warehouse's SQL analytics endpoint fails. Which item permission is the minimum required just to connect?",
+      "options": {
+        "A": "ReadAll",
+        "B": "ReadData",
+        "C": "No permission is needed to connect",
+        "D": "Read"
+      },
+      "correct": "D",
+      "explanation": "Read is the minimum item permission — it allows connecting via the SQL analytics endpoint; a connection fails without at least Read. ReadData and ReadAll grant more, and C is false."
+    }
+  },
+  {
+    "id": "a6d6ab40-65b7-58f0-9263-0ac177f6a10e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which warehouse item permission lets a user read the raw Parquet files in OneLake?",
+      "options": {
+        "A": "ReadAll",
+        "B": "Read",
+        "C": "ReadData",
+        "D": "The Viewer workspace role"
+      },
+      "correct": "A",
+      "explanation": "ReadAll allows reading the raw Parquet files in OneLake. Read only permits connecting, ReadData reads tables/views, and D is a workspace role, not the item permission described."
+    }
+  },
+  {
+    "id": "81eee480-20f5-5582-8505-43cdd31e32b1",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You must hide email addresses and account numbers from non-privileged users at query time, without changing the stored data. Which feature do you use?",
+      "options": {
+        "A": "Object-level security",
+        "B": "Row-level security",
+        "C": "Column-level security",
+        "D": "Dynamic data masking"
+      },
+      "correct": "D",
+      "explanation": "Dynamic data masking hides sensitive values such as emails or account numbers from non-privileged users at query time without changing stored data. A, B and C restrict tables/rows/columns rather than masking values in place."
+    }
+  },
+  {
+    "id": "cf0b36c9-9ba4-5256-a0a9-8ba17693f526",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with data warehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-data-warehouses-in-microsoft-fabric",
+      "level-2",
+      "order:4",
+      "module:get-started-data-warehouse",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A Contributor sees a long-running query and tries to terminate it with the KILL command, but can't. Why?",
+      "options": {
+        "A": "KILL is disabled in Fabric warehouses",
+        "B": "Query insights must be enabled before KILL works",
+        "C": "Only Members can run KILL",
+        "D": "You must be a workspace Admin to run KILL; Members, Contributors, and Viewers can only see their own queries"
+      },
+      "correct": "D",
+      "explanation": "Only a workspace Admin can run KILL to terminate sessions; Members, Contributors, and Viewers can see only their own queries. A and C are false, and B is unrelated to KILL permissions."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
