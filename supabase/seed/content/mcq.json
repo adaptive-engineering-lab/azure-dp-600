@@ -1904,6 +1904,566 @@
     }
   },
   {
+    "id": "5d2cdce4-c001-57a5-b592-48ca06e62be6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Why is real-time analytics often described as \"near real-time\"?",
+      "options": {
+        "A": "Because it only runs on a daily schedule",
+        "B": "Because there is always some degree of processing and network latency involved",
+        "C": "Because it ignores historical data entirely",
+        "D": "Because it requires a manual refresh each time"
+      },
+      "correct": "B",
+      "explanation": "Real-time analytics is \"near\" real-time because there is always some processing and network latency. A, C and D contradict how it operates on data in motion."
+    }
+  },
+  {
+    "id": "71f55c8e-9e87-58a8-940c-4fafcfba30a2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What is a stream?",
+      "options": {
+        "A": "A single static snapshot of a database",
+        "B": "A one-time file upload",
+        "C": "A sequence of events, typically ordered by the time each event occurred",
+        "D": "A dashboard tile"
+      },
+      "correct": "C",
+      "explanation": "A stream is a sequence of events, typically ordered by when each event occurred, flowing continuously. A, B and D are not streams."
+    }
+  },
+  {
+    "id": "cebccf88-837a-5625-a93c-2eb25e9dcfb6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which capability of a real-time solution uses specialized systems to handle high-velocity writes and provide fast query responses?",
+      "options": {
+        "A": "Low-latency storage",
+        "B": "Interactive dashboards",
+        "C": "Scheduled batch ETL",
+        "D": "A normalized OLTP database"
+      },
+      "correct": "A",
+      "explanation": "Low-latency storage uses specialized databases/storage to handle high-velocity writes and fast queries. B presents data, and C and D are not designed for high-velocity streaming writes."
+    }
+  },
+  {
+    "id": "40ffa73e-51f4-5114-977b-3e43eb10a44e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Where does Real-Time Intelligence store data — in KQL databases designed for time-series and fast ingestion, integrated with OneLake?",
+      "options": {
+        "A": "A lakehouse Files folder",
+        "B": "An Eventhouse",
+        "C": "A data warehouse",
+        "D": "A semantic model"
+      },
+      "correct": "B",
+      "explanation": "Real-Time Intelligence stores data in KQL databases within an Eventhouse — optimized for time-series and fast ingestion, and integrated with OneLake. A, C and D are other stores."
+    }
+  },
+  {
+    "id": "90a31aff-171a-5b94-be5b-3a4b80b89e89",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which component captures streaming data from sources, applies real-time transformations, and routes it to destinations?",
+      "options": {
+        "A": "Activator",
+        "B": "A Real-Time Dashboard",
+        "C": "An Eventstream",
+        "D": "A KQL queryset"
+      },
+      "correct": "C",
+      "explanation": "Eventstreams capture streaming data, apply real-time transformations, and route it to destinations. A acts on conditions, B visualizes, and D manages queries."
+    }
+  },
+  {
+    "id": "4d6f9cd1-4aff-5820-8460-a4ae77cde7d9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which component continuously monitors streaming data against user-defined rules and thresholds and, when conditions are met, sends notifications or triggers Power Automate, pipelines, or notebooks?",
+      "options": {
+        "A": "Activator",
+        "B": "An Eventhouse",
+        "C": "The Real-Time hub",
+        "D": "A KQL queryset"
+      },
+      "correct": "A",
+      "explanation": "Activator monitors streams against rules/thresholds and triggers notifications, Power Automate workflows, pipelines, or notebooks. B stores, C discovers, and D queries."
+    }
+  },
+  {
+    "id": "e2a5085f-7048-5f26-a059-64752d11a5a5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What is the Real-Time hub?",
+      "options": {
+        "A": "A storage engine optimized for nightly batch data",
+        "B": "A central catalog to discover and manage all the data-in-motion you can access, and to subscribe to Azure and Fabric events",
+        "C": "A Power BI report type",
+        "D": "A T-SQL stored procedure"
+      },
+      "correct": "B",
+      "explanation": "The Real-Time hub is the central catalog for discovering and managing data-in-motion and subscribing to Azure and Fabric events. A, C and D misdescribe it."
+    }
+  },
+  {
+    "id": "6b308917-2c24-55e9-ad18-1a4024bb7535",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "An eventstream is made up of which three main components?",
+      "options": {
+        "A": "Tables, files, and an endpoint",
+        "B": "Sources, transformations (optional), and destinations",
+        "C": "Facts, dimensions, and measures",
+        "D": "Ingest, model, and visualize"
+      },
+      "correct": "B",
+      "explanation": "An eventstream consists of sources (where data originates), optional transformations, and destinations (where processed data is sent). A, C and D are other structures."
+    }
+  },
+  {
+    "id": "3aaccdcb-0186-5229-b20f-f2301d3f6555",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which of these is a valid destination for an eventstream?",
+      "options": {
+        "A": "A semantic model",
+        "B": "A Power BI dashboard tile",
+        "C": "A KQL database in an Eventhouse (alongside Lakehouse, a derived stream, Activator, or a custom endpoint)",
+        "D": "A warehouse stored procedure"
+      },
+      "correct": "C",
+      "explanation": "Eventstream destinations include a KQL database in an Eventhouse, a Lakehouse, a derived stream, Activator, or a custom endpoint. A, B and D are not listed destinations."
+    }
+  },
+  {
+    "id": "f85d674e-50bd-58a1-870d-9afbdd749ae1",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which of the following is a supported external (non-Microsoft) eventstream source?",
+      "options": {
+        "A": "Azure Event Hubs",
+        "B": "Azure IoT Hub",
+        "C": "Change Data Capture from Azure SQL",
+        "D": "Apache Kafka"
+      },
+      "correct": "D",
+      "explanation": "Apache Kafka is a supported external source (with Google Cloud Pub/Sub and MQTT). A, B and C are Microsoft/Azure sources, not external ones."
+    }
+  },
+  {
+    "id": "658b38fe-7537-5aad-b916-e3fdca2a0f56",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You ingest data directly into a KQL database (not through an eventstream) and need to transform it after it lands. Which mechanism do you use?",
+      "options": {
+        "A": "Update policies, which run when new data is written to a table",
+        "B": "Eventstream transformations",
+        "C": "A Power BI measure",
+        "D": "A Direct Lake refresh"
+      },
+      "correct": "A",
+      "explanation": "When data is ingested directly into a KQL database, update policies transform it after it lands (triggered on write) — distinct from eventstream transformations that run during stream processing. B applies to eventstreams, and C and D are unrelated."
+    }
+  },
+  {
+    "id": "7e190a1b-ef78-55cb-8329-392a03edfdcd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "KQL databases are optimized for which kind of data, and how do they index incoming data?",
+      "options": {
+        "A": "Normalized transactional data, indexed by primary key",
+        "B": "Time-series data, indexed by ingestion time and partitioned for query performance",
+        "C": "Document data, indexed by JSON path",
+        "D": "Graph data, indexed by edges"
+      },
+      "correct": "B",
+      "explanation": "KQL databases are optimized for time-series data, indexing by ingestion time and partitioning for query performance. A, C and D describe other data/index models."
+    }
+  },
+  {
+    "id": "7ced3d00-70a2-598b-9618-df5e697b24ed",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which KQL query returns any 10 rows from the stock table?",
+      "options": {
+        "A": "SELECT TOP 10 * FROM stock",
+        "B": "stock | limit 10 rows",
+        "C": "stock | take 10",
+        "D": "stock.head(10)"
+      },
+      "correct": "C",
+      "explanation": "In KQL, stock | take 10 returns any 10 rows. A is T-SQL, and B and D are not valid KQL syntax."
+    }
+  },
+  {
+    "id": "93755b65-0817-52f5-9dcd-2baeb8129df3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which KQL management command precalculates and stores summary results so later queries run faster?",
+      "options": {
+        "A": "A materialized view",
+        "B": "An update policy",
+        "C": "A stored function",
+        "D": "A shortcut"
+      },
+      "correct": "A",
+      "explanation": "Materialized views precalculate and store summary results for faster queries. B transforms on write, C saves reusable logic, and D references external data."
+    }
+  },
+  {
+    "id": "36772252-084a-5b00-b8b9-3677f6f49517",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A data professional who knows SQL wants to query a KQL database in an Eventhouse. What is true?",
+      "options": {
+        "A": "Only KQL is supported; SQL can't be used at all",
+        "B": "You must first convert the KQL database into a warehouse",
+        "C": "SQL works only through Power BI reports",
+        "D": "KQL databases also support a subset of T-SQL, for example SELECT TOP 10 * FROM stock"
+      },
+      "correct": "D",
+      "explanation": "KQL databases in Eventhouses also support a subset of T-SQL, such as SELECT TOP 10 * FROM stock. A, B and C are false."
+    }
+  },
+  {
+    "id": "d898afe9-a4a4-5c1d-989a-ee473fc9af2a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "In a Real-Time Dashboard, what drives each tile, and what is the default visualization?",
+      "options": {
+        "A": "Each tile is based on a KQL query, and the default visualization is a table you can customize",
+        "B": "Each tile is a static image refreshed nightly",
+        "C": "Each tile is a T-SQL stored procedure rendered as a chart",
+        "D": "Each tile is a Power BI measure"
+      },
+      "correct": "A",
+      "explanation": "Each dashboard tile is based on a KQL query, and the default visualization is a table that you can customize. B, C and D misdescribe how tiles work."
+    }
+  },
+  {
+    "id": "76f6a564-98fd-5765-b614-01a72b3d4a6b",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Besides a Real-Time Dashboard, how else can you visualize KQL database data?",
+      "options": {
+        "A": "Only by exporting it to CSV",
+        "B": "Only through Activator alerts",
+        "C": "By creating a Power BI report from the KQL database data",
+        "D": "Only inside a Spark notebook"
+      },
+      "correct": "C",
+      "explanation": "You can also create Power BI reports from KQL database data. A, B and D are not the documented alternative to Real-Time Dashboards."
+    }
+  },
+  {
+    "id": "8445dca5-f57b-57b4-aad2-e975c5419cf4",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Activator operates on four core concepts. Which set is correct?",
+      "options": {
+        "A": "Sources, transformations, destinations, and sinks",
+        "B": "Facts, dimensions, measures, and keys",
+        "C": "Tables, views, functions, and procedures",
+        "D": "Events, Objects, Properties, and Rules"
+      },
+      "correct": "D",
+      "explanation": "Activator's four core concepts are Events, Objects, Properties, and Rules. A describes eventstreams, and B and C are warehouse/modeling concepts."
+    }
+  },
+  {
+    "id": "7b03e638-50da-5e84-bd73-3a189282d370",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want an email sent to a maintenance manager whenever a sensor's temperature exceeds a threshold. In Activator, what do you define?",
+      "options": {
+        "A": "A materialized view",
+        "B": "An update policy",
+        "C": "An eventstream destination",
+        "D": "A rule that triggers an action based on an object's property values"
+      },
+      "correct": "D",
+      "explanation": "In Activator you define a rule that triggers an action based on an object's property values (e.g., email when temperature exceeds a threshold). A, B and C don't send that conditional alert."
+    }
+  },
+  {
+    "id": "ec6e79c3-b05a-53e5-bca2-b370036099c7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with Real-Time Intelligence in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-real-time-intelligence-in-microsoft-fabric",
+      "level-2",
+      "order:5",
+      "module:get-started-kusto-fabric",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "When an Activator rule's condition is met, which actions can it trigger?",
+      "options": {
+        "A": "Only an email notification",
+        "B": "Only a Power BI dataset refresh",
+        "C": "Nothing — it only writes a log entry",
+        "D": "Notifications, Power Automate workflows, or running Fabric data pipelines and notebooks"
+      },
+      "correct": "D",
+      "explanation": "When a rule's condition is met, Activator can send notifications, trigger Power Automate workflows, or run Fabric pipelines and notebooks. A, B and C understate its actions."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
