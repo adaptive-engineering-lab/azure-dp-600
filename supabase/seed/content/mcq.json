@@ -896,6 +896,454 @@
     }
   },
   {
+    "id": "17fb7118-ebdc-5342-ac69-c21dc90f96d3",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What gap do lakehouses in Microsoft Fabric bridge?",
+      "options": {
+        "A": "They replace OneLake with local disk storage",
+        "B": "They bring database-like capabilities directly to the data lake, so you don't maintain separate systems for different workloads",
+        "C": "They force you to choose between a data lake and a data warehouse",
+        "D": "They store only unstructured files and images"
+      },
+      "correct": "B",
+      "explanation": "Lakehouses bring database-like capabilities directly to the data lake, eliminating separate systems for different workloads. C is the old either/or that lakehouses remove; A and D misdescribe them."
+    }
+  },
+  {
+    "id": "5df235a4-c3e3-544d-a499-ad4d0b14a5d8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You drop a raw CSV into a lakehouse's Files area and try to query it through the SQL analytics endpoint, but it isn't queryable. Why?",
+      "options": {
+        "A": "Data in the Files area doesn't enforce a schema and isn't directly SQL-queryable; load it into a Delta table first",
+        "B": "The SQL analytics endpoint is temporarily offline",
+        "C": "CSV is never supported anywhere in Fabric",
+        "D": "The file must be endorsed as Certified before querying"
+      },
+      "correct": "A",
+      "explanation": "The Files area stores data in native format, doesn't enforce schema, and doesn't support direct SQL queries — you process files (e.g., with Spark or Dataflows) and load them into Delta tables for SQL. B, C and D are not the reason."
+    }
+  },
+  {
+    "id": "43bbbaed-fa8c-5b97-95fe-dfd48d180575",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A bad batch job overwrote good rows an hour ago. Which Delta Lake capability lets you query the previous version or roll back?",
+      "options": {
+        "A": "Schema enforcement",
+        "B": "ACID transactions",
+        "C": "Time travel, using the transaction log",
+        "D": "Column-level security"
+      },
+      "correct": "C",
+      "explanation": "Delta Lake maintains a transaction log that enables time travel — querying previous versions or rolling back. A prevents bad writes, B guarantees consistency, and D restricts visibility; none recovers prior data like time travel."
+    }
+  },
+  {
+    "id": "581328ea-a78c-530d-adf9-629926d771c5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What does each Delta Lake table consist of?",
+      "options": {
+        "A": "A single CSV file",
+        "B": "Parquet data files plus a transaction log that tracks all changes",
+        "C": "One JSON document per row",
+        "D": "An in-memory cache that is lost on restart"
+      },
+      "correct": "B",
+      "explanation": "Each Delta table is Parquet data files plus a transaction log tracking all changes, which is what enables ACID, time travel, and efficient updates. A, C and D are not how Delta tables are stored."
+    }
+  },
+  {
+    "id": "5b322cf7-a818-51c0-a3ef-6af3f71f7264",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "Which Delta Lake feature validates that the data you write matches the table schema, preventing corrupt data?",
+      "options": {
+        "A": "Time travel",
+        "B": "Schema enforcement",
+        "C": "Shortcuts",
+        "D": "Direct Lake"
+      },
+      "correct": "B",
+      "explanation": "Schema enforcement validates that written data matches the table schema, preventing corruption. A recovers versions, C references external data, and D is a Power BI storage mode."
+    }
+  },
+  {
+    "id": "b2245b17-468d-5cd3-abf0-096ec4f254d7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "An analyst needs read-only access to one lakehouse for Power BI report development — not to the whole workspace. Following least privilege, what should you use?",
+      "options": {
+        "A": "Add them as a workspace Contributor",
+        "B": "Item-level sharing of just that lakehouse",
+        "C": "Make them a workspace Admin",
+        "D": "Grant them the tenant administrator role"
+      },
+      "correct": "B",
+      "explanation": "Item-level sharing grants read-only access to a specific item such as one lakehouse — ideal for analytics or report development — without workspace-wide access. A and C grant far more than needed; D is wildly over-privileged."
+    }
+  },
+  {
+    "id": "8cbf4fb9-23e7-5281-a3a6-8a0d1848ef36",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "The SQL analytics endpoint supports which controls so you can restrict what specific users see when they query through SQL?",
+      "options": {
+        "A": "Row-level and column-level security",
+        "B": "Only workspace roles",
+        "C": "Capacity throttling",
+        "D": "Sensitivity labels only"
+      },
+      "correct": "A",
+      "explanation": "The SQL analytics endpoint supports row-level and column-level security to control what users see when querying through SQL. B, C and D don't provide that per-query filtering at the endpoint."
+    }
+  },
+  {
+    "id": "563119b7-5877-59d2-b3ac-843d25dc6b4c",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create a new lakehouse. What is true about schemas?",
+      "options": {
+        "A": "Schemas are disabled by default",
+        "B": "You must create the dbo schema manually",
+        "C": "Schemas are enabled by default, and a schema named dbo is created automatically",
+        "D": "Lakehouses don't support schemas at all"
+      },
+      "correct": "C",
+      "explanation": "When you create a lakehouse, schemas are enabled by default and a dbo schema is created automatically; you can add more to organize tables by domain. A, B and D are false."
+    }
+  },
+  {
+    "id": "5d27eed9-593e-52f0-8341-b0543d27fa2e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You connect to a lakehouse's SQL analytics endpoint and try to UPDATE rows in a table, but it fails. Why?",
+      "options": {
+        "A": "The endpoint only accepts SELECT statements on certain days",
+        "B": "You must endorse the table as Certified first",
+        "C": "The endpoint requires you to use PySpark instead",
+        "D": "The SQL analytics endpoint is read-only — it queries Delta tables with T-SQL but can't modify the underlying data"
+      },
+      "correct": "D",
+      "explanation": "The SQL analytics endpoint is read-only: it queries Delta tables with T-SQL and lets you create views, functions, and security, but it can't modify the underlying data. A, B and C are not the reason."
+    }
+  },
+  {
+    "id": "4022ce3e-0421-5b28-b155-af3dabb7e73a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You have a CSV in the Files area and want to create a Delta table from it without writing any code. Which option fits?",
+      "options": {
+        "A": "Select the file and choose \"Load to tables\" — a no-code option that supports Parquet/CSV and can append or overwrite",
+        "B": "Only a Spark notebook can create a table",
+        "C": "Create a shortcut to the file",
+        "D": "Build a semantic model on the file"
+      },
+      "correct": "A",
+      "explanation": "\"Load to tables\" is the no-code option: select a file or folder and create a Delta table, supporting Parquet and CSV with append or overwrite. B is false (code isn't required), and C and D don't create a table from the file."
+    }
+  },
+  {
+    "id": "15335425-d236-597c-9cc8-3d7a341afc94",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You want to run Spark SQL that both reads and modifies lakehouse data, directly in the Lakehouse explorer, without opening a notebook. Which tool fits?",
+      "options": {
+        "A": "The SQL analytics endpoint",
+        "B": "Power BI Direct Lake",
+        "C": "Lakehouse Query Explorer",
+        "D": "A Data Factory pipeline"
+      },
+      "correct": "C",
+      "explanation": "Lakehouse Query Explorer is a Spark SQL editor in the explorer that, unlike the read-only SQL analytics endpoint, can read and modify lakehouse data without a notebook. A is read-only, B is a Power BI mode, and D is an orchestration tool."
+    }
+  },
+  {
+    "id": "52be7fda-c84a-550d-84fe-520e04b24d23",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "You create a shortcut from your lakehouse to another OneLake location but can't read the data. What does OneLake require?",
+      "options": {
+        "A": "The data to be physically copied into your lakehouse first",
+        "B": "The shortcut to be Certified",
+        "C": "A stored cloud connection, as used for external sources",
+        "D": "You to have read permissions in the target location — OneLake uses your identity to authorize access"
+      },
+      "correct": "D",
+      "explanation": "For a shortcut to another OneLake location, OneLake uses your identity to authorize access, so you must have read permissions in the target. A and B are false; C describes external (non-OneLake) shortcuts."
+    }
+  },
+  {
+    "id": "049715f5-0ef5-57c5-a4cf-9e4c80d172e2",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "A report author who knows Power BI and Excel but not code needs to transform data before loading it into tables. Which tool fits best?",
+      "options": {
+        "A": "Dataflows Gen2, which use the Power Query interface",
+        "B": "PySpark notebooks",
+        "C": "The read-only SQL analytics endpoint",
+        "D": "KQL querysets"
+      },
+      "correct": "A",
+      "explanation": "Dataflows Gen2 use the Power Query interface, suited to users familiar with Power BI or Excel. B needs coding, C is read-only querying (not transform-and-load), and D is for KQL streaming data."
+    }
+  },
+  {
+    "id": "8033cb30-f538-5593-9796-7ca2e665a28d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "What are the two ways Power BI can connect to lakehouse data?",
+      "options": {
+        "A": "Only by exporting the tables to CSV",
+        "B": "Only through a Spark notebook",
+        "C": "Query the SQL analytics endpoint, or create a semantic model that references specific lakehouse tables",
+        "D": "Only through the Real-Time hub"
+      },
+      "correct": "C",
+      "explanation": "Power BI connects either by querying the SQL analytics endpoint or by creating a semantic model that references lakehouse tables. A, B and D are not the two documented paths."
+    }
+  },
+  {
+    "id": "2b077769-6892-5919-9d7d-ddf65c60c345",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "When you build a report on a lakehouse semantic model, which storage mode does Power BI use by default, and what does it do?",
+      "options": {
+        "A": "Import mode, copying the data on a schedule",
+        "B": "DirectQuery, translating each visual into T-SQL against the source",
+        "C": "A manual local cache that you refresh yourself",
+        "D": "Direct Lake, reading Delta Parquet files directly without importing or copying, so reports reflect current lakehouse data"
+      },
+      "correct": "D",
+      "explanation": "Reports on a lakehouse semantic model use Direct Lake by default, reading Delta Parquet files directly without importing or copying, so they always reflect current data. A, B and C describe other modes Power BI does not use here by default."
+    }
+  },
+  {
+    "id": "70dea6a3-3929-59b6-8f34-cc70ff8c9f49",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get started with lakehouses in Microsoft Fabric",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-started-with-lakehouses-in-microsoft-fabric",
+      "level-2",
+      "order:3",
+      "module:get-started-lakehouses",
+      "path:lp1",
+      "primary-path:lp1"
+    ],
+    "content": {
+      "question": "To join tables across multiple lakehouses in a single Spark query, which naming form do you use?",
+      "options": {
+        "A": "A shortcut is the only possible way",
+        "B": "server.database.schema.table",
+        "C": "lakehouse.table",
+        "D": "The four-part namespace workspace.lakehouse.schema.table"
+      },
+      "correct": "D",
+      "explanation": "The four-part namespace workspace.lakehouse.schema.table lets a single Spark query join tables across lakehouses and workspaces. A is false, and B and C are not valid Fabric cross-lakehouse references."
+    }
+  },
+  {
     "id": "d10ef27e-aca0-53d0-aa80-d6cca3f1b304",
     "type": "mcq",
     "domain": "maintain-solution",
